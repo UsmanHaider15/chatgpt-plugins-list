@@ -204,6 +204,7 @@ const readme = [
   "- **Refresh:** see [scripts/collect.js](scripts/collect.js): run it in your browser's console on a category page, then `node scripts/merge.mjs` and `node scripts/build.mjs`.",
   "- **Spotted something wrong or missing?** Open an issue or a pull request. Edit `data/picks.json` for the hand-picked section; the rest is generated.",
   "- Using Claude too? The same idea for its marketplace: [claude-connectors-list](https://github.com/UsmanHaider15/claude-connectors-list).",
+  "- Giving an agent its own inbox, phone number, browser or wallet? [tools-for-ai-agents](https://github.com/UsmanHaider15/tools-for-ai-agents) picks the connectors and plugins built for that.",
   "",
   "Not affiliated with OpenAI. ChatGPT is a trademark of OpenAI. List content: [CC0 1.0](LICENSE).",
   "",
