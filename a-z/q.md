@@ -1,0 +1,152 @@
+# ChatGPT plugins: Q
+
+146 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[QA Wolf](https://chatgpt.com/plugins/plugin_asdk_app_6aa2be82194c81919e05f3e7c5eedeef)** — End-to-end test automation
+- **[Qaf](https://chatgpt.com/plugins/plugin_asdk_app_6b022dcc0b34819196b8efe979f0a79b)** — Search classical Islamic books
+- **[Qalta](https://chatgpt.com/plugins/plugin_asdk_app_6adf106028908191997e01d45cd20d4d)** — Track spending, log expenses
+- **[Qarera - Job Search & Resumes](https://chatgpt.com/plugins/plugin_asdk_app_6a303b5f71d8819194e8aaee1092dee4)** — Your match score on every job
+- **[Qarz Daftar](https://chatgpt.com/plugins/plugin_asdk_app_6aee1a9b022c8191b14188daaf446779)** — Debt book for small shops
+- **[QATestingJobs](https://chatgpt.com/plugins/plugin_asdk_app_6aeda5b354e88191a98c0e26c0b5bff4)** — Find QA jobs
+- **[QBO Connector by Meridian](https://chatgpt.com/plugins/plugin_asdk_app_6a59480048788191838477826d4ee97a)** — Delegate client accounting
+- **[qBraid](https://chatgpt.com/plugins/plugin_asdk_app_6a9b5284465c8191b6eba9a977d148a8)** — Quantum computing workspace
+- **[QBurst](https://chatgpt.com/plugins/plugin_asdk_app_69f999dd5f7c8191bcf5392dc40419f2)** — QBurst case studies
+- **[QCMS Landlord Calculators](https://chatgpt.com/plugins/plugin_asdk_app_6ae307765dd48191857c11b414b3ba42)** — Landlord eviction & rent math
+- **[Qeemah (قيمة)](https://chatgpt.com/plugins/plugin_asdk_app_6abe359d45388191a17954d9c769d775)** — Audit Saudi e-invoices
+- **[Qeepl](https://chatgpt.com/plugins/plugin_asdk_app_6af9f310c0888191a3d21e8446bea951)** — Find luggage storage
+- **[Qflow](https://chatgpt.com/plugins/plugin_asdk_app_69a457dc77a481919e64008e2c4c5fb4)** — Manage your event check-in
+- **[QI](https://chatgpt.com/plugins/plugin_asdk_app_6acf771836848191ad21c414b6892d92)** — Build secure business apps
+- **[QIE Wallet](https://chatgpt.com/plugins/plugin_asdk_app_6afc140768ec8191ae0572beead09939)** — Read-only QIE chain data
+- **[Qistas](https://chatgpt.com/plugins/plugin_asdk_app_6addfeb96a0481918efca011250bcae5)** — Legal research with citations
+- **[qiübo Business](https://chatgpt.com/plugins/plugin_asdk_app_6ae43765e5b881919cb8e4183011ff2c)** — Deliveries for your store
+- **[qiübo Market](https://chatgpt.com/plugins/plugin_asdk_app_6ae4b1f416b481918ebfcb9fd00ea04d)** — Shop and track with qiübo
+- **[QLASE](https://chatgpt.com/plugins/plugin_asdk_app_6ab6919cac6c8191bf541d4983a871e8)** — Manage courses and assignments
+- **[QME](https://chatgpt.com/plugins/plugin_asdk_app_6ad0cab9fbd08191a3c3ebd64b4dbb39)** — Your research and second brain
+- **[Qminder](https://chatgpt.com/plugins/plugin_asdk_app_695b8d2700f48191a180a205ba0194b9)** — Manage queues and appointments
+- **[Qontext](https://chatgpt.com/plugins/plugin_asdk_app_698b701366a88191b74fc4a1cf9cf73f)** — Read & update your context
+- **[Qonto by Loopthink](https://chatgpt.com/plugins/plugin_asdk_app_6b0ee0b9004481919064ec0c92f4f41c)** — Ask your business account
+- **[Qook](https://chatgpt.com/plugins/plugin_asdk_app_6ac70a344e84819198a8e2296d7d40ea)** — Meals, recipes & groceries
+- **[Qordo](https://chatgpt.com/plugins/plugin_asdk_app_6adf2d09b21c81918176e3ea66addd05)** — Plan and track team tasks
+- **[Qortara Logic](https://chatgpt.com/plugins/plugin_asdk_app_6af4a374eea88191a869620972f469a4)** — Check AI coding against rules
+- **[QR Code Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b06e51d607c8191ba2589ad7eb665bd)** — Make a QR code and save PNG
+- **[QR Code Scanner](https://chatgpt.com/plugins/plugin_asdk_app_6b0fde7ca4c0819192794c7fd9aed462)** — Read QR codes from images
+- **[QR Generator](https://chatgpt.com/plugins/plugin_asdk_app_6abe82236fc88191ad1147a7c4cd9ab3)** — QR codes in seconds
+- **[QR Rx Clinic Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6aeb6cd711848191bd485c927166c2dd)** — Reviewed recovery plans
+- **[QR Studio: QR Code Generator](https://chatgpt.com/plugins/plugin_asdk_app_6aea9bfd38848191a10127c8ca8e368e)** — Create QR codes with a logo
+- **[QR Tiger](https://chatgpt.com/plugins/plugin_asdk_app_6ad1adc71fac81918ce24425263255a3)** — Create and manage QR codes
+- **[QR Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6a781b13f5708191baf045c44bfbe5cb)** — Create and Track QR codes
+- **[QR Wise](https://chatgpt.com/plugins/plugin_asdk_app_6ad87ad9b9808191b059b6d9c360237d)** — Explore QRWise operations
+- **[QR-hi](https://chatgpt.com/plugins/plugin_asdk_app_6af38f1039bc819185ba7a9378a96f35)** — Dynamic QR codes and links
+- **[QR-OOO BOOMBATZO](https://chatgpt.com/plugins/plugin_asdk_app_6ac258827cdc8191887199c3a90d1e57)** — Create scannable QR codes
+- **[QRate Mortgage Rates](https://chatgpt.com/plugins/plugin_asdk_app_6abfdef07140819196dab5c80bab4ab5)** — Live mortgage rates, no signup
+- **[QRbox](https://chatgpt.com/plugins/plugin_asdk_app_6ad353113cbc8191a47067eb8d5b4513)** — QR menus for restaurants
+- **[QRCM](https://chatgpt.com/plugins/plugin_asdk_app_6946f5b66ebc8191bdd23a0e71a3dd67)** — Create and customize QR codes
+- **[Qreate](https://chatgpt.com/plugins/plugin_asdk_app_6ac677f012488191b8e08875009076df)** — Discord that keeps working
+- **[QRMenü](https://chatgpt.com/plugins/plugin_asdk_app_6adaaa4ca19881919f6cbf3d01f9cf63)** — Manage your restaurant menus
+- **[QRmia](https://chatgpt.com/plugins/plugin_asdk_app_6b082358628c8191b2428f154c4893f7)** — Find and organize your things
+- **[QRsome](https://chatgpt.com/plugins/plugin_asdk_app_6ad7a25a32bc8191a806e064de6d519e)** — Branded QR codes for agents
+- **[QRStuff](https://chatgpt.com/plugins/plugin_asdk_app_6a38d367714c8191861dfc6d970620c7)** — QR codes, short links & cards
+- **[QRX](https://chatgpt.com/plugins/plugin_asdk_app_6acd0e977ec08191b367a68d2066a667)** — Artistic, scannable QR codes
+- **[QtMesh Cloud](https://chatgpt.com/plugins/plugin_asdk_app_6a3c501d69288191aa3554da75b127b8)** — 3D asset QA
+- **[Qu Review](https://chatgpt.com/plugins/plugin_asdk_app_699f1bb1c5ac819182dfee0b2d2ed99f)** — Get a second opinion
+- **[Quack](https://chatgpt.com/plugins/plugin_asdk_app_6af5aaef7bb88191b3afa1e86c7bb361)** — Live quizzes, polls and slides
+- **[Qualia Connect](https://chatgpt.com/plugins/plugin_asdk_app_6ae4c96e106c8191820c740928de6f39)** — Your closings, in conversation
+- **[QualifyBase](https://chatgpt.com/plugins/plugin_asdk_app_6ace7375591c8191977f030e9ef30d98)** — Qualify leads with AI
+- **[QualiPulse Broken Link Checker](https://chatgpt.com/plugins/plugin_asdk_app_6ac8e4ad7e288191b4b838f4c3569d1a)** — Find broken links on any page
+- **[Qualisend](https://chatgpt.com/plugins/plugin_asdk_app_6a7eb386661081918aaf06a7e097d51f)** — Verify and clean email lists
+- **[QualiTaTi](https://chatgpt.com/plugins/plugin_asdk_app_6aa5700e34c0819188953778ed6a74f9)** — Run AI interviews and surveys
+- **[Quallie.Ai](https://chatgpt.com/plugins/plugin_asdk_app_6a9fcc065b208191a83f3e93efb8c4d0)** — Integration with Quallie.Ai
+- **[Qualyteam](https://chatgpt.com/plugins/plugin_asdk_app_6a8eed529ac08191930baec602508e0b)** — Quality management assistant
+- **[Quản lý 3W](https://chatgpt.com/plugins/plugin_asdk_app_6ae78cf3377c8191973a24347d9b5730)** — Quản lý nhà trọ bằng AI
+- **[Quant Daily](https://chatgpt.com/plugins/plugin_asdk_app_6ad781028154819183bfaed78e1fef59)** — Verified GRE/GMAT quant daily
+- **[Quant Data](https://chatgpt.com/plugins/plugin_asdk_app_6adfb5cbd6d0819184fd4259801843cd)** — Options flow and market data
+- **[Quant Sentiment](https://chatgpt.com/plugins/plugin_asdk_app_6af33a9e9cb4819188febe63ae3726a1)** — Niveles de opciones y diario
+- **[QuantDesk](https://chatgpt.com/plugins/plugin_asdk_app_6af54acf86148191876d04c2bf3c5209)** — Build and backtest strategies
+- **[QuanterLab: Backtest Trading](https://chatgpt.com/plugins/plugin_asdk_app_6aabc4b3a1488191905b08ff242a88d9)** — Backtest stock strategies
+- **[Quanti IA](https://chatgpt.com/plugins/plugin_asdk_app_69e0ace8682481919ed9bce7fb231a52)** — Query your marketing warehouse
+- **[QuanticData](https://chatgpt.com/plugins/plugin_asdk_app_6ae8e186f1a08191991166aef5c6d0ee)** — Web search and data extraction
+- **[Quantral](https://chatgpt.com/plugins/plugin_asdk_app_6ad0a75fa0588191b9086cc224a813c5)** — Stock conversation signals
+- **[Quantum Expectations](https://chatgpt.com/plugins/plugin_asdk_app_6adf9b7e45f88191bd7d8eeda8055807)** — Reality-check quantum claims
+- **[Quantum Law Course Guide](https://chatgpt.com/plugins/plugin_asdk_app_6aad52464798819197e1a267f3d270d4)** — Explore Quantum Law concepts
+- **[QuantumFira](https://chatgpt.com/plugins/plugin_asdk_app_6ad3d1905d5481919762d66e73baf439)** — Quantum portfolio optimisation
+- **[QuarterAtlas House Price Index](https://chatgpt.com/plugins/plugin_asdk_app_6b119a568a108191aaee2ea97574251a)** — Find quarterly housing data
+- **[QuarterWise 1099 Tax Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac101e47a848191b3e4c78618f006da)** — 1099 tax + quarterly payments
+- **[Quartr](https://chatgpt.com/plugins/plugin_asdk_app_69b2bc50b4c0819189d86013d62ecc71)** — Company research data
+- **[Queli CRM](https://chatgpt.com/plugins/plugin_asdk_app_6a9feb9191ec8191a09946ea1a2769c3)** — Manage Queli CRM and email
+- **[Queli Workspace](https://chatgpt.com/plugins/plugin_asdk_app_6ac7f18bf1ac8191b0129fd9885ac24c)** — Your company brain in ChatGPT
+- **[Quelta Video Ad Analyzer](https://chatgpt.com/plugins/plugin_asdk_app_6acf4de077188191b95b0a6d572e5a97)** — Score video ads by link
+- **[QueryBear](https://chatgpt.com/plugins/plugin_asdk_app_6abd8ea997608191acf38c298169a542)** — Query Postgres, MySQL & SQLite
+- **[QueryCraft SQL Coach](https://chatgpt.com/plugins/plugin_asdk_app_6a91c9ef5034819187f2bb748621212b)** — Practice SQL interactively
+- **[QueryHost](https://chatgpt.com/plugins/plugin_asdk_app_6abe77b4d3a4819181619426d75d8fae)** — Check and compare game servers
+- **[QueryMind](https://chatgpt.com/plugins/plugin_asdk_app_6aefa4e2f1048191a93269fbab71913f)** — Query approved business data
+- **[Querypanel](https://chatgpt.com/plugins/plugin_asdk_app_6ab3988e93408191a28cc89301266a0d)** — Tenant-safe analytics tools
+- **[QuerySail GSC](https://chatgpt.com/plugins/plugin_asdk_app_6af467df49808191aa44ceac5cde8a9d)** — Google Search Console data
+- **[Quest](https://chatgpt.com/plugins/plugin_asdk_app_6ad8881e09208191a7b0ff63a367527f)** — Geophysical survey workspace
+- **[QuestionPro Survey Builder](https://chatgpt.com/plugins/plugin_asdk_app_6a69e2a777588191a642311ea66dcaa5)** — Build surveys in QuestionPro
+- **[QuestionPunk](https://chatgpt.com/plugins/plugin_asdk_app_6ad8189547ac8191a736495f062b8885)** — Create and review surveys
+- **[QUESTIONSTAR](https://chatgpt.com/plugins/plugin_asdk_app_6a9ee97b7f10819194ffcf5418b620ad)** — Build and analyze surveys
+- **[Quibity](https://chatgpt.com/plugins/plugin_asdk_app_6adf80c03f8081918e436a665eb28ce9)** — Travel eSIMs, plans and usage
+- **[QuickAdmin](https://chatgpt.com/plugins/plugin_asdk_app_6aece97a557c819188a3e84fe47ddd83)** — Jobs and invoice lookup
+- **[Quickads](https://chatgpt.com/plugins/plugin_asdk_app_6aa2f4b4b2b0819199dbaa94be81be12)** — Create, run and analyze ads
+- **[QuickBilling](https://chatgpt.com/plugins/plugin_asdk_app_6af44dcc9c148191b82d1926a71b99e4)** — Invoices, expenses and books
+- **[QuickBooks by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ad09af3ea188191a8e1216114857c5b)** — Analyze your QuickBooks data
+- **[Quickchat AI](https://chatgpt.com/plugins/plugin_asdk_app_6a4656c688748191be4c5247fb0d5dfc)** — Build and manage AI Agents
+- **[QuickGen](https://chatgpt.com/plugins/plugin_asdk_app_6b0254cad75c81919a7d8a44b58fbf56)** — Create art from your words.
+- **[QuickInvoice](https://chatgpt.com/plugins/plugin_asdk_app_6ac3ac6f1a408191b89841e495b802e4)** — Professional PDF invoices
+- **[Quicknode](https://chatgpt.com/plugins/plugin_asdk_app_69ca79775c848191a5f1e538e77aedbb)** — Quicknode for OpenAI Builders
+- **[QuickQuote](https://chatgpt.com/plugins/plugin_asdk_app_6af96f6c83c0819197e9c141eb45860b)** — Projects, schedules and hours
+- **[QuickStage](https://chatgpt.com/plugins/plugin_asdk_app_6abe6627403481919c31706d1b96cd7b)** — AI staging for listing photos
+- **[QuickStart](https://chatgpt.com/plugins/plugin_asdk_app_6abe4e4c028c8191bb23b163c55ef780)** — Connect to NetSuite QuickStart
+- **[Quicktion](https://chatgpt.com/plugins/plugin_asdk_app_6acfcc1e8724819180f16000b7553c1c)** — Save emails to Notion & more
+- **[Quiki](https://chatgpt.com/plugins/plugin_asdk_app_6ae9ea124cd481918a06738eefb29aa6)** — Remember videos you've saved
+- **[Quilia](https://chatgpt.com/plugins/plugin_asdk_app_6a1df115ed9481918e3f8d406b5fa967)** — AI Case Manager
+- **[Quillm](https://chatgpt.com/plugins/plugin_asdk_app_6ac06f8737708191bcfe442e589744c2)** — Pages your agents keep current
+- **[Quilt Block Lab](https://chatgpt.com/plugins/plugin_asdk_app_6af428f494bc8191aef0a16b2928d1dd)** — Calculate quilt block cuts
+- **[QuiltLab](https://chatgpt.com/plugins/plugin_asdk_app_6ae0a8e92c248191a26c548d64e95dfa)** — Design quilts, manage library
+- **[Quilty](https://chatgpt.com/plugins/plugin_asdk_app_6a91e12001688191808d42f87031d6c3)** — Read screenplay analyses
+- **[Quin](https://chatgpt.com/plugins/plugin_asdk_app_69e964c955a881919d6f1e9c2bc59454)** — Meet your dream assistant
+- **[QuintoAndar](https://chatgpt.com/plugins/plugin_asdk_app_6967a44d66348191b91c9bf4e417794e)** — Find your ideal home
+- **[QuipAssist CMMS](https://chatgpt.com/plugins/plugin_asdk_app_6adb7543cfe88191ae6c535fb1c9a8e5)** — Maintenance & work orders
+- **[QuiRecrute](https://chatgpt.com/plugins/plugin_asdk_app_6af189c066548191be62c527caa467e0)** — Job offers in France
+- **[QuiverQuant](https://chatgpt.com/plugins/plugin_asdk_app_6af23129bd50819181e3e72c288b6e29)** — Alternative market data
+- **[Quiz Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b043515546481919fe462c82520043e)** — Plan, print and review quizzes
+- **[Quiz Maker for Blooket](https://chatgpt.com/plugins/plugin_asdk_app_6b0e2162e58881919f1d43dbf3d34a49)** — Question sets ready to import
+- **[Quiz Maker for Canvas](https://chatgpt.com/plugins/plugin_asdk_app_6b0e20f30240819183e146cf0d4d7092)** — QTI quizzes with answer keys
+- **[Quiz Maker for Google Forms™](https://chatgpt.com/plugins/plugin_asdk_app_6b0c9b668af48191b0e68bc037c40505)** — Graded tests from PDF or notes
+- **[Quiz Maker for Moodle](https://chatgpt.com/plugins/plugin_asdk_app_6b0e21b1e784819184615ed9b88d6882)** — Moodle XML & GIFT quiz files
+- **[Quiz My Notes by Trivana](https://chatgpt.com/plugins/plugin_asdk_app_6a616525e168819184dcc838cdc44f54)** — Practice tests for any exam
+- **[QuizFlight](https://chatgpt.com/plugins/plugin_asdk_app_69b479dd28188191b60241d6a4a534f2)** — Create and run live quizzes
+- **[Quizgecko](https://chatgpt.com/plugins/plugin_asdk_app_6a8740c2f4288191bdbcdf40d2983858)** — Create and edit study courses
+- **[QuizLink](https://chatgpt.com/plugins/plugin_asdk_app_6ae7ac3bbdfc819194546cd33f0c352b)** — Turn dead time into skills
+- **[QuizMe - Learn & Test Anything](https://chatgpt.com/plugins/plugin_asdk_app_6ad37664b3c88191969296ecc65da8a7)** — Multiple-choice, true/false...
+- **[QuizOffice](https://chatgpt.com/plugins/plugin_asdk_app_6ad3577bbfc88191b790bb8cb3352b22)** — AI worksheets for teachers
+- **[quizquiz.co - Pub Quiz Maker](https://chatgpt.com/plugins/plugin_asdk_app_6af9fcf89eb88191928d75c71d0fd87c)** — Free pub quizzes from chat
+- **[QuizStage](https://chatgpt.com/plugins/plugin_asdk_app_69fcae9e0fdc8191b7a161a2a3cfab1c)** — Edit quiz shows
+- **[QuizyPilot](https://chatgpt.com/plugins/plugin_asdk_app_6b08048ecfcc8191900783be2f5d71f3)** — Build product quizzes
+- **[Quizzy](https://chatgpt.com/plugins/plugin_asdk_app_6afe27155c148191ac8c3bf6a58b02db)** — Classroom and live quizzes
+- **[Qulture](https://chatgpt.com/plugins/plugin_asdk_app_6a8c9803ab64819190eacdbf152b3e02)** — Play general knowledge quizzes
+- **[Quo](https://chatgpt.com/plugins/plugin_asdk_app_69e6af3297d88191b4925772c50df286)** — Give your agent a phone
+- **[Quok](https://chatgpt.com/plugins/plugin_asdk_app_6a799b3783a08191af15208564b6dc6d)** — Shared family calendar & lists
+- **[Quokit](https://chatgpt.com/plugins/plugin_asdk_app_6ad8d5e7a39c819180c42f7faccf01c6)** — Gift lists without double-ups
+- **[Quorum](https://chatgpt.com/plugins/plugin_asdk_app_6afd19fa9da88191856f14bcd3cc2b0c)** — Policy data from your Quorum
+- **[Quotain](https://chatgpt.com/plugins/plugin_asdk_app_6ac6d7da389c8191847883f7b291dd68)** — Practice your sales calls
+- **[Quotaline Commissions](https://chatgpt.com/plugins/plugin_asdk_app_6ac10385fbc48191a4b33bd86b47abff)** — Commission payouts, statements
+- **[Quote Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b05c6fa33748191b0119bd38af0af5b)** — Estimate line-item quotes
+- **[Quote Clarification Draft](https://chatgpt.com/plugins/plugin_asdk_app_6ad218ff78c881918bd256238f248b55)** — Know what to ask a supplier
+- **[Quote Revision Diff](https://chatgpt.com/plugins/plugin_asdk_app_6ad218ff4dd08191b723c5b887a00a37)** — See changes in a new quote
+- **[Quote Unit Cost Normalize](https://chatgpt.com/plugins/plugin_asdk_app_6ad2185fba90819191d506a6d5763151)** — Compare prices per unit
+- **[QuoteCraft AI](https://chatgpt.com/plugins/plugin_asdk_app_69d2ab5058c08191b7134f3398932476)** — Generate quotes and estimates
+- **[Quoted](https://chatgpt.com/plugins/plugin_asdk_app_6961340b9ef08191b3b6bc3930b80e09)** — See any quote
+- **[Quoted Total Cost Compare](https://chatgpt.com/plugins/plugin_asdk_app_6ad21857db348191bbbfb62d3d3f5096)** — Compare full quoted costs
+- **[QuotedPart](https://chatgpt.com/plugins/plugin_asdk_app_6adbcb1197008191ab8c9ebc7d448ea0)** — Price machined parts from CAD
+- **[QuoteIQ](https://chatgpt.com/plugins/plugin_asdk_app_6af79ceb13c88191a2cf3f3936f46c32)** — Manage quotes, jobs & invoices
+- **[QuoteTern Sales Quote Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b080f2981708191a762b9e2f95106b8)** — Calculate and export quotes
+- **[Quotient](https://chatgpt.com/plugins/plugin_asdk_app_6a70ca16fd8c81919b5cf5fd3d615267)** — GTM & marketing automation
+- **[quran.ai](https://chatgpt.com/plugins/plugin_asdk_app_69aca72176f4819197186bc55da38fe0)** — Interactive tools by quran.com
+- **[Qurani.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ae20c29f6fc8191854c51d8d814289f)** — Read, study and hear the Quran
+- **[quso.ai](https://chatgpt.com/plugins/plugin_asdk_app_6affffcd75f48191a6f95279ac072cb5)** — AI clips for TikTok and Shorts
+- **[Qwikyo](https://chatgpt.com/plugins/plugin_asdk_app_6a96e832461c81919cb43fb6c718d03a)** — Find local service providers
+- **[Qwilr](https://chatgpt.com/plugins/plugin_asdk_app_6acc401fd5788191aa493538da0775fa)** — Create and track proposals
+- **[QynTro AI](https://chatgpt.com/plugins/plugin_asdk_app_6ab83586ab888191b8b098a9dcb359ee)** — Create images, video and music

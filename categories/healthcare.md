@@ -1,0 +1,327 @@
+# Healthcare plugins for ChatGPT
+
+321 plugins in the **Healthcare** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Health](https://chatgpt.com/plugins/plugin_connector_1p_e569f8b8dfd08191903c9bd2cd7da9ac)** — Explore your health data
+- **[Hevy](https://chatgpt.com/plugins/plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d)** — Gym workout plans and insights
+- **[COROS](https://chatgpt.com/plugins/plugin_asdk_app_6a0694cbb2608191bbefb74ba810ab68)** — Know your training. Plan ahead
+- **[Fitness AI Connector](https://chatgpt.com/plugins/plugin_asdk_app_69beacb8780c81919104bb111b56346b)** — AI coach for your Garmin data
+- **[Tredict](https://chatgpt.com/plugins/plugin_asdk_app_69aef5b699a0819184512d57743fc1cd)** — Analyze workouts, create plans
+- **[Calorie Tracker](https://chatgpt.com/plugins/plugin_asdk_app_69b5c48a72348191b3ad5abf6ec5dbfb)** — Track your food and calories
+- **[freddy health](https://chatgpt.com/plugins/plugin_asdk_app_6a322b52a82c8191b7fb653f9e9f7891)** — Health memory & workout plans
+- **[Caliber](https://chatgpt.com/plugins/plugin_asdk_app_6a05e8f22d408191b13ba3897157f6df)** — Analyze your fitness data
+- **[LiftTrack](https://chatgpt.com/plugins/plugin_asdk_app_6999ccabf45481919788bd190c6be537)** — Weightlifting For Garmin
+- **[Calories Club](https://chatgpt.com/plugins/plugin_asdk_app_696ccd5e83948191a9f85f135cd84746)** — Track meals and nutrition
+- **[Motra](https://chatgpt.com/plugins/plugin_asdk_app_69c0f4fb93188191bd6bbbde9559dbe2)** — Your personal AI Trainer
+- **[MyFitnessPal](https://chatgpt.com/plugins/plugin_asdk_app_6945d9d84c5c8191a28343ae9d7b6e8b)** — Generate meal plans, recipes, and personalized nutrition guidance
+- **[Fitbod](https://chatgpt.com/plugins/plugin_asdk_app_695c64b1d0f08191a1b440a5329b8b95)** — Get your next workout
+- **[SnapCal](https://chatgpt.com/plugins/plugin_asdk_app_6a1a6a74469c8191abce3a53a4a08c85)** — Calories, macros and weight
+- **[FitAI Pro](https://chatgpt.com/plugins/plugin_asdk_app_6a014275060c81919efb76bf2c381fbc)** — Build workouts and log sets
+- **[Healthier](https://chatgpt.com/plugins/plugin_asdk_app_69c320d803048191bc2682ea9ff3e5fa)** — Nutrition & everyday habits
+- **[Habitify](https://chatgpt.com/plugins/plugin_asdk_app_6943bb30f9248191b2c1a32eb46c3721)** — Build new habits & routines
+- **[MoveMate: Gym Workout Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6a7b250ad83c8191a519b763350af4e9)** — Plan, log and analyze workouts
+- **[Insight Timer](https://chatgpt.com/plugins/plugin_asdk_app_6985455f9ad48191954c37eddafc782d)** — Meditation and Sleep Library
+- **[Performance Signal](https://chatgpt.com/plugins/plugin_asdk_app_6a4eda49a1c08191b662a0adb444785a)** — Strava & Garmin run analysis
+- **[Trainerrr](https://chatgpt.com/plugins/plugin_asdk_app_6a356725f034819186580eaee90be08d)** — Track fitness
+- **[Pregnancy Progress](https://chatgpt.com/plugins/plugin_asdk_app_6967cd60dfb881918c8632682eb53f09)** — See how your baby's doing
+- **[WeightWise](https://chatgpt.com/plugins/plugin_asdk_app_694c425bfd788191ad1cc96bc6dc6dc6)** — BMI, body fat, and more...
+- **[Face Yoga](https://chatgpt.com/plugins/plugin_asdk_app_694486450ee48191947982ba68fbe34f)** — Face Yoga Routines
+- **[Calorie Tracker Guide](https://chatgpt.com/plugins/plugin_asdk_app_69d5b483b1648191b898e649c63120d5)** — Find the right calorie tracker
+- **[Calio](https://chatgpt.com/plugins/plugin_asdk_app_6a54f48500048191962a1b2501712ed0)** — Recipe and meal ideas
+- **[Flow State](https://chatgpt.com/plugins/plugin_asdk_app_69fba9b0478081919b350556a92f0f77)** — Plan endurance training
+- **[NyquistAI](https://chatgpt.com/plugins/plugin_asdk_app_6944a6ce46408191b38807bc5444b5be)** — Latest FDA medical device info
+- **[Pacing: Run Coach & Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6a1c40469b288191949dd4cbd593062f)** — Run ChatGPT workouts on phone
+- **[Breethe Meditations Made 4 You](https://chatgpt.com/plugins/plugin_asdk_app_694472f7a6a8819195b99aa54a5f65d0)** — Personalized meditations, now!
+- **[Sleep Cycle](https://chatgpt.com/plugins/plugin_asdk_app_6947bfc48dc8819191a8f348b82f7c32)** — Relaxing sounds to fall asleep
+- **[BurnFat – Calorie Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6a5f8aa139f88191afa476c7ac305b82)** — Plan calories and macros
+- **[All My Affirmations](https://chatgpt.com/plugins/plugin_asdk_app_69986d07e1ac81918bde49ce8f369bc4)** — Help yourself thrive
+- **[Achieve Harmony](https://chatgpt.com/plugins/plugin_asdk_app_6960fb1045f48191926992518dc560a8)** — Guided breathing widget
+- **[Pearl Pet Care](https://chatgpt.com/plugins/plugin_asdk_app_6a05da76baa881918eb0e2e896dfd859)** — Vet-verified pet answers
+- **[Miracle Of Mind](https://chatgpt.com/plugins/plugin_asdk_app_69ccfda778f8819191c92dcb0c1dd879)** — Meditate with Sadhguru
+- **[DREAMHALL](https://chatgpt.com/plugins/plugin_asdk_app_6a65fc65294c8191b306618292a86166)** — Private self-care workspace
+- **[Selah - Bible stories](https://chatgpt.com/plugins/plugin_asdk_app_694e2f3a73d08191bdbb12dcd8e6c3e3)** — Bible sleep & meditation
+- **[UltraFit360](https://chatgpt.com/plugins/plugin_asdk_app_6a4441e73e1081919290c5c6c9d6ca3a)** — Your AI fitness coach
+- **[Cal Plus](https://chatgpt.com/plugins/plugin_asdk_app_6a821a02f1848191acb4db6f1e61166f)** — Personal Nutrition Coach
+- **[PlateLens](https://chatgpt.com/plugins/plugin_asdk_app_6a5e5164c85481919a6d30a9d8923a32)** — PlateLens AI calorie insights
+- **[StrengthCode](https://chatgpt.com/plugins/plugin_asdk_app_6a1da3a293708191bf050c94add006a2)** — Program and lift tools
+- **[Dr Nutrition](https://chatgpt.com/plugins/plugin_asdk_app_6a719296b0488191a65d22da3c60908e)** — Shop nutrition products
+- **[Joules](https://chatgpt.com/plugins/plugin_asdk_app_6a1f143cbbec81918a4a819eb9c40c7e)** — Cycling plans and debriefs
+- **[Purely Snacks](https://chatgpt.com/plugins/plugin_asdk_app_6a11013996a4819183acd7147f86f8a4)** — Find healthy snacks
+- **[Nexus: Calories & Workouts](https://chatgpt.com/plugins/plugin_asdk_app_6a493b5778c48191a691705785c6feba)** — Track macros, plan workouts
+- **[Bella Noor Skin Concierge](https://chatgpt.com/plugins/plugin_asdk_app_69f7a6cbc8948191bb18606d6f627d69)** — Pick your NYC facial
+- **[Endorphins Running](https://chatgpt.com/plugins/plugin_asdk_app_69948e6d48048191a6502a2aa0970c60)** — Personal running insights
+- **[InnoSupps](https://chatgpt.com/plugins/plugin_asdk_app_69f4f17f56948191900667c6f298a59d)** — Personalized supplement
+- **[SmartSpectra](https://chatgpt.com/plugins/plugin_asdk_app_6a712c7cfafc819197f92ee860afe566)** — Contactless vitals, any camera
+- **[Zumba](https://chatgpt.com/plugins/plugin_asdk_app_6957f7b0146081919810c8f1fbbccf45)** — Find Zumba classes
+- **[Telo](https://chatgpt.com/plugins/plugin_asdk_app_6ac2654478188191852e8f877e2b7452)** — Apple Health from your iPhone
+- **[GLHF: GymLog, Health & Fitness](https://chatgpt.com/plugins/plugin_asdk_app_6a8b0f2b92d88191b1cf0a836a364f5c)** — Health & Fitness
+- **[Sphere Calorie Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6a931ff2fcec8191998b63987d3baa27)** — Log meals and track calories
+- **[Simple Muscle: Workout Planner](https://chatgpt.com/plugins/plugin_asdk_app_6a4ec67291f88191af3860a1b7dfe77f)** — Workout planner & tracker
+- **[Rhizome AI](https://chatgpt.com/plugins/plugin_asdk_app_6a63bad25528819187bf1eeabd8a9af3)** — Cited FDA & EMA Answers
+- **[Running Workout](https://chatgpt.com/plugins/plugin_asdk_app_6abcc9dafe588191b01d7f11908028cb)** — Coach and schedule workouts
+- **[rit.run](https://chatgpt.com/plugins/plugin_asdk_app_6a23ca3985e881918799f80cd2eb574e)** — Run coaching summaries
+- **[BurnWeek](https://chatgpt.com/plugins/plugin_asdk_app_6a57f362b92481919c078e433776903d)** — AI calorie counter, food diary
+- **[84asana](https://chatgpt.com/plugins/plugin_asdk_app_6aa54086f8d88191826606dd2b2ad935)** — Classical yoga for beginners
+- **[Volm](https://chatgpt.com/plugins/plugin_asdk_app_6a9693789da88191b17bf11d731ee5ed)** — Plan workouts, review progress
+- **[NutriSave](https://chatgpt.com/plugins/plugin_asdk_app_6a759567dbbc8191b64358deb145619a)** — Piani alimentari e ricette
+- **[Sweat & Tonic](https://chatgpt.com/plugins/plugin_asdk_app_6a5519d3f9c88191997869b615b79d51)** — Answers about Sweat & Tonic
+- **[Pregnancy Wheel](https://chatgpt.com/plugins/plugin_asdk_app_6a4a695cc0f881918e9e0dc4c6fc37c5)** — Pregnancy week calculator
+- **[Do Workout](https://chatgpt.com/plugins/plugin_asdk_app_6a9fffd4450c8191a8fe57655c9df0b2)** — Review your workout progress
+- **[Kalori: Chat Nutrition Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6abd1cefcb8c8191be9e37d1a9dfdea3)** — Nutrition for 520+ JP chains
+- **[INCREMNT Training](https://chatgpt.com/plugins/plugin_asdk_app_6a76ca9c0ee081918d96cbe17fbc2014)** — Understand and plan training
+- **[STREEQ](https://chatgpt.com/plugins/plugin_asdk_app_6a81c86ce83c8191b9328004f466c169)** — Your fitness record in ChatGPT
+- **[Vertical](https://chatgpt.com/plugins/plugin_asdk_app_6a61c5760fc08191932dbd30225194e1)** — Train and sync to your watch
+- **[Stress Platform: Health Coach](https://chatgpt.com/plugins/plugin_asdk_app_6a7f2b964c808191a468209c1453de1c)** — Personal health data insights
+- **[PaceKeeper AI](https://chatgpt.com/plugins/plugin_asdk_app_6a74879adef48191b026c7e5dd666694)** — Training & recovery insights
+- **[instingo - Schritte Challenge](https://chatgpt.com/plugins/plugin_asdk_app_6a2eafd2d4bc8191abac485e43831411)** — Schritte Challenge für Teams
+- **[Eixo Run](https://chatgpt.com/plugins/plugin_asdk_app_6a65504e33f081918690b272244b74d8)** — Training insights
+- **[Lightweight](https://chatgpt.com/plugins/plugin_asdk_app_6a70f280e1a08191bf1995c56f59ce75)** — Training insights & routines
+- **[StrengthLog](https://chatgpt.com/plugins/plugin_asdk_app_6ac4da85538c8191a665f3dc9b967ac0)** — Review and plan your workouts
+- **[DrugBank](https://chatgpt.com/plugins/plugin_asdk_app_69de842128008191a89b8568406633d9)** — Analyze drug intelligence
+- **[Oasis Health](https://chatgpt.com/plugins/plugin_asdk_app_6ac099f97cfc81918770b93d03f51ab8)** — Packaged food health scores
+- **[Coach to Wrist](https://chatgpt.com/plugins/plugin_asdk_app_6ac8b0ce710081919f81c75bb70815d8)** — Plan and analyse your workouts
+- **[Athlete Space](https://chatgpt.com/plugins/plugin_asdk_app_6ac7ec661bd48191b7501837279e9b11)** — Training plans and lifting
+- **[Joti](https://chatgpt.com/plugins/plugin_asdk_app_6a97be305050819192a4130e3e3acedc)** — AI workout planning & tracking
+- **[Lila Perimenopause Meals](https://chatgpt.com/plugins/plugin_asdk_app_6abdebbe231881918d5a4c194286674d)** — Perimenopause recipes & plans
+- **[SisuLift](https://chatgpt.com/plugins/plugin_asdk_app_6abe891c7a9081919a28294943cd0d33)** — Gym programs that progress
+- **[Food Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ad1fd90533481918aa436773bb5d2e5)** — Log meals and see what's left
+- **[What’s My Attachment Style?](https://chatgpt.com/plugins/plugin_asdk_app_6abdedfa3de08191acaf2c0153753cb3)** — Explore your attachment style
+- **[Healthy Food Guide](https://chatgpt.com/plugins/plugin_asdk_app_6a91b00d22c88191b9087658d3469d3d)** — Find healthier packaged foods
+- **[NAFA](https://chatgpt.com/plugins/plugin_asdk_app_6a9aa47d0d1c8191892f3c652f91ffac)** — Workouts and food logging
+- **[PB-Runner Running Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ad22db7800c8191a3e01977eadeebca)** — AI running coach for your runs
+- **[rit.run](https://chatgpt.com/plugins/plugin_asdk_app_6a8d75a67bfc8191aeb2a2d21f9d8cd2)** — Run coaching summaries
+- **[WODone](https://chatgpt.com/plugins/plugin_asdk_app_6a801ee38924819188767f77d6d131ff)** — Log your WODs from a photo.
+- **[AI Calorie Counter by BodyPal](https://chatgpt.com/plugins/plugin_asdk_app_6aba026862608191b268ef2016e94493)** — Track calories and macros
+- **[Supplement Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6ac096e64b888191b03d57982429c36e)** — Supplement evidence research
+- **[FindMyKOL](https://chatgpt.com/plugins/plugin_asdk_app_6ac91ee70ddc8191bfda207d512bb6ad)** — Find pharma KOLs fast
+- **[Liftory](https://chatgpt.com/plugins/plugin_asdk_app_6ace204ad1008191843119e6108f7254)** — Training & nutrition coaching
+- **[Zone2AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac03294d61c8191a16764ef941cf798)** — Your real Zone 2 heart rate
+- **[TRAINEDBY](https://chatgpt.com/plugins/plugin_asdk_app_6a81c77c81408191b3d46d3906b2fb88)** — Coach from verified records
+- **[Infinite State](https://chatgpt.com/plugins/plugin_asdk_app_6abe71189cdc81919315e2e0f9cd931a)** — Wellness meditation sessions
+- **[FormBlends Companion](https://chatgpt.com/plugins/plugin_asdk_app_6ac69e0bfdd0819183e8024e6934c381)** — Peptide math, meals & workouts
+- **[ARVO](https://chatgpt.com/plugins/plugin_asdk_app_694963868a688191bfbab654b48bce14)** — AI workout coach
+- **[How We Feel](https://chatgpt.com/plugins/plugin_asdk_app_6ac57d436df88191be3f524804e90a6c)** — Find words for how you feel
+- **[HealthX](https://chatgpt.com/plugins/plugin_asdk_app_6ad8f16323c88191a280c6e434fb2330)** — Your health, in perspective
+- **[gFit Home Workouts](https://chatgpt.com/plugins/plugin_asdk_app_6aabc7935dd08191b374dfe5cffa8f19)** — Guided home workouts
+- **[Eating Buddy](https://chatgpt.com/plugins/plugin_asdk_app_6ac33d3e34c881919963a4172bbf1565)** — Ask about your food journal
+- **[Ovari](https://chatgpt.com/plugins/plugin_asdk_app_6ab7656cc794819182df857a29078be3)** — Perimenopause insights
+- **[Match with Care](https://chatgpt.com/plugins/plugin_asdk_app_69cbe10967a48191b7cc2ab3ddd1b4b4)** — UK elderly care consultant
+- **[Calisthenics-Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ac4a43592688191889ed89a41494c0d)** — Calisthenics training coach
+- **[Lion Lift](https://chatgpt.com/plugins/plugin_asdk_app_6ac1d5f6ff948191810918cb65f41a97)** — AI-assisted workout planning
+- **[Clynevia Booking](https://chatgpt.com/plugins/plugin_asdk_app_6ac6679c117c819180aab6df2b912d56)** — Book a nutrition clinic visit
+- **[KiloJ](https://chatgpt.com/plugins/plugin_asdk_app_6ac323826dec8191bc3ddb15a7b86831)** — Calorie & nutrition tracker
+- **[Katori](https://chatgpt.com/plugins/plugin_asdk_app_6abe3d7728b48191a3fe52d6aa39a016)** — AI food diary for Indian meals
+- **[Foodzilla](https://chatgpt.com/plugins/plugin_asdk_app_6ab49f62cc448191b99ae68b04ed02c1)** — Plan meals, run your practice
+- **[Lyfta](https://chatgpt.com/plugins/plugin_asdk_app_6af6e699e690819182d134aa2ff55f7d)** — Review and plan workouts
+- **[ClinMatch](https://chatgpt.com/plugins/plugin_asdk_app_6ad5209403d08191989d3f273a8a0c0f)** — Supervised dental cleanings
+- **[Cronometer](https://chatgpt.com/plugins/plugin_asdk_app_6ae279585f808191affab8de1adde624)** — Nutrition, understood.
+- **[Jefit](https://chatgpt.com/plugins/plugin_asdk_app_6af264f43aac8191ba21ec912853191f)** — Workout plans & history
+- **[Alkemy](https://chatgpt.com/plugins/plugin_asdk_app_6ac6e51ade3c8191884172cae9ad7deb)** — Fitness training with a coach
+- **[Welltory](https://chatgpt.com/plugins/plugin_asdk_app_6acce26066348191aa40fdde33405bf0)** — Your Welltory health data
+- **[athletedata](https://chatgpt.com/plugins/plugin_asdk_app_6abe89c570a08191a6b190d896b524a1)** — Reads the apps you train with
+- **[ATHLO](https://chatgpt.com/plugins/plugin_asdk_app_6abd7ddbc5dc81919536a6fc28d347d8)** — Find wellness that fits
+- **[Joy2Move Home Exercise Library](https://chatgpt.com/plugins/plugin_asdk_app_6acd0ffd58fc8191b921e6153d235992)** — Find and watch exercise demos
+- **[Almanac](https://chatgpt.com/plugins/plugin_asdk_app_6ada797563908191b8f7f3fd83159ff7)** — Medical evidence & calculators
+- **[Shape Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6ad65fec72a08191a21f92c4e366e419)** — Plan training, sync to watch
+- **[Capital Health](https://chatgpt.com/plugins/plugin_asdk_app_6aad1837bd2481919c6e8d03d4d50d91)** — Find sports nutrition
+- **[Eight Sleep](https://chatgpt.com/plugins/plugin_asdk_app_6ae0c1c7c4788191a31478da7f43a747)** — Your sleep, Pod and alarms
+- **[iBody](https://chatgpt.com/plugins/plugin_asdk_app_6a94849276e08191b2ba2fabc4aa46e7)** — Find gyms & classes in Poland
+- **[Zelta Steps to Calories](https://chatgpt.com/plugins/plugin_asdk_app_6ac1b165f6008191a4035c2635695f28)** — Steps to Calories
+- **[YouCaps PT](https://chatgpt.com/plugins/plugin_asdk_app_6ac3f4d71da081918e667c0d123fe5fe)** — Train smarter. Live stronger.
+- **[Acta Fit](https://chatgpt.com/plugins/plugin_asdk_app_6ac8610834848191be960df8ac34a0b5)** — Ask about your training log
+- **[Zelta BMI for Indians](https://chatgpt.com/plugins/plugin_asdk_app_6ac13bff3f98819195e4224659f8b616)** — BMI for Indians
+- **[Mutant Genomics](https://chatgpt.com/plugins/plugin_asdk_app_6ac98ae3eab08191b622f7a6939acf51)** — Compare DNA to health history
+- **[Zelta Protein Per Day](https://chatgpt.com/plugins/plugin_asdk_app_6ac1a776f7188191a57f4904679f6aa3)** — Protein Per Day
+- **[DailyFuel](https://chatgpt.com/plugins/plugin_asdk_app_6ab957ec996481919ed6e51194f03454)** — Tu diario de comidas
+- **[Lezonder](https://chatgpt.com/plugins/plugin_asdk_app_6ac582946b2881918d21a7b76de717b0)** — See if your sleep is improving
+- **[Zelta Daily Calorie Target](https://chatgpt.com/plugins/plugin_asdk_app_6ac194381dfc819198319b570754a1aa)** — Daily Calorie Target
+- **[Let's Workout](https://chatgpt.com/plugins/plugin_asdk_app_6adbae43c6d48191bee43e288bdd3d4c)** — Your strength-training log
+- **[One More Day](https://chatgpt.com/plugins/plugin_asdk_app_6abecf7e32948191acbbf4e262fe8f05)** — Plan, log and track habits
+- **[SafeForm](https://chatgpt.com/plugins/plugin_asdk_app_6ab15170d69c81919713b58324a9f5b8)** — Vos questionnaires patients
+- **[Ziva](https://chatgpt.com/plugins/plugin_asdk_app_6ad62a23dda881919be3af3930615d35)** — Log meals and track nutrition
+- **[IntervalCoach](https://chatgpt.com/plugins/plugin_asdk_app_6a840aef28e0819183576d59093a1883)** — Plan and adjust your training
+- **[MyFitnessCoach](https://chatgpt.com/plugins/plugin_asdk_app_6aa2b1b1cd2881918d39e8db15ba9d5a)** — All in One Fitness Solution
+- **[UVLens](https://chatgpt.com/plugins/plugin_asdk_app_6ad09b02d7348191b6996a36cd9b730b)** — UV forecasts and burn times
+- **[Pump](https://chatgpt.com/plugins/plugin_asdk_app_6ab6d87b7350819196c079d27d047856)** — Plan and analyze your workouts
+- **[Lupora](https://chatgpt.com/plugins/plugin_asdk_app_6ade7198add08191bbf8aa2577844d22)** — Plan and review your training
+- **[Push](https://chatgpt.com/plugins/plugin_asdk_app_6ae0b055ccd48191ab1e53c6a9936c86)** — Your training, connected
+- **[Vitalstat](https://chatgpt.com/plugins/plugin_asdk_app_6ac52902f47c81918b5ea10babf57e81)** — Wearable sleep & training data
+- **[Not So Dumbbell](https://chatgpt.com/plugins/plugin_asdk_app_6acf86c94744819187eb2d8364199e9e)** — Plan and adjust gym workouts
+- **[SnapRooster](https://chatgpt.com/plugins/plugin_asdk_app_6ad4b24ed9c48191afe2cb81b81ad72b)** — Your food log, in ChatGPT
+- **[Superlift](https://chatgpt.com/plugins/plugin_asdk_app_6ad3a8dfa548819196f130c518f18700)** — Plan, edit and log workouts
+- **[SuperLift](https://chatgpt.com/plugins/plugin_asdk_app_6ad7e816c238819180922691c4d9e280)** — Fitness workouts and plans
+- **[Ehsebha](https://chatgpt.com/plugins/plugin_asdk_app_6ab510ca0f688191aa9d0b4a1d61608f)** — Arabic food calorie calculator
+- **[YoPeak](https://chatgpt.com/plugins/plugin_asdk_app_6ad257c413c4819187e53171f5911795)** — Ask about your wearable data
+- **[Prizm](https://chatgpt.com/plugins/plugin_asdk_app_6ad28895baf481919543e773affa33b7)** — Your endurance training data
+- **[Wall Pilates Workouts at Home](https://chatgpt.com/plugins/plugin_asdk_app_6ad088c16e488191b63cc61a38dac1d5)** — 28-day challenge, no equipment
+- **[Vita Health Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ae8eb3941a08191851e33deca425295)** — Hospital records in one place
+- **[Performance Pathway](https://chatgpt.com/plugins/plugin_asdk_app_6ad1c9cc1a84819184bf66648e9a7e2c)** — Rutinas, agenda y tu día
+- **[MamaSkin: Pregnancy Skincare](https://chatgpt.com/plugins/plugin_asdk_app_6ad23331c3bc8191bec1862842cb3493)** — Pregnancy & breastfeeding info
+- **[Triathlon Pace](https://chatgpt.com/plugins/plugin_asdk_app_6acfd056321c81919bd119ce38359e0d)** — Triathlon races and training
+- **[intervl](https://chatgpt.com/plugins/plugin_asdk_app_6acfa52093888191b8da3867cb242b96)** — Plan workouts. Ride them.
+- **[JustGains](https://chatgpt.com/plugins/plugin_asdk_app_6ad7be3d12fc8191b1bc89a9fb501d08)** — Workouts, progress and meals
+- **[Transition](https://chatgpt.com/plugins/plugin_asdk_app_6abd6df1f6908191a61f22e0f0296e89)** — Run, bike & triathlon coach
+- **[IZeat](https://chatgpt.com/plugins/plugin_asdk_app_6ad21f70bd548191b7bb3c7e180e8771)** — Calorie tracker you talk to
+- **[Torr](https://chatgpt.com/plugins/plugin_asdk_app_6ae1432468bc81918c6e6b61ec51291e)** — Your workouts, built in Torr
+- **[Gymwork](https://chatgpt.com/plugins/plugin_asdk_app_6adb174af9c08191bc82d84a053ce076)** — Workout routines and programs
+- **[Diet Mate - Nutritional Memory](https://chatgpt.com/plugins/plugin_asdk_app_6ad709d523b081919f687339a4b58bd7)** — Analyze your meals and diet
+- **[Kibora](https://chatgpt.com/plugins/plugin_asdk_app_6ae90e99bca08191ba7b2740e0468905)** — Track calories & food patterns
+- **[Soulnests](https://chatgpt.com/plugins/plugin_asdk_app_6ad8d86360948191a5b0b022001cd8ff)** — Calm and self-discovery
+- **[Dial](https://chatgpt.com/plugins/plugin_asdk_app_6ade4b6937b88191b8368d3af05a0f53)** — Log meals and track macros
+- **[Allergen Detector](https://chatgpt.com/plugins/plugin_asdk_app_6aded07f0b0c8191a87ecb48d2edffd5)** — Allergy checks for products
+- **[Reppy](https://chatgpt.com/plugins/plugin_asdk_app_6ad229b224d081918d1a04576346ab2c)** — Your workout plans, in AI chat
+- **[Zolt Health](https://chatgpt.com/plugins/plugin_asdk_app_6ac01e6c4d148191bb01fb1389beb701)** — Food logging and nutrition
+- **[Primed](https://chatgpt.com/plugins/plugin_asdk_app_6abf486442748191a3ecb0b68253cfde)** — Endurance coaching & training
+- **[SetRep](https://chatgpt.com/plugins/plugin_asdk_app_6adfd5d5ef088191a563454b0afecb1e)** — Your strength-training log
+- **[Axis](https://chatgpt.com/plugins/plugin_asdk_app_6ac7ed02f418819188fc159211c28796)** — Your training, remembered
+- **[TrueCal Calorie Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6abdf3cf3dec81919dbe15de4c62c5b3)** — Log meals and track calories
+- **[CalorieGoals](https://chatgpt.com/plugins/plugin_asdk_app_6ae0a954ec2081918e03c57e80455d3b)** — Log meals by talking
+- **[Nutrimeniu](https://chatgpt.com/plugins/plugin_asdk_app_6aec28d02ec4819190ad7e4ca9a6e353)** — EU nutrition label calculator
+- **[wolf](https://chatgpt.com/plugins/plugin_asdk_app_6aced1f510048191b3041cb419158fe9)** — Training and recovery
+- **[Oracle HDI Overview](https://chatgpt.com/plugins/plugin_asdk_app_6af4f69a3d1881918a3b80779b927ced)** — Explore Oracle HDI
+- **[IdkRx](https://chatgpt.com/plugins/plugin_asdk_app_6abf0a3944bc81918dd34a519eddca0e)** — The Rx Availability Layer
+- **[NDIS Provider Review Directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac4698f676c81919c417d57915882cd)** — Find Australian NDIS providers
+- **[Task Treads: ADHD Planning](https://chatgpt.com/plugins/plugin_asdk_app_6af0487a8d2c8191906a3d52a88ef428)** — Break tasks into timed steps
+- **[Know My Meals](https://chatgpt.com/plugins/plugin_asdk_app_6ae4dd97ac84819198b4f8a00eae5b7f)** — Ask about your food log
+- **[Fitzap](https://chatgpt.com/plugins/plugin_asdk_app_6ad0c0822dac81919e12de446471393a)** — Training and nutrition
+- **[Label Scale: Nutrition](https://chatgpt.com/plugins/plugin_asdk_app_6af0489f31848191be0d63edd969e87f)** — Scale supplied nutrition facts
+- **[Pattern Plate: Diet Plans](https://chatgpt.com/plugins/plugin_asdk_app_6af048c009c48191bd02bbbca00761f2)** — Compare dietary constraints
+- **[Scout Health](https://chatgpt.com/plugins/plugin_asdk_app_6ae80a66561881919480a2c14f200595)** — Independent product scores
+- **[Gravitus](https://chatgpt.com/plugins/plugin_asdk_app_6abfc3dd55e0819193f42e1b160c1dee)** — Gym programs and lift ranks
+- **[Mimi Calories](https://chatgpt.com/plugins/plugin_asdk_app_6ae9dd7221248191b27e0287d33b1102)** — Calorie and macro tracker
+- **[Boulie](https://chatgpt.com/plugins/plugin_asdk_app_6aa3bfab4e7c81919bbc89e8a58b66e6)** — Plan and review training
+- **[0xCal](https://chatgpt.com/plugins/plugin_asdk_app_6aec9c76f07881919573863d998ba5b6)** — Track calories and macros
+- **[WLog Workout Planner](https://chatgpt.com/plugins/plugin_asdk_app_6aef241db4cc8191a6e8aad84f87d6f0)** — Workouts and meal logging
+- **[MelonHabit](https://chatgpt.com/plugins/plugin_asdk_app_6ac6744fe1ec8191a104ac1a6f85a76a)** — Your skin selfie diary
+- **[Rest Window: Sleep Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af0489f15908191bfa5f889b18a9c40)** — Plan sleep and wind-down times
+- **[metri: Calorie & Macro Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ae24c42c1608191b46a29ddbcfcae2c)** — Track calories and macros
+- **[WeightWise](https://chatgpt.com/plugins/plugin_asdk_app_6ae75e7882908191ad5cef672d351725)** — BMI, body fat, and more...
+- **[F3D GPT](https://chatgpt.com/plugins/plugin_asdk_app_6adc42521df48191b628afe1978b0dad)** — Food diary, recipes and fridge
+- **[DiaLeve](https://chatgpt.com/plugins/plugin_asdk_app_6ade98ef3b808191a340be1a1bb586a4)** — Sua alimentação no ChatGPT
+- **[GoodSet](https://chatgpt.com/plugins/plugin_asdk_app_6ae9fa1a19648191947d22e4efcf608c)** — Track workouts and nutrition
+- **[Marrow Health](https://chatgpt.com/plugins/plugin_asdk_app_6afdc420fde88191bd90589607f94696)** — Read and log your health data
+- **[PetThread](https://chatgpt.com/plugins/plugin_asdk_app_6ae95caac2688191ac097ffd6613f900)** — Your pets' vet records
+- **[Mizar](https://chatgpt.com/plugins/plugin_asdk_app_6af3db73725881918232cd28c0629b83)** — Your strength training log
+- **[Nutrition & Fitness Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af0a6f2a6008191a0c4a5fe258306ad)** — Calories, macros & workouts
+- **[Condi](https://chatgpt.com/plugins/plugin_asdk_app_6ae0be38913c8191bdb97812803e6b55)** — Check your condition and HRV
+- **[AskCycle](https://chatgpt.com/plugins/plugin_asdk_app_6aec8b99b88c81918fc3fefe6c555ccf)** — Period tracker you talk to
+- **[Night Ledger: Sleep Diary](https://chatgpt.com/plugins/plugin_asdk_app_6af048a884148191b2a0fa7c9a9aa295)** — Calculate sleep diary totals
+- **[adidas Running](https://chatgpt.com/plugins/plugin_asdk_app_6ab23ca8021c8191bbaa9ee3fd2b9b4d)** — Plans by running experts
+- **[SkinGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae90383b078819184b4d571e93f9197)** — Skincare routines that adapt
+- **[xdumbel](https://chatgpt.com/plugins/plugin_asdk_app_6ad5c68b9c78819196ae7054288f76e7)** — Track workouts and nutrition
+- **[YouCal - AI Calorie Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6adf4ce3fe7081919827b578e9ace968)** — Track calories by chatting
+- **[VeriMom](https://chatgpt.com/plugins/plugin_asdk_app_6ac12a3a38b08191a87b6c3597e14cea)** — Pregnancy-safe skincare
+- **[What Did I Eat](https://chatgpt.com/plugins/plugin_asdk_app_6ad5615e40b08191bcbee1043ae0fdc9)** — Log meals and daily calories
+- **[WellVue Sleep and Energy](https://chatgpt.com/plugins/plugin_asdk_app_6aeb88fc0b848191bcbc5af00deba039)** — Plan your sleep and your day
+- **[Day.new](https://chatgpt.com/plugins/plugin_asdk_app_6a9da9955aa88191914c3d0813de3cdc)** — Track nutrition and habits
+- **[Stateshift](https://chatgpt.com/plugins/plugin_asdk_app_6afcced36dbc8191885c2b3af6c3fe63)** — Guided breath and body audio
+- **[ServiceForge](https://chatgpt.com/plugins/plugin_asdk_app_6ad8fd0ce320819193b71a9e466d6b2c)** — Medical device repair lookups
+- **[Food Diary](https://chatgpt.com/plugins/plugin_asdk_app_6ad4c475b6088191a1b8b0d218f32d94)** — Your personal food diary
+- **[Yazio](https://chatgpt.com/plugins/plugin_asdk_app_6b09429feffc81919d8ecb293291a876)** — Track calories and nutrition
+- **[Forma](https://chatgpt.com/plugins/plugin_asdk_app_6ad156dcec6081918131ce58605dc833)** — From conversation to workout
+- **[MM Nutrition](https://chatgpt.com/plugins/plugin_asdk_app_6aefa17f2a648191bf8be87e846674ff)** — Your diary and nutrition goals
+- **[Nursa](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c83acadc8191a827cddc39a076a3)** — Plan & Post PRN nursing shifts
+- **[GymEvo](https://chatgpt.com/plugins/plugin_asdk_app_6af86778f3ac8191b48f102b8c06fe4f)** — Build and edit training plans
+- **[Trials Within Reach](https://chatgpt.com/plugins/plugin_asdk_app_6ae9be198f1c8191b77b051226b9291e)** — Explore public clinical trials
+- **[AlphaCitation](https://chatgpt.com/plugins/plugin_asdk_app_6afffa4515448191a434c0823c565f68)** — Verify drug approvals & labels
+- **[P.R.O.](https://chatgpt.com/plugins/plugin_asdk_app_6ad22f791530819196ed668dfdbf6909)** — Your fitness, in conversation
+- **[Shape Journey](https://chatgpt.com/plugins/plugin_asdk_app_6ab9cde238288191841cf1544942d5db)** — Connect your fitness story
+- **[Platenuvo](https://chatgpt.com/plugins/plugin_asdk_app_6af1986bdae48191aa8c43475c2fbaac)** — Meal plans & saved profiles
+- **[Hypnothera](https://chatgpt.com/plugins/plugin_asdk_app_6ae191212a4481919b488520b8a6c567)** — Personalized hypnosis
+- **[GRO](https://chatgpt.com/plugins/plugin_asdk_app_6adfdcb6689c8191ba64f6a8be22c862)** — Your workouts and plans
+- **[NutriLOG](https://chatgpt.com/plugins/plugin_asdk_app_6aec6ba763ec8191aeba5708575c5b76)** — Food and workout planning
+- **[Daily Nutrient Ledger](https://chatgpt.com/plugins/plugin_asdk_app_6af048bf10e08191823583cf59bbece4)** — Total entered nutrient records
+- **[Flexor: Stretch & Flexibility](https://chatgpt.com/plugins/plugin_asdk_app_6af44e2bb6a88191b6be372a490e2b25)** — Mobility, Warm-Ups & Posture
+- **[Makromat](https://chatgpt.com/plugins/plugin_asdk_app_6af3869a67148191929379cb8de45adb)** — Log meals and manage recipes
+- **[Heza](https://chatgpt.com/plugins/plugin_asdk_app_6af8750ce7c88191a81ea80024628525)** — Your fitness coach in ChatGPT
+- **[re;me](https://chatgpt.com/plugins/plugin_asdk_app_6ae45e1ed9f48191aea1ff350f4c5aee)** — Meals, water and daily habits
+- **[Body Progress by MoveMate](https://chatgpt.com/plugins/plugin_asdk_app_6b059c07e5b481918e2da41be451a644)** — Progress photos & physique AI
+- **[Hypro Gym Workout Planner](https://chatgpt.com/plugins/plugin_asdk_app_6aecd7d66a4c8191b1391db6f7574581)** — Plan and track gym workouts
+- **[Workout Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b043d152950819196a368cc9e3b2c4d)** — Workout plans and timers
+- **[Fitrang](https://chatgpt.com/plugins/plugin_asdk_app_6af5ab9c4c948191928c43b9bbe38e57)** — Log food, workouts and weight
+- **[Mouve](https://chatgpt.com/plugins/plugin_asdk_app_6b00cc99bc34819199cea85d784f6d5c)** — Meals, workouts, progress
+- **[Overload](https://chatgpt.com/plugins/plugin_asdk_app_6af8eef7fd14819182629727165d2cc1)** — Log and review your training
+- **[RideRIX](https://chatgpt.com/plugins/plugin_asdk_app_6ac94252f5ac819196d66c296ae8557c)** — Analyze and plan cycling
+- **[Gymaroo](https://chatgpt.com/plugins/plugin_asdk_app_6af87fdee32081919f89e7c28263a4ad)** — Your gym training, in the chat
+- **[NapCoach Baby Sleep](https://chatgpt.com/plugins/plugin_asdk_app_6b087d4541d081919d6fdf22b9d9604a)** — Baby nap schedules by age
+- **[DataFrame.fit](https://chatgpt.com/plugins/plugin_asdk_app_6aca537f896c8191b53260efd173fac6)** — Garmin, Polar, WHOOP analytics
+- **[Running Plan](https://chatgpt.com/plugins/plugin_asdk_app_6b04375d48248191946fa1a5eb7618ad)** — Running plans and paces
+- **[Calsight](https://chatgpt.com/plugins/plugin_asdk_app_6ad2725fb11081919a1603cb4cfa38fe)** — Calories from meal photos
+- **[Nutriely](https://chatgpt.com/plugins/plugin_asdk_app_6aea1dad29148191b47c0e3af6f7d523)** — Understand what you eat
+- **[Repère](https://chatgpt.com/plugins/plugin_asdk_app_6af2d15bdfd88191a1cbc1d803d95071)** — Votre suivi nutritionnel
+- **[Train Ultra](https://chatgpt.com/plugins/plugin_asdk_app_6b01d5ca4b2481919ac81069c4a76e7c)** — Your private endurance coach
+- **[Attached](https://chatgpt.com/plugins/plugin_asdk_app_6adf224163a0819196feb5bae4f262ce)** — Meditations and affirmations
+- **[Calibr8](https://chatgpt.com/plugins/plugin_asdk_app_6af7a1d09dd48191a8dbd83adca8e73c)** — Log meals, see what's left
+- **[Train Athlete Hybrid Planner](https://chatgpt.com/plugins/plugin_asdk_app_6adfcdcf65188191a1b6c72a2e0e9971)** — Strength and endurance plans
+- **[AI Fitness Coach by Consuelo](https://chatgpt.com/plugins/plugin_asdk_app_6adc069c8f0c819197d3538a08e91b4d)** — Log lifts. Beat last time.
+- **[Fuel](https://chatgpt.com/plugins/plugin_asdk_app_6adf73baae988191839ac871d1ce0cf2)** — Calculate meal macros
+- **[Joyful Exhale Breathing Guide](https://chatgpt.com/plugins/plugin_asdk_app_6b0a89292eb881919f694d8dfacb9856)** — Breathe for calm and sleep
+- **[Liftsay: Gym Workout Log](https://chatgpt.com/plugins/plugin_asdk_app_6b0acb5dc920819180fb6a9f71fd545b)** — Log gym workouts, sets and PRs
+- **[MyStrengthBook](https://chatgpt.com/plugins/plugin_asdk_app_6ae9e2064e90819198192fdecfa64a70)** — Your MSB coaching assistant
+- **[NextSet Workout Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6afc0527a520819199f4c2766cb5829a)** — Track NextSet workouts
+- **[Dot Workout](https://chatgpt.com/plugins/plugin_asdk_app_6b0f44ceefa08191945d7630c06b2a52)** — Apple Watch workouts on demand
+- **[UltraFit360 Coach](https://chatgpt.com/plugins/plugin_asdk_app_6b060b5edfd8819191321ccae857fa76)** — Run your coaching practice
+- **[HealthRX GLP-1 Meal Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac568e9a7008191af92a744725e45de)** — Protein, groceries & workouts
+- **[Kovo](https://chatgpt.com/plugins/plugin_asdk_app_6ad187f58930819189930e7a0aed1a6c)** — Your fitness command center
+- **[Tnsn](https://chatgpt.com/plugins/plugin_asdk_app_6b0bafb4f9f08191abec29f2034bc077)** — Measure your motion
+- **[PeptideX Science Explainer](https://chatgpt.com/plugins/plugin_asdk_app_6afc1370ab24819195a562b5114cc3e8)** — Peptide evidence, explained
+- **[Breathing Exercises](https://chatgpt.com/plugins/plugin_asdk_app_6b08a1cf97c881919eb591df87dc7130)** — Guided breathing in the chat
+- **[Fitaily](https://chatgpt.com/plugins/plugin_asdk_app_6b101581e5f081919c99038651e06144)** — Nutrition, training & progress
+- **[Gainsbook](https://chatgpt.com/plugins/plugin_asdk_app_6b057d56234881918fab1072f548fade)** — Review lifts & build routines
+- **[SYNCT Fitness](https://chatgpt.com/plugins/plugin_asdk_app_6b0b3c690e1c8191a9826507a4fff288)** — Create and find workouts
+- **[Yigri](https://chatgpt.com/plugins/plugin_asdk_app_6ad69da9d01c8191b076b546c92b9912)** — Read your running insights
+- **[Arnold Training App](https://chatgpt.com/plugins/plugin_asdk_app_6af95a1d75b88191b0c07d514def18bc)** — Fitness exercises & gym gear
+- **[BullWatt](https://chatgpt.com/plugins/plugin_asdk_app_6ace92b7a350819193bfd6051ac53237)** — Create indoor cycling workouts
+- **[Cluck](https://chatgpt.com/plugins/plugin_asdk_app_6aeb855a862081919d8005251519b445)** — Plans you can actually do
+- **[ELDINN](https://chatgpt.com/plugins/plugin_asdk_app_6acb044c547481918f22d7a08d0eec6f)** — Plan and review workouts
+- **[Food Nutrition Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11e894a918819180bcd33340c332c1)** — USDA nutrients by food weight
+- **[Foodoo](https://chatgpt.com/plugins/plugin_asdk_app_6b05d2d1d9e881919131d8944a098ad6)** — Your food diary in the chat
+- **[Reysa](https://chatgpt.com/plugins/plugin_asdk_app_6afd83ffccbc81919e5d7816c718b8d2)** — Strength and running training
+- **[Voa SNCR](https://chatgpt.com/plugins/plugin_asdk_app_6afc7d712e5c8191a3b7ea4ef26903fd)** — Brazilian substance lists
+- **[Vytality Fitness](https://chatgpt.com/plugins/plugin_asdk_app_6af3812d881081918008275ca6355a6a)** — Weekly goals, not daily ones
+- **[Broche Ballet](https://chatgpt.com/plugins/plugin_asdk_app_6ad1122cc69481918cc93c46a81b51d7)** — Ballet classes for adults
+- **[NORAi](https://chatgpt.com/plugins/plugin_asdk_app_6b0d073bffa08191b97e437a4cf88386)** — Menopause clinical education
+- **[Food diary](https://chatgpt.com/plugins/plugin_asdk_app_6ad7299a1e988191821edd6fc11cf672)** — Log meals, targets and weight
+- **[Nolio](https://chatgpt.com/plugins/plugin_asdk_app_6ad31c9ed14c8191a3c60273c9e1f174)** — Endurance, strength and Hyrox
+- **[HealthOUT](https://chatgpt.com/plugins/plugin_asdk_app_6b0023f17fc081918360aab3e0fd0476)** — Your workouts, food and sleep
+- **[Budy](https://chatgpt.com/plugins/plugin_asdk_app_6afe37c0b7708191b5dffae5f59ea665)** — Exercises and gym ratings
+- **[Aptiva](https://chatgpt.com/plugins/plugin_asdk_app_6ad085f19b688191a5fa7c6a5438657b)** — Your Aptiva fitness coach
+- **[Mira](https://chatgpt.com/plugins/plugin_asdk_app_6afd6e1043a48191ab8396c74b46c3d4)** — Food diary, calories, macros
+- **[Pace Running Club](https://chatgpt.com/plugins/plugin_asdk_app_6af31c2736448191ae7bdceb71569802)** — Your runs and training plan
+- **[amp](https://chatgpt.com/plugins/plugin_asdk_app_6947b501f61881918a5efc39d66e73fa)** — Strength, Balance & Mobility
+- **[Reframe: Drink Less Alcohol](https://chatgpt.com/plugins/plugin_asdk_app_6967c9139bd88191b04253108974aba7)** — Cut back / Quit Alcohol
+- **[KROK](https://chatgpt.com/plugins/plugin_asdk_app_6ac03feaa2808191afca23329e9721fd)** — Apple Health workouts and data
+- **[PAWFECT / PUPPY YOGA](https://chatgpt.com/plugins/plugin_asdk_app_69a411a8b32c81919a745365382dcbb2)** — Book nearby puppy yoga events
+- **[Foodnoms](https://chatgpt.com/plugins/plugin_asdk_app_6ae367afecc081919e10b5cb1084ad8e)** — Log food and track nutrition
+- **[Health Memory](https://chatgpt.com/plugins/plugin_asdk_app_69d3f4bb7ef88191acb066d848c527af)** — Manage your health memory
+- **[Torevo](https://chatgpt.com/plugins/plugin_asdk_app_6ac382d5c0ac8191b411eb8b29f6d440)** — Workouts, body & meals log
+- **[Sahni](https://chatgpt.com/plugins/plugin_asdk_app_6adcbe7590c08191b622b152f9f994aa)** — Daily nutrition targets
+- **[VeriMom](https://chatgpt.com/plugins/plugin_asdk_app_6adb88fef3c8819180ff0847dfcb422f)** — Pregnancy-safe skincare
+- **[NutriCam](https://chatgpt.com/plugins/plugin_asdk_app_6ae396d986948191a65f993ce17f3b29)** — Vitamin & supplement tracker
+- **[Bodylake](https://chatgpt.com/plugins/plugin_asdk_app_6aea4ca0cb508191a819f17496d626c9)** — Your health history, readable.
+- **[今天训练](https://chatgpt.com/plugins/plugin_asdk_app_6a990129e0888191bbeb3edf6e133141)** — 健身训练记录与身体趋势分析
+- **[The 医療監修](https://chatgpt.com/plugins/plugin_asdk_app_6ad5f549dad4819186a1357ce0329f3b)** — Medical review for fiction
+- **[Plate](https://chatgpt.com/plugins/plugin_asdk_app_6ad600812e188191a7d7bd4a519da705)** — Log meals to your Plate diary
+- **[Derny](https://chatgpt.com/plugins/plugin_asdk_app_6af5d3b9d6f08191a0c924553be9aad0)** — Build workouts for Derny
+- **[eatnibble](https://chatgpt.com/plugins/plugin_asdk_app_6ad61ead74cc8191baaab7f1988e9487)** — Log meals and track macros
+- **[FitXO](https://chatgpt.com/plugins/plugin_asdk_app_6ad0e74befec81919d50c1ec9af17220)** — Training, food and health
+- **[さぽマル](https://chatgpt.com/plugins/plugin_asdk_app_6a951249aa6081919202f9b67b0b9d44)** — 食事・運動・体重をChatGPTで管理
+- **[Gyminzo](https://chatgpt.com/plugins/plugin_asdk_app_6b0b28d7b38c8191ac00fe5073769d03)** — Your gym log: lifts, PRs, food
+- **[Fit Shapes](https://chatgpt.com/plugins/plugin_asdk_app_6ae760e1f710819180a1729578212ab7)** — Log food, see what's left
+- **[Plate Mosaic: Meal Plans](https://chatgpt.com/plugins/plugin_asdk_app_6af048bea82c81918b92265c1cb800bc)** — Arrange meal groups
+- **[Allergen Notes: Meal Checks](https://chatgpt.com/plugins/plugin_asdk_app_6af048c1202c8191bc9decc37b2278de)** — Flag declared label matches
+- **[Voa Terminologia](https://chatgpt.com/plugins/plugin_asdk_app_6afc4ebd07b08191b673ae62ab1ebaae)** — Brazilian health codes
+- **[GridHealth](https://chatgpt.com/plugins/plugin_asdk_app_6ada3521aad08191860dfb14874e8322)** — Research healthcare AI
+- **[Sculpt](https://chatgpt.com/plugins/plugin_asdk_app_6aff803d8a948191a9ca40f1aa7baccc)** — Your weight-loss plan and log
+- **[US Drug Shortage Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11921d7cd48191adb6d0ee93012a01)** — Find public shortage records
+- **[Bell Workout Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b0a72e135908191b4ef809c35fe709c)** — Build workouts for Bell
+- **[Fitcore Race Training](https://chatgpt.com/plugins/plugin_asdk_app_6ac154d5d0348191a0a488cecc9ac41e)** — Draft race training plans
+- **[00Food](https://chatgpt.com/plugins/plugin_asdk_app_6aca59ae4a548191a8f0d965ed5f56ba)** — Calorie estimates & food diary
+- **[ESSOS](https://chatgpt.com/plugins/plugin_asdk_app_6ae364bd38188191a08d53b852f04716)** — Compare vetted clinics abroad
+- **[trainedby.ai](https://chatgpt.com/plugins/plugin_asdk_app_69528c304ff08191865579052e70b158)** — AI Fitness coaching
+- **[Kove Journal](https://chatgpt.com/plugins/plugin_asdk_app_6afdc4dc03b08191853579be5ba97b30)** — Track calories and workouts
+- **[px.](https://chatgpt.com/plugins/plugin_asdk_app_6ade9a33cee481918706f54dc57a427d)** — See and move today's session
+- **[Voa RNDS](https://chatgpt.com/plugins/plugin_asdk_app_6afc7ed8253c8191b151d6d7831b2ff4)** — RNDS codes and concepts
+- **[Træningsmester](https://chatgpt.com/plugins/plugin_asdk_app_6afb09bfab748191b05726b81a9f05d7)** — Workout plans and progress

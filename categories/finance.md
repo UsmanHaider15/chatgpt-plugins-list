@@ -1,0 +1,1008 @@
+# Finance plugins for ChatGPT (1–1000)
+
+1,319 plugins in the **Finance** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category) · Pages: **1** · [2](finance-2.md)
+
+- **[Interactive Brokers (IBKR)](https://chatgpt.com/plugins/plugin_asdk_app_69bc11db874881918718abaca20b68ce)** — Analyze global markets
+- **[Binance](https://chatgpt.com/plugins/plugin_asdk_app_6965faefe2b081919a998e14aa25f738)** — Explore Binance market data
+- **[Stripe](https://chatgpt.com/plugins/plugin_connector_690ab09fa43c8191bca40280e4563238)** — Accept payments, grow revenue.
+- **[Longbridge](https://chatgpt.com/plugins/plugin_asdk_app_6a2baf2fad748191812393c3e00308ef)** — Stock quotes, financial data
+- **[CoinMarketCap](https://chatgpt.com/plugins/plugin_asdk_app_6a172fe86f5481919f73cbc3bc3ad5bb)** — Crypto prices & market data
+- **[Massive](https://chatgpt.com/plugins/plugin_asdk_app_6a4d14f6bfa48191a49bc4f42980ae38)** — Real-time stocks data and more
+- **[Xero](https://chatgpt.com/plugins/plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1)** — Check your business finances
+- **[IOL invertironline](https://chatgpt.com/plugins/plugin_asdk_app_6a207f00eed0819181227b2ea257ff0b)** — Trade Argentine investments
+- **[Bigdata.com](https://chatgpt.com/plugins/plugin_asdk_app_69491eceef3c8191beb70788b7840429)** — Finance research, news & data
+- **[Coingecko](https://chatgpt.com/plugins/plugin_asdk_app_6a4f02d735388191959c8328877e0bbd)** — Cryptocurrency prices & charts
+- **[Parqet](https://chatgpt.com/plugins/plugin_asdk_app_69b68652f0308191a27d7c7096cab4f6)** — Chat with your portfolio
+- **[Financial Datasets](https://chatgpt.com/plugins/plugin_asdk_app_69cacd9394a88191ba6564e1bb0430fa)** — Access stock market data
+- **[Unusual Whales](https://chatgpt.com/plugins/plugin_asdk_app_6978ec2d58fc8191b41100b978036969)** — Options flow, GEX, screeners
+- **[Alpha Vantage](https://chatgpt.com/plugins/plugin_asdk_app_6a5a6774ddc08191a0750a0dc4b10b97)** — Global stock market data
+- **[Alpaca Paper Trading](https://chatgpt.com/plugins/plugin_asdk_app_6a3cdf9e34b881918505f1cd5e06dbd8)** — Multi-asset simulated trading
+- **[Bybit](https://chatgpt.com/plugins/plugin_asdk_app_6a71afcb8c6081919e422e5ce3fac612)** — Real-time crypto market data
+- **[QBO Connector by Meridian](https://chatgpt.com/plugins/plugin_asdk_app_6a59480048788191838477826d4ee97a)** — Delegate client accounting
+- **[FMP](https://chatgpt.com/plugins/plugin_asdk_app_69aa0adb8df081918832f2a84cb57adf)** — Global financial market data
+- **[Stocktwits](https://chatgpt.com/plugins/plugin_asdk_app_6a427a19b1f481919c5db13838af00c2)** — Retail investor community
+- **[TradingCursor](https://chatgpt.com/plugins/plugin_asdk_app_6a0d835ff1dc8191972eeabd14967446)** — Analysis of stocks, crypto ...
+- **[MyInvestor](https://chatgpt.com/plugins/plugin_asdk_app_6a15b1ae2ee4819184205fa2e7406bea)** — Explore investments
+- **[TipRanks](https://chatgpt.com/plugins/plugin_asdk_app_6a216a0ba8488191998cb0adb5fc79e5)** — Analyst-backed stock research
+- **[PayPal](https://chatgpt.com/plugins/plugin_asdk_app_6a9b5923744081919700d462374ad1b6)** — Payments and business tools
+- **[TraderSpy](https://chatgpt.com/plugins/plugin_asdk_app_6a8175e3469081918210ab85e581d827)** — Crypto signals and whale data
+- **[Mercury](https://chatgpt.com/plugins/plugin_asdk_app_6a17ae803744819187a3079d37479dae)** — Understand & manage your money
+- **[OKX](https://chatgpt.com/plugins/plugin_asdk_app_69a7cde2c2ec8191b7f148d0da64efd2)** — Find crypto market data
+- **[PocketSmith Complete Access](https://chatgpt.com/plugins/plugin_asdk_app_6a8b8b0fdcd481919f5a5ccb21cc32a4)** — Manage personal finances
+- **[TickerLayer](https://chatgpt.com/plugins/plugin_asdk_app_6a75b3c25e848191a9b44c892a4b3120)** — Stocks, forex & crypto data
+- **[Era Context](https://chatgpt.com/plugins/plugin_asdk_app_6a1e0440ecc081918f60d334729eb03c)** — Manage personal finance
+- **[Fugle-Stock](https://chatgpt.com/plugins/plugin_asdk_app_698627f2a4208191a693e8c5d82959dc)** — 串接富果投資平台，管理您的追蹤清單、投資筆記、到價提醒和市場
+- **[Co-Invest](https://chatgpt.com/plugins/plugin_asdk_app_6a20e26c6ab8819191519e2811e03522)** — Research global markets 24/7
+- **[Quartr](https://chatgpt.com/plugins/plugin_asdk_app_69b2bc50b4c0819189d86013d62ecc71)** — Company research data
+- **[Xero Connector by Meridian](https://chatgpt.com/plugins/plugin_asdk_app_6a7bac9063c081919f75e83d2a7d3d80)** — Delegate client accounting
+- **[Revolut X](https://chatgpt.com/plugins/plugin_asdk_app_6a7c4825e7b88191a0d789b42d68af17)** — Manage your crypto portfolio
+- **[StockLens](https://chatgpt.com/plugins/plugin_asdk_app_6a383168e69881918059edd89ef27451)** — Stock picking intelligence
+- **[CryptoAudit](https://chatgpt.com/plugins/plugin_asdk_app_69b16de19fd08191b4f6d53aff130970)** — Crypto market analysis tool
+- **[Rallies](https://chatgpt.com/plugins/plugin_asdk_app_69e33452f0bc819187a8482de040eee3)** — AI portfolios & market intel
+- **[Ramp](https://chatgpt.com/plugins/plugin_asdk_app_69250fb6281c819195b52a1556b0060c)** — Automate finance tasks
+- **[Alpaca Live](https://chatgpt.com/plugins/plugin_asdk_app_6a3cdfb4752881919706186aa2e413e1)** — Monitor positions and markets
+- **[Fakturoid](https://chatgpt.com/plugins/plugin_asdk_app_69e8c63310208191ae7986e2d457bd7e)** — Online invoicing
+- **[Fiscal.ai](https://chatgpt.com/plugins/plugin_asdk_app_69bd60b8ee4c81919b3167218ca26225)** — Stock research and analysis
+- **[Zacks Financial Data](https://chatgpt.com/plugins/plugin_asdk_app_6a53f0c6cc888191b4bbe928dd6e2ddc)** — Stock ratings, research, news
+- **[StrategyTune: Backtesting](https://chatgpt.com/plugins/plugin_asdk_app_6a6fc95ba1f0819190aa1d20ae56d0ec)** — Research and backtest ideas
+- **[Portfolio Dividend Tracker](https://chatgpt.com/plugins/plugin_asdk_app_69ea210ba4008191a754c8761ab25f5d)** — Track investment portfolios
+- **[LONA™](https://chatgpt.com/plugins/plugin_asdk_app_694336b0c0948191a4ad234f9942885b)** — Backtest trading strategies
+- **[Bull AI](https://chatgpt.com/plugins/plugin_asdk_app_6a7762af20c881919eadbba72de11a09)** — Indian stock market documents
+- **[AlphaStocks](https://chatgpt.com/plugins/plugin_asdk_app_69bac901b6208191a1127687846b56d5)** — Stock analysis & earnings
+- **[Synci](https://chatgpt.com/plugins/plugin_asdk_app_6a57f2af314c8191a8d4009d70725e9d)** — Ask about your banking data
+- **[FinancialFilings](https://chatgpt.com/plugins/plugin_asdk_app_6a310f6f81e08191b27429735ce3060c)** — Company filings & financials
+- **[Halkbank](https://chatgpt.com/plugins/plugin_asdk_app_6a8eab08955c8191957c0fa3659e7531)** — Banking Products and Services
+- **[Next Stock - Market Insights](https://chatgpt.com/plugins/plugin_asdk_app_69a1c78a17c08191a2281f4b3b86395c)** — DIY data-driven stock analysis
+- **[Razorpay](https://chatgpt.com/plugins/plugin_asdk_app_69529eb504788191a8800810327e0b2c)** — View payments, refunds etc
+- **[Token Terminal](https://chatgpt.com/plugins/plugin_asdk_app_698cc05c31308191b8d5e3ff1676c76a)** — Standardized blockchain data
+- **[Crunchbase](https://chatgpt.com/plugins/plugin_asdk_app_6a6163dea5748191a30a64726391acd5)** — Company data and predictions
+- **[Kubera](https://chatgpt.com/plugins/plugin_asdk_app_699835ec8b9c8191b2c6cda1f78076ee)** — Track net worth & spot trends
+- **[Itau Beneficios](https://chatgpt.com/plugins/plugin_asdk_app_6a67c80860bc819190da0c261ccf33cc)** — Tus experiencias y descuentos
+- **[PitchBook](https://chatgpt.com/plugins/plugin_asdk_app_693850f6312c8191be5a026bf3538e80)** — Private capital market data
+- **[Finhay](https://chatgpt.com/plugins/plugin_asdk_app_6a46090f77a081918284e319f625069f)** — Track Vietnam markets & stock
+- **[VODER](https://chatgpt.com/plugins/plugin_asdk_app_6a1e356769c08191b9fcfa76e35ef142)** — Xero, FreshBooks, MYOB & QBO
+- **[Gate Info](https://chatgpt.com/plugins/plugin_asdk_app_6aa11e1e178c8191a6ab3726403a988b)** — Crypto market research data
+- **[Pocket Ledger Expense Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6a16b3665ba481919032ba787b5f3644)** — Expense & budget tracker chat
+- **[PicPay](https://chatgpt.com/plugins/plugin_asdk_app_69fe28c7b668819198e19fbac2783d2f)** — Seu próximo banco.
+- **[FactSet AI-Ready Data](https://chatgpt.com/plugins/plugin_asdk_app_699727751b1c819193883394649579e2)** — Seamless Financial Data
+- **[ForInvest](https://chatgpt.com/plugins/plugin_asdk_app_69eb5ba662bc8191bce093ca30ede438)** — Real Time Financial Data
+- **[The Fly Market Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6a5fa5cb200c8191a1ad881b8e64f0ce)** — Market research and news
+- **[KiasuMiles](https://chatgpt.com/plugins/plugin_asdk_app_6aa03661b75081919cdbc461bf411a4e)** — Pick the best miles card
+- **[LSEG](https://chatgpt.com/plugins/plugin_asdk_app_698aec3092e48191a4484b43a3fc79b8)** — Data and analytics
+- **[XE Currency Converter](https://chatgpt.com/plugins/plugin_asdk_app_6984b006a6e08191a68ffd63b5a37ca6)** — Convert live currencies
+- **[Exum: ExoScope Crypto](https://chatgpt.com/plugins/plugin_asdk_app_6a295c69d174819189b5c365e941a2ee)** — Crypto charts & market
+- **[Nansen](https://chatgpt.com/plugins/plugin_asdk_app_6aa751cb02ec8191bc9e22d48ba9789f)** — Explore onchain data
+- **[IBI SMART](https://chatgpt.com/plugins/plugin_asdk_app_69f1dab2f27081918fd0b3c14519b66b)** — IBI
+- **[AIXBT](https://chatgpt.com/plugins/plugin_asdk_app_6a795711634c8191a336122cefb8a6a1)** — Crypto intel and narratives
+- **[Simply Family Budget](https://chatgpt.com/plugins/plugin_asdk_app_69dec38a167c81918dfcd4a2c1d1bbcf)** — Manage family finances
+- **[Bitpanda](https://chatgpt.com/plugins/plugin_asdk_app_6accd220cc4c8191b68fe65b0d4418cc)** — Build with Bitpanda
+- **[Aiera](https://chatgpt.com/plugins/plugin_asdk_app_6967ddccc88881918a3733322b6bdf1a)** — Finance data for professionals
+- **[Gainium](https://chatgpt.com/plugins/plugin_asdk_app_6a337feea93881918126d268f9360fc7)** — Read trading data
+- **[Expensify](https://chatgpt.com/plugins/plugin_asdk_app_6a56a498be548191bdf3743878810456)** — Search expenses and more
+- **[Manulife®](https://chatgpt.com/plugins/plugin_asdk_app_6a838001a29c8191b020fa64c582a235)** — Get a travel insurance quote
+- **[OptionClaws Options Scanner](https://chatgpt.com/plugins/plugin_asdk_app_6a8cb0f329ec81919fd57d7a0bd7193f)** — Live options flow & alerts
+- **[MetricDuck](https://chatgpt.com/plugins/plugin_asdk_app_6a283782f9d48191a3422b95827b227b)** — SEC filings and financial data
+- **[GoCardless](https://chatgpt.com/plugins/plugin_asdk_app_6a7b4c3982d081918af606c106c7ce2e)** — Accept and manage payments
+- **[S&P Global - Deterministic](https://chatgpt.com/plugins/plugin_asdk_app_6980f65d75b881918eaa6d65477d87c6)** — Built for precise queries
+- **[CloFin](https://chatgpt.com/plugins/plugin_asdk_app_69fb927dc96c8191be5624487ed3c40f)** — Organize your finances
+- **[Third Bridge](https://chatgpt.com/plugins/plugin_asdk_app_6983505f8b9c8191a2e6f104325b1f20)** — Expert-led enhanced insights
+- **[Financial Summarizer Pro](https://chatgpt.com/plugins/plugin_asdk_app_69ddce2022b48191a4e544612c25fa8b)** — Get instant financial details
+- **[InvestmentIQ](https://chatgpt.com/plugins/plugin_asdk_app_69d0102fb7e88191a96ca4811f80327d)** — Plan, Project & Grow Wealth
+- **[Economic Mind](https://chatgpt.com/plugins/plugin_asdk_app_6a391fdcb738819193cd1154c602a926)** — Traceable market insights
+- **[Manilo](https://chatgpt.com/plugins/plugin_asdk_app_6a037e4f480081919938b01d5943dec4)** — Track expenses, plan budgets
+- **[Learn to invest with AJ Bell](https://chatgpt.com/plugins/plugin_asdk_app_69c4e98b7ddc8191a18327e0e7297680)** — Investing explained simply
+- **[Elevate Invoices](https://chatgpt.com/plugins/plugin_asdk_app_69614a5706bc8191affb979e798f67f0)** — Create and manage invoices.
+- **[Aave](https://chatgpt.com/plugins/plugin_asdk_app_6a905251aa44819182f1ec1e20832fd7)** — Aave data and transactions
+- **[LunarCrush](https://chatgpt.com/plugins/plugin_asdk_app_6a7b45e046cc81919960c0167e3a0e07)** — Add real-time social to search
+- **[WealthCheck Financial Planner](https://chatgpt.com/plugins/plugin_asdk_app_6987ab1379ac8191b34a34006094ee81)** — Free financial health checkup
+- **[MSCI Connector](https://chatgpt.com/plugins/plugin_asdk_app_69929b6522cc81918fc1d299e883ba15)** — Query MSCI investment data
+- **[Bajaj Broking](https://chatgpt.com/plugins/plugin_asdk_app_6a2909b0b3bc8191a6489b1954d40492)** — Check portfolio & market data
+- **[Kick](https://chatgpt.com/plugins/plugin_asdk_app_6a3c003dd068819180296a55ee4b576f)** — Read and update your books
+- **[CB Insights](https://chatgpt.com/plugins/plugin_asdk_app_69a85d518e2c81918694d9a48e3def41)** — Predictive intelligence
+- **[Double](https://chatgpt.com/plugins/plugin_asdk_app_69d5272920808191b932805b78a68f3e)** — Automate the month-end close
+- **[Midpoint Card Prices](https://chatgpt.com/plugins/plugin_asdk_app_6aa37e50d2548191875fdb36eac5804d)** — TCG & sports card prices & ROI
+- **[Dakota Marketplace](https://chatgpt.com/plugins/plugin_asdk_app_69f455c8331881918fc3ad7922042082)** — Search allocators and funds
+- **[Freeway Insurance](https://chatgpt.com/plugins/plugin_asdk_app_6a5a50e58ba081919f4570cfaa7efccd)** — Auto insurance rate
+- **[Daloopa](https://chatgpt.com/plugins/plugin_connector_692f6343042c8191b6617e8352444692)** — Financial KPIs with links
+- **[Brex](https://chatgpt.com/plugins/plugin_asdk_app_6961bc9309ec819199ce7ce38b7d3bf1)** — Automate expense workflows
+- **[Wisesheets](https://chatgpt.com/plugins/plugin_asdk_app_6a8ddcaa875c8191b2eb11a823bbc4ee)** — Financial data
+- **[Cactus: Real Estate Analysis](https://chatgpt.com/plugins/plugin_asdk_app_6a7a303574f481918799e6b6aef2c5d2)** — Underwrite CRE properties
+- **[Options Analysis Suite](https://chatgpt.com/plugins/plugin_asdk_app_69eddf27f0f08191a1ccec9dc425df03)** — Options analytics
+- **[Finmagine](https://chatgpt.com/plugins/plugin_asdk_app_6a70cb2c5efc8191af8b43c5a4922603)** — Indian & US stock research
+- **[Jaz Accounting](https://chatgpt.com/plugins/plugin_asdk_app_6a28b9cc16948191a008db1db0a56533)** — Fastest ledger for agents
+- **[Clear Energy Facts](https://chatgpt.com/plugins/plugin_asdk_app_6a62547fbab48191a24ca223078022ad)** — Compare electricity rates
+- **[Superbrain Finanzas](https://chatgpt.com/plugins/plugin_asdk_app_6a5949f7f9a88191904d888bf438fb88)** — Registra y consulta finanzas
+- **[RealEstateIQ](https://chatgpt.com/plugins/plugin_asdk_app_694ee0e7ef108191a90364e053b2285b)** — Cash Flow & ROI Analysis
+- **[Lev](https://chatgpt.com/plugins/plugin_asdk_app_69f1045fd7f881918fbbf039156fc4b4)** — AI for all CRE workflow needs
+- **[PointBagel Credit Card Rewards](https://chatgpt.com/plugins/plugin_asdk_app_6a7f681718308191a94b58413d392b52)** — Optimize cards, points & perks
+- **[Elecz - Electricity Prices](https://chatgpt.com/plugins/plugin_asdk_app_6a24c971acc48191bb99f2a694d24fbf)** — Real-time Electricity Prices
+- **[RetirementIQ](https://chatgpt.com/plugins/plugin_asdk_app_694db56addec8191ac9c2ee5fe52c4ea)** — Instant retirement scores
+- **[Wealthfront](https://chatgpt.com/plugins/plugin_asdk_app_6a7516bbda188191b7e254934348f88f)** — View your Wealthfront accounts
+- **[Mansa African Markets](https://chatgpt.com/plugins/plugin_asdk_app_69cd59d0d2808191a6b0a9d7632dea67)** — Live African stock market data
+- **[Cashfree](https://chatgpt.com/plugins/plugin_asdk_app_6a322bc8a6a48191a99da9a974e3df0d)** — Your All in One AI Assistant
+- **[PortfolioIQ](https://chatgpt.com/plugins/plugin_asdk_app_694ec894206c8191a619d67d2c3935b8)** — Portfolio growth simulator
+- **[Tuio](https://chatgpt.com/plugins/plugin_asdk_app_6970fc7c958881918cfa39d58fc37e82)** — Home insurance quotes
+- **[Cube](https://chatgpt.com/plugins/plugin_asdk_app_69a5c0184ae48191a37b0a05ff0f76ec)** — Analyze your financial data
+- **[Harmonic](https://chatgpt.com/plugins/plugin_asdk_app_69764a97ab2081918a6cbc694d877410)** — Discover and research startups
+- **[Wallet by BudgetBakers](https://chatgpt.com/plugins/plugin_asdk_app_6ac3c553b90081919f22aae80350b194)** — Manage personal finances
+- **[Any Exchange Rate](https://chatgpt.com/plugins/plugin_asdk_app_695d37e65d748191b0d6015f1d2307fe)** — Quickly check rates: $€¥
+- **[TradingNX Risk Manager](https://chatgpt.com/plugins/plugin_asdk_app_6a5c94347b6081919a203ad0c1a2b635)** — Manage trade risk
+- **[Equibles](https://chatgpt.com/plugins/plugin_asdk_app_6a64122eab2c8191ba139220db8963ef)** — Stock market data & options
+- **[Bankrate](https://chatgpt.com/plugins/plugin_asdk_app_69a730a1c4448191ac0bb23d5aa9ee3f)** — Browse savings products
+- **[Whisper Money](https://chatgpt.com/plugins/plugin_asdk_app_6a797ad042008191aacd29609fc539f2)** — Chat with your own finances
+- **[Paribu](https://chatgpt.com/plugins/plugin_asdk_app_6a5a259e7128819183dcc7d501c3b798)** — Live crypto prices on Paribu
+- **[Allianz Direct España](https://chatgpt.com/plugins/plugin_asdk_app_69987578d8a48191b241aa0eb1ba1a03)** — Get smart on car insurance
+- **[ExpenseBot](https://chatgpt.com/plugins/plugin_asdk_app_69fca56e8244819185cb4a9c2462def9)** — Track receipts and expenses
+- **[UK Property Valuation](https://chatgpt.com/plugins/plugin_asdk_app_6a0c1d6b65d48191ae6458f5b78aca1c)** — UK House and Flat Valuation
+- **[Mashvisor](https://chatgpt.com/plugins/plugin_asdk_app_6951161601308191a04fe4c3fa871b0b)** — Find investment properties
+- **[Liberty Mutual](https://chatgpt.com/plugins/plugin_asdk_app_69fc63b089348191beee6f7ba8a732b1)** — Get auto insurance estimates
+- **[Halan Borsa](https://chatgpt.com/plugins/plugin_asdk_app_6a8aef1e122c8191891dbc5c74ffadaf)** — Explore EGX and your holdings
+- **[Moody’s](https://chatgpt.com/plugins/plugin_asdk_app_695ff9b981ec8191a843d4da6903e3d8)** — Detailed company and risk data
+- **[Western Union](https://chatgpt.com/plugins/plugin_asdk_app_69d967ffd2f0819193cdb770cee50f16)** — Check your money transfer + FX
+- **[Buy Or Rent Simulator](https://chatgpt.com/plugins/plugin_asdk_app_696f6caca3308191824558577481f2df)** — Compare buying vs renting home
+- **[TrueProfit](https://chatgpt.com/plugins/plugin_asdk_app_69e887d5a5708191979ba488e9e82a26)** — Connect TrueProfit to ChatGPT
+- **[Money by Checkr](https://chatgpt.com/plugins/plugin_asdk_app_69ebf9dffe8c8191aa1532e2ad24790f)** — Chat with your money
+- **[Ekohesap](https://chatgpt.com/plugins/plugin_asdk_app_6a26b177cf2481919a101a3f6f01e8f8)** — Yapay Zekalı Ön Muhasebe
+- **[Dr. Klein](https://chatgpt.com/plugins/plugin_asdk_app_6a84227d2edc8191826953ecfcc4a742)** — Calculate your Mortgage
+- **[LendingTree](https://chatgpt.com/plugins/plugin_asdk_app_6a4ec37a31548191aa48a52c5bf81378)** — Explore lending rates
+- **[Pane](https://chatgpt.com/plugins/plugin_asdk_app_6993be32460081918d99209b79ef2025)** — Chat with Your Finances
+- **[Kredit](https://chatgpt.com/plugins/plugin_asdk_app_6962131222a8819195dca0051e22ff9c)** — Find the UAE best credit cards
+- **[RealOpen](https://chatgpt.com/plugins/plugin_asdk_app_69dd38561eb08191b83bfe2f40bbcdfd)** — Buy a home with crypto
+- **[Plymouth Rock Home Assurance](https://chatgpt.com/plugins/plugin_asdk_app_6a69035528088191a031d65041a11246)** — Get your home insurance quote
+- **[Fahali](https://chatgpt.com/plugins/plugin_asdk_app_6a41090b0e948191928c2efb7491897c)** — Market intel for AI agents
+- **[Boleron AI Insurance Broker](https://chatgpt.com/plugins/plugin_asdk_app_695b7fea1bc0819187e9734097e56e4f)** — Compare car & travel insurance
+- **[AnyMortgageCalculator](https://chatgpt.com/plugins/plugin_asdk_app_6961130ae90c8191abc1cefc47b0df07)** — Helping you decide
+- **[Mortgage IQ](https://chatgpt.com/plugins/plugin_asdk_app_69a1be0ee430819188038dc11b5ba4b1)** — Free rates & payment breakdown
+- **[Sacra](https://chatgpt.com/plugins/plugin_asdk_app_6994e1a4aa408191846109195ecfa307)** — Research on pre-IPO startups
+- **[Ethos](https://chatgpt.com/plugins/plugin_asdk_app_69d640fa388c8191bf830795f12a0fa9)** — Protect your family in minutes
+- **[VUHL VA Loan Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6952ead1831481918360e2c2cdb2971b)** — Estimate your VA loan payment.
+- **[Refermate](https://chatgpt.com/plugins/plugin_asdk_app_69617757f5c08191ade1cca6f0a1943c)** — Find deals and rewards
+- **[WikiFx](https://chatgpt.com/plugins/plugin_asdk_app_69cfa257fbe48191896f9767b147026e)** — Check Brokers, View Reviews
+- **[Granatum Financeiro](https://chatgpt.com/plugins/plugin_asdk_app_6a32a7da351c81919db830cd602abcf5)** — Gestão financeira empresarial
+- **[Clear Street](https://chatgpt.com/plugins/plugin_asdk_app_6a75fc9c27e48191bd6732baef9ff19d)** — Research and Analyze Stocks
+- **[TaxHeaven](https://chatgpt.com/plugins/plugin_asdk_app_697f92324c5c8191a38a856f611029de)** — Calculate UK tax & check MTD
+- **[Leocare](https://chatgpt.com/plugins/plugin_asdk_app_6a2122460be48191be9ec5efae8ff69a)** — Leocare car insurance estimate
+- **[Deal Analyzer MCP](https://chatgpt.com/plugins/plugin_asdk_app_69e42b0197908191a3411a4f5e8ecf6c)** — Analyze rental deals
+- **[Sponge](https://chatgpt.com/plugins/plugin_asdk_app_6972bfc8fd688191ac4b572add829ec5)** — Wallet for your agent
+- **[AmazingPensions](https://chatgpt.com/plugins/plugin_asdk_app_699871e565848191aef981ac63c61e8f)** — How much will you have?
+- **[Xflow](https://chatgpt.com/plugins/plugin_asdk_app_6a318611ad648191b9246dac6bd437bb)** — FX rates & insights
+- **[ElevenFlo](https://chatgpt.com/plugins/plugin_asdk_app_6a27946962bc819180664633b81cc507)** — Chapter 11 court records
+- **[MutuiOnline.it](https://chatgpt.com/plugins/plugin_asdk_app_69aeeebf71148191a914ecf69ce78b4b)** — Compare mortgages and save
+- **[Mamble Calculators](https://chatgpt.com/plugins/plugin_asdk_app_6a133231cea481918ab2a2e17045f4ec)** — AI financial calculators
+- **[Akaunting](https://chatgpt.com/plugins/plugin_asdk_app_6990fc7f07cc8191989cb4df81967487)** — Track invoices and expenses
+- **[Superfunds](https://chatgpt.com/plugins/plugin_asdk_app_6a3a408d883c81919beb31b662cf8ecb)** — Explore Israeli mutual funds
+- **[WalleK](https://chatgpt.com/plugins/plugin_asdk_app_6a2f4d8997b481919b72486ba03d40fc)** — Track money, bills, statements
+- **[NestPilot](https://chatgpt.com/plugins/plugin_asdk_app_6a0a3b2d21fc8191b26772014f60fea2)** — Retirement decision tools
+- **[ualet](https://chatgpt.com/plugins/plugin_asdk_app_6a5105f844588191a1624e72c36823ed)** — Understand your finances
+- **[Noweir Market Data](https://chatgpt.com/plugins/plugin_asdk_app_6aac5610a1748191ae0e9190fd7563c0)** — Analyze stocks and trends
+- **[Moody's Credit](https://chatgpt.com/plugins/plugin_asdk_app_6a215179debc8191a28dd0f3723c0646)** — Delivers GenAI-ready data
+- **[GrantLink](https://chatgpt.com/plugins/plugin_asdk_app_6a5d477a20348191872fba60ae871471)** — Grant accounting insights
+- **[AutoIQ](https://chatgpt.com/plugins/plugin_asdk_app_69c985207afc8191aff0489b7c70e7eb)** — Calculate Loans, Leases Fast
+- **[Twelve Data](https://chatgpt.com/plugins/plugin_asdk_app_6ab6cc92c7b08191aa38cfc203a11d53)** — Financial market data
+- **[Aleph](https://chatgpt.com/plugins/plugin_asdk_app_69f4fd8526f08191a7f0817e44267bb8)** — Ask, analyze, act on FP&A data
+- **[CapyCash](https://chatgpt.com/plugins/plugin_asdk_app_69c42aca94508191acc614edf2e0efe8)** — Track spending and savings
+- **[Chargebee (US Region)](https://chatgpt.com/plugins/plugin_asdk_app_6a6a2ba382208191b163e604659adaa2)** — Live billing intelligence
+- **[FactIQ](https://chatgpt.com/plugins/plugin_asdk_app_6a8fc5639bb88191a76a294a337dade2)** — Investment and economic data
+- **[RateAPI](https://chatgpt.com/plugins/plugin_asdk_app_6986b846a7748191b881e5b05b8b3f54)** — Find the best financing rates
+- **[Photon Commerce](https://chatgpt.com/plugins/plugin_asdk_app_696685b735588191b9f25f976cfda7b2)** — Document AI OCR HITL Labeling
+- **[Facile.it](https://chatgpt.com/plugins/plugin_asdk_app_69fcc1c31b2081919069e1f5f6f7166d)** — Compare, choose, save
+- **[Fintoc](https://chatgpt.com/plugins/plugin_asdk_app_6a188ecb09708191a9f2222212ba715b)** — Access your financial data
+- **[FinPilot](https://chatgpt.com/plugins/plugin_asdk_app_6a9da59270e481918ef6de583b10b8ed)** — Controle financeiro pessoal
+- **[Zocks](https://chatgpt.com/plugins/plugin_asdk_app_69b81336ad2c819194ef02ac493dc01d)** — Analyze client insights
+- **[Finary](https://chatgpt.com/plugins/plugin_asdk_app_6aa2b78e5ef88191933331ed7c0c3c48)** — Understand your finances
+- **[Nella Finance AI](https://chatgpt.com/plugins/plugin_asdk_app_6a53bb873c1081918681aa1358591f83)** — AI Accounting & Bookkeeping
+- **[AuctionScout](https://chatgpt.com/plugins/plugin_asdk_app_6a39e774da0c8191b3f9e315c6cc997c)** — Foreclosure auction analysis
+- **[Finom](https://chatgpt.com/plugins/plugin_asdk_app_6a96846e8814819189ddb980b090aa20)** — Business Banking & Invoicing
+- **[Bill Splitter](https://chatgpt.com/plugins/plugin_asdk_app_69a6edb714988191b6394fb3d7d54d86)** — Share the check
+- **[Pretto](https://chatgpt.com/plugins/plugin_asdk_app_69c55432c3a48191acee2eeb805103d5)** — Finance your home in France
+- **[Billabex](https://chatgpt.com/plugins/plugin_asdk_app_69958093d50c81919718be4f7ebdf606)** — Automate payment follow-ups
+- **[Vector Smart Chain](https://chatgpt.com/plugins/plugin_asdk_app_6a676ade7c9481918dbfddcbc80b0797)** — Explore the VSC network
+- **[FactorWeave](https://chatgpt.com/plugins/plugin_asdk_app_6a1501a1225881918761db6d41a48637)** — Quant-factor data for tickers
+- **[Guidepoint](https://chatgpt.com/plugins/plugin_asdk_app_69f238d1100881919540901c91e1feed)** — Access Trusted Expert Insights
+- **[MT Newswires](https://chatgpt.com/plugins/plugin_asdk_app_69c539c0d1288191831e1d2dd9ea0b73)** — Real-Time financial news
+- **[Kalkınma Yatırım Bankası](https://chatgpt.com/plugins/plugin_asdk_app_6a8d45095be481919e982519da1f09aa)** — Public TKYB Information
+- **[QuanterLab: Backtest Trading](https://chatgpt.com/plugins/plugin_asdk_app_6aabc4b3a1488191905b08ff242a88d9)** — Backtest stock strategies
+- **[CMC Markets](https://chatgpt.com/plugins/plugin_asdk_app_6a84c8b6b6c481918824f9cc0fb17cd8)** — Chat with your CMC account
+- **[BizCover AU](https://chatgpt.com/plugins/plugin_asdk_app_69956675f2848191b08e0400f2695572)** — Compare Business Insurance
+- **[Norman](https://chatgpt.com/plugins/plugin_asdk_app_6981ec32565481919b1c5a1627b1e330)** — Bookkeeping, invoices & taxes
+- **[SAHMK](https://chatgpt.com/plugins/plugin_asdk_app_6aa84e446494819183d650e8e0533e7f)** — Explore Saudi market data
+- **[Monito](https://chatgpt.com/plugins/plugin_asdk_app_695bd9bdd1208191a778cfd5d3817319)** — Compare global money transfers
+- **[StackerScan](https://chatgpt.com/plugins/plugin_asdk_app_6a8dbe324a8c8191b4bf7cf1bac4993b)** — Live gold and silver premiums
+- **[Octus](https://chatgpt.com/plugins/plugin_asdk_app_6a3457aed49c8191b26c94152ad21977)** — Credit data and intelligence
+- **[Shinhan Securities Assistant](https://chatgpt.com/plugins/plugin_asdk_app_69fafb66f428819191a31e0a7c7e3190)** — Review portfolio & VN market
+- **[OakbrookOne](https://chatgpt.com/plugins/plugin_asdk_app_69a06d6769508191b2378a0ec461f2ec)** — Explore debt consolidation
+- **[In Practise](https://chatgpt.com/plugins/plugin_asdk_app_6a5fe4f8dc9881919a2a3083453ade58)** — Primary research for investors
+- **[Bank Statement Conversion](https://chatgpt.com/plugins/plugin_asdk_app_6a6d41baef6c819196399e30f53823f4)** — Statements to accounting files
+- **[Lexplorer Swiss Tax Research](https://chatgpt.com/plugins/plugin_asdk_app_6a8c141fde0481918deb107e93d5bb2e)** — Research Swiss tax law
+- **[Irish Tax Hub](https://chatgpt.com/plugins/plugin_asdk_app_6a8930848280819191e64b9edb841d41)** — Irish tax tools and guidance
+- **[GlobalSource Partners](https://chatgpt.com/plugins/plugin_asdk_app_6a735638f32c81919af58d79a30024e5)** — Emerging markets research
+- **[Multiples.vc](https://chatgpt.com/plugins/plugin_asdk_app_6a441eb297dc8191a1b7602e20945208)** — Public comps, M&A and VC data
+- **[Seguro Match](https://chatgpt.com/plugins/plugin_asdk_app_6a01e9707b0c81918daa8496ea2f1308)** — Compare insurance
+- **[Borderless Budget](https://chatgpt.com/plugins/plugin_asdk_app_6a385d628c2881919fbed06fe6e54850)** — Ask about your money
+- **[SkyWatch.ai](https://chatgpt.com/plugins/plugin_asdk_app_699c42263f2481918fbe4d7a80d86a78)** — Get Aircraft Renters Insurance
+- **[SaaSFlow](https://chatgpt.com/plugins/plugin_asdk_app_6a01e4b30b548191ae05e049070a3fb2)** — The all-in-one finance cockpit
+- **[Pazy](https://chatgpt.com/plugins/plugin_asdk_app_69cb8eba784c819184ee8ac793af6701)** — Find your funeral plan
+- **[RateZip Deposit/Mortgage Rates](https://chatgpt.com/plugins/plugin_asdk_app_6a79013a1fb4819182b4358e06dba242)** — Current US APYs & loan rates
+- **[Addy AI](https://chatgpt.com/plugins/plugin_asdk_app_696e8996fa2c81919e4f3872db87ae24)** — Close mortgage loans in days
+- **[Datarails FinanceOS](https://chatgpt.com/plugins/plugin_asdk_app_69a68ed9c74c8191945c08fc0d9ace1f)** — AI-powered finance management
+- **[Pine Labs Payment Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6a203742ba7c81919b6e16d53e07fb46)** — Know your payments better
+- **[ALPHAPORT.AI](https://chatgpt.com/plugins/plugin_asdk_app_6a728ad96b048191aeb96b3cfa0dd8c4)** — Financial research & pipelines
+- **[Calculadora de Combustível](https://chatgpt.com/plugins/plugin_asdk_app_6a510ec2e83c8191a9b6239582c7a4e0)** — Etanol ou gasolina?
+- **[SueldoNeto](https://chatgpt.com/plugins/plugin_asdk_app_696238e10be08191b61d9082de15d151)** — Calcula tu salario neto España
+- **[Investra](https://chatgpt.com/plugins/plugin_asdk_app_69f30f8bfa6881919a553653ec86f9cd)** — Find and analyze properties
+- **[D&B Finance Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6a19c12f33e48191bbf02b9d58c49421)** — Commercial credit intelligence
+- **[ValuEdge - Stock Valuation](https://chatgpt.com/plugins/plugin_asdk_app_6aa3d8f77b608191b760aa5119fb20d3)** — Stocks, Portfolios & Dividends
+- **[D&B Risk Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6a340850cfb88191af4a91da1f19e32a)** — Execute Risk workflows
+- **[HelpDol](https://chatgpt.com/plugins/plugin_asdk_app_6a2b0a7c83208191ac471f0abf642f0e)** — Track your business finances
+- **[facturillo](https://chatgpt.com/plugins/plugin_asdk_app_6a4dad07a708819191c3aeef2d73622f)** — Search receipts and spending
+- **[Vestd](https://chatgpt.com/plugins/plugin_asdk_app_6a6c7fd93e2c81919b4c9bf3d0976b1e)** — Query and analyse your data
+- **[Vantixs](https://chatgpt.com/plugins/plugin_asdk_app_69d35a223aa4819193a3c0a38853ba2b)** — Trading app, automation bot
+- **[ClearCash](https://chatgpt.com/plugins/plugin_asdk_app_69fb41d2f5a0819193f9525570ef9617)** — Personal finance and net worth
+- **[GREI](https://chatgpt.com/plugins/plugin_asdk_app_69fdbf889bac8191820d1c0bff618013)** — Global property insights
+- **[Europea Seguros](https://chatgpt.com/plugins/plugin_asdk_app_6a15be4e0e2481918fff2ee6d789548f)** — Insurance quotes
+- **[Specter](https://chatgpt.com/plugins/plugin_asdk_app_6a159fe3f6e48191acf2de280494e10a)** — Company discovery & research
+- **[GEXLOG](https://chatgpt.com/plugins/plugin_asdk_app_6a92f0e4b59481919e4623c62221f5ff)** — Morning and evening SPX briefs
+- **[Chargebee (EU Region)](https://chatgpt.com/plugins/plugin_asdk_app_6a66f31612ac81919762182cecd384c8)** — Live billing intelligence
+- **[Ask Gina](https://chatgpt.com/plugins/plugin_asdk_app_6a86ce235d6c8191b3738c6b3a2763ac)** — Monitor crypto & predictions
+- **[Airwallex](https://chatgpt.com/plugins/plugin_asdk_app_6aaa82fdb2e88191a5125f887f2c29c7)** — Manage global finance
+- **[PGicover](https://chatgpt.com/plugins/plugin_asdk_app_6a764c8242f48191871862beb3cbaf37)** — Personal guarantee insurance
+- **[Savvly](https://chatgpt.com/plugins/plugin_asdk_app_6a32e78726a88191bc24787b58bc8d03)** — Model retirement scenarios
+- **[Albsig](https://chatgpt.com/plugins/plugin_asdk_app_69ee6d8d45ac81919d5666c8295e1bb5)** — Get Albsig insurance
+- **[Klardaten DATEV-Connector](https://chatgpt.com/plugins/plugin_asdk_app_6a3a611198a08191a97463e7a84c762b)** — Controlled access to DATEV
+- **[Stable.com](https://chatgpt.com/plugins/plugin_asdk_app_6a4f2fb7069081919bffc98cdc69714c)** — Swap info and order tracking
+- **[Modrek](https://chatgpt.com/plugins/plugin_asdk_app_6a4cbb67c0c88191bed29e56834c4266)** — Simplifying stock analysis
+- **[Secfi](https://chatgpt.com/plugins/plugin_asdk_app_6a2a70767b648191b5f0200bebd434ac)** — Equity & stock option planning
+- **[FinLens](https://chatgpt.com/plugins/plugin_asdk_app_6a3c0dce8df88191ad4dd6b65391c39b)** — Vietnam finance data
+- **[Tally Markets](https://chatgpt.com/plugins/plugin_asdk_app_6a7b8e021b148191aa85f69711529637)** — Your AI trading risk officer.
+- **[Ambak Loan Offers](https://chatgpt.com/plugins/plugin_asdk_app_6a7ad995d09c81919b2aef63ce1a66e9)** — Compare home loan offers
+- **[TaxMadeEazy: Rideshare Ded](https://chatgpt.com/plugins/plugin_asdk_app_699b954a193c81918eb4bfadbf337ffa)** — Rideshare Tax Deduction
+- **[Per Diem](https://chatgpt.com/plugins/plugin_asdk_app_69ee4577626081919c98e6222ff8785c)** — Understand your money and FIRE
+- **[Trader.AI](https://chatgpt.com/plugins/plugin_asdk_app_6acdd9a3af0c8191b41a6ae75400651e)** — Backtest your trading ideas
+- **[Réassurez-Moi](https://chatgpt.com/plugins/plugin_asdk_app_69e0ea302aac8191b85acaba38ecf92a)** — Loan & travel insurance quotes
+- **[Meshed Cover](https://chatgpt.com/plugins/plugin_asdk_app_698ce69e6d6c8191bcfac9ad18f59a27)** — Quote for business insurance
+- **[Nogogo AI](https://chatgpt.com/plugins/plugin_asdk_app_6a79da9d04008191938c1c1dcfa5b39e)** — Reliability
+- **[Finara Personal Finance](https://chatgpt.com/plugins/plugin_asdk_app_6aa7fc5922d8819198a45ad4b66ce277)** — Track balances and expenses
+- **[B2B.nu](https://chatgpt.com/plugins/plugin_asdk_app_6a78805811a4819183bf039fd4415524)** — Swedish accounting in ChatGPT
+- **[Assurance Emprunteur Lemoine](https://chatgpt.com/plugins/plugin_asdk_app_6a32cb34eaf481918c552e3f9de96526)** — Devis assurance de prêt
+- **[beatandraise](https://chatgpt.com/plugins/plugin_asdk_app_6aabbced598081918dcbfc09616e253a)** — Search SEC filings
+- **[LedgerLens](https://chatgpt.com/plugins/plugin_asdk_app_69e675d1cd788191ae1bfa94e44dc7c1)** — Spending, budgets & what-ifs
+- **[Assurance Temporaire](https://chatgpt.com/plugins/plugin_asdk_app_6a35d884ad60819198d8835aaa21be5e)** — Temporary car insurance 1-90d
+- **[Lendflow](https://chatgpt.com/plugins/plugin_asdk_app_6ab2907f6fe08191a599cfeae5f1540d)** — Lending workflow and offers
+- **[Jawz](https://chatgpt.com/plugins/plugin_asdk_app_6a750a14f2d08191944bf8cd02ce7c9d)** — Read markets, check portfolio
+- **[Moody's Growth and Strategy](https://chatgpt.com/plugins/plugin_asdk_app_6a60b3a5a5888191b3d51cb6bc768db6)** — Insights that fuel GTM growth
+- **[Dakota Platform](https://chatgpt.com/plugins/plugin_asdk_app_69499c05441c8191bb997b5e9999e1bf)** — Query customers and accounts
+- **[Lassie](https://chatgpt.com/plugins/plugin_asdk_app_6a34e478dc388191a81772d12ef02776)** — Pet insurance quotes
+- **[Balanços.AI](https://chatgpt.com/plugins/plugin_asdk_app_6a9df3499f3c81919afa02188ec34f69)** — Brazilian company financials
+- **[Antevo Executive Brief](https://chatgpt.com/plugins/plugin_asdk_app_6a989bd098e88191a192cc83b62f186f)** — Markets and world risk, daily
+- **[ACE Money Transfer](https://chatgpt.com/plugins/plugin_asdk_app_6a02e1e7dbf0819191b4b5e6305b7f03)** — AMT
+- **[InsurConnect](https://chatgpt.com/plugins/plugin_asdk_app_6a45356288848191b37d050335cd839d)** — Find licensed insurance agents
+- **[BTC DCA Engine](https://chatgpt.com/plugins/plugin_asdk_app_6aac411eb740819197f915504f153466)** — Historical DCA simulator
+- **[No Trilho Finanças](https://chatgpt.com/plugins/plugin_asdk_app_6a6df5b7dbec819186c138130ef46460)** — Controle suas finanças
+- **[Tapusor](https://chatgpt.com/plugins/plugin_asdk_app_6aaba435e6708191a3b851b1387e066d)** — Tapusor
+- **[Obolus](https://chatgpt.com/plugins/plugin_asdk_app_69e2134f5d088191b9de2030e2796979)** — Compare global net income
+- **[RemitCheap](https://chatgpt.com/plugins/plugin_asdk_app_6a5f94e317588191928ceeb64910959e)** — Compare money transfer quotes
+- **[Juspay Genius](https://chatgpt.com/plugins/plugin_asdk_app_69cfabcbfe288191a30ae2015ab31ef3)** — Query payments and orders
+- **[Vings](https://chatgpt.com/plugins/plugin_asdk_app_6a4f90150bb08191a72eae10c5b44b91)** — View and update finances
+- **[ClarityTrack](https://chatgpt.com/plugins/plugin_asdk_app_6a5724539da88191b44e1b31ac03623c)** — See your plan in ChatGPT
+- **[Wefunder](https://chatgpt.com/plugins/plugin_asdk_app_6ab5e79c51a481918fbb356af1919641)** — Investor and startup tools
+- **[Awaken Tax](https://chatgpt.com/plugins/plugin_asdk_app_6a8386b4df908191b27f2ee865f46832)** — Manage crypto tax records
+- **[SimsaSplit](https://chatgpt.com/plugins/plugin_asdk_app_6a2db6243ea88191a223e169bc07de94)** — Split group expenses
+- **[PortfolioFit](https://chatgpt.com/plugins/plugin_asdk_app_6a755c43e2548191a254c895128ee6b3)** — Agent-first portfolio analysis
+- **[PuntoSeguro](https://chatgpt.com/plugins/plugin_asdk_app_699436439a6881919f6ca95c18e7616e)** — Seguros de vida y salud
+- **[Lexfi](https://chatgpt.com/plugins/plugin_asdk_app_6a82749917308191990c61d286c3b429)** — Financial data for AI
+- **[S&P Global - Adaptive](https://chatgpt.com/plugins/plugin_asdk_app_6a63745128f081918760e18aca68d826)** — Built for complex workflows
+- **[BestRemit](https://chatgpt.com/plugins/plugin_asdk_app_6a8595b7f75c8191abe945fad7ea8349)** — Compare money transfer apps
+- **[Kova](https://chatgpt.com/plugins/plugin_asdk_app_6a24c5960aac81919da9dd774c404f90)** — Keep investments on strategy
+- **[IFG](https://chatgpt.com/plugins/plugin_asdk_app_6a3ed75340f481918077b38ed53f59d8)** — Official tax texts, dated
+- **[Caribooks](https://chatgpt.com/plugins/plugin_asdk_app_6aad32861bd88191921eed2d2b9318f4)** — Talk to your books
+- **[PrimeSync AI Studio](https://chatgpt.com/plugins/plugin_asdk_app_6a94b47a1ffc8191b199c4f4c33619e4)** — Build trading strategies
+- **[PANDA Tierversicherung](https://chatgpt.com/plugins/plugin_asdk_app_6a42517fa0f08191a806ecb3aaf7f278)** — Non-binding quote estimator
+- **[Embat](https://chatgpt.com/plugins/plugin_asdk_app_6a6b2569fa948191bcf8ca95a451d351)** — Chat with Embat
+- **[PublicAML](https://chatgpt.com/plugins/plugin_asdk_app_6a928f0f0e8c819188829a0017339128)** — Free crypto AML/KYT screening
+- **[SplitEasy](https://chatgpt.com/plugins/plugin_asdk_app_6aab7288731081918553ebf3d4eb77fd)** — Manage shared expenses
+- **[Findash](https://chatgpt.com/plugins/plugin_asdk_app_69a0be31dd408191ab78c4e80d802791)** — Advisor workspace
+- **[Cryptoworth](https://chatgpt.com/plugins/plugin_asdk_app_6a050885bc648191a907c24ab91f8f24)** — Read portfolio data
+- **[Calculadora de Autônomos](https://chatgpt.com/plugins/plugin_asdk_app_6a60d2e30a1c81919287937eaff9aee9)** — Impactos da Reforma Tributária
+- **[Pappers France](https://chatgpt.com/plugins/plugin_asdk_app_6ac37ee090088191ad96ab87a830f446)** — Entreprises, droit, immobilier
+- **[airpay](https://chatgpt.com/plugins/plugin_asdk_app_6a0d7e6523848191aa2a5f9e69dec22a)** — Payment insights, instantly.
+- **[Retirement Lab](https://chatgpt.com/plugins/plugin_asdk_app_6a9f92ab8f748191a9970f62571cf5af)** — Retirement projections
+- **[FX Hedge](https://chatgpt.com/plugins/plugin_asdk_app_6a93ecdaa1b481919cdedd0f40f67961)** — FX hedge ratios and analytics
+- **[DSCR Loan Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6aafe16842708191acfb93d90c9474c3)** — by OneMoreDoor Capital
+- **[Thrifle](https://chatgpt.com/plugins/plugin_asdk_app_6aa202d5642481918aa4380a5f3e4435)** — Return policies, deals, prices
+- **[Comparador de seguros BuenaIA](https://chatgpt.com/plugins/plugin_asdk_app_6a9edb97bb60819194821c46aed9ddbd)** — Compara catálogo de seguros
+- **[AIR Credit Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6a15bf1c9e248191be30f65edf64f055)** — Research credit risk instantly
+- **[Premiss: Backtest Trading](https://chatgpt.com/plugins/plugin_asdk_app_6ac01e0b47d481919091d7a5aca857ad)** — Backtest trading strategies
+- **[Análise de FIIs](https://chatgpt.com/plugins/plugin_asdk_app_6a9dfc83a9748191aa4d3f1efe1178af)** — Brazilian REIT research
+- **[Fitch Solutions](https://chatgpt.com/plugins/plugin_asdk_app_6a63adc4b1cc81919da70e038220f5eb)** — Fitch credit intelligence
+- **[Candor Finance](https://chatgpt.com/plugins/plugin_asdk_app_6a74cd40f53c8191905b51d8706da78d)** — Your budget and money goals
+- **[The Kingdom Bank](https://chatgpt.com/plugins/plugin_asdk_app_6a60cd906a4c8191b54e01f4e15a94d8)** — Manage your invoices
+- **[Minhas Finanças](https://chatgpt.com/plugins/plugin_asdk_app_6ac064907be08191b8abf7b2a63b2359)** — View and organize finances
+- **[Alvore Finance](https://chatgpt.com/plugins/plugin_asdk_app_6aa16fc95ec081918599260bfe21b1a3)** — Business and personal finance
+- **[MONVELOP](https://chatgpt.com/plugins/plugin_asdk_app_6a931a20f68c8191b2d8051f0ad43e6b)** — Explore your MONVELOP budget
+- **[MonitorBankRates](https://chatgpt.com/plugins/plugin_asdk_app_6a9aada63a6c8191a4f43135ad107ea7)** — Find the Best Rates
+- **[Menz Finance](https://chatgpt.com/plugins/plugin_asdk_app_6a9343158e5881918928f6204efe902f)** — Finanças PF e PJ autorizadas
+- **[Theia Insights](https://chatgpt.com/plugins/plugin_asdk_app_69fbbad7130481918f59b8a36873edb2)** — Thematic investing data
+- **[OnePro AI](https://chatgpt.com/plugins/plugin_asdk_app_6a75db4073348191b50fd06594746a96)** — Análise de investimentos
+- **[PrefMark](https://chatgpt.com/plugins/plugin_asdk_app_6aaa96b337e8819185fefe6fdebb3993)** — Deal memos and diligence
+- **[Dineo](https://chatgpt.com/plugins/plugin_asdk_app_6a72ac7dccf88191a5fa54618b6f907e)** — Manage your finances
+- **[Distilla Investment Research](https://chatgpt.com/plugins/plugin_asdk_app_6abd95f89a84819197ac3091c46646d7)** — Financial and equity research
+- **[Primary](https://chatgpt.com/plugins/plugin_asdk_app_69ca0ccd449c8191b0c839836a75b5f0)** — Financial MCP integration
+- **[Laabam.One](https://chatgpt.com/plugins/plugin_asdk_app_6a8e4922a09081918d4d9252b841228c)** — Sales, stock, payroll and more
+- **[Alpha Spread](https://chatgpt.com/plugins/plugin_asdk_app_6abcad046d508191b1761479ab44115d)** — Supercharge stock research
+- **[Clarifo](https://chatgpt.com/plugins/plugin_asdk_app_6a620fee8fb081918a53bd0341a34664)** — Company financial research
+- **[HourProof](https://chatgpt.com/plugins/plugin_asdk_app_6a6aca6d7a308191997f80eb52d586f9)** — Log rental participation hours
+- **[Bizora Tax Research](https://chatgpt.com/plugins/plugin_asdk_app_6aa9789071f4819194e9d6b32448a768)** — Research tax questions
+- **[AI Expense](https://chatgpt.com/plugins/plugin_asdk_app_6a79580dc72c8191afc38cc661e91939)** — Save and analyze expenses
+- **[De Belegger](https://chatgpt.com/plugins/plugin_asdk_app_6ab27e02b6f88191b72a053e0e319834)** — Understand your portfolio
+- **[Distill Markets](https://chatgpt.com/plugins/plugin_asdk_app_6abc4e34f1a8819191694205b66d9168)** — Verified SEC filing data
+- **[IndicadoresChilenos](https://chatgpt.com/plugins/plugin_asdk_app_6ab424f09510819184c67efe86fa44e6)** — Indicadores económicos CL
+- **[Vaatun](https://chatgpt.com/plugins/plugin_asdk_app_6a3e245a07708191909cabce2501ec5c)** — Find best InsurTech Solutions
+- **[Lightsplit](https://chatgpt.com/plugins/plugin_asdk_app_6a7ec3b6436c819191db0b641cf721f6)** — Split group expenses in chat
+- **[Bound MCP](https://chatgpt.com/plugins/plugin_asdk_app_6a4e5f0e4a7c8191a40e7b00ea6e745e)** — Read Bound API data
+- **[Donorbox](https://chatgpt.com/plugins/plugin_asdk_app_6a27f98ad7288191ba56292ee6ed8ca6)** — Read Donorbox fundraising data
+- **[Prop Trading Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6ac65ab9931881918bb606c59436922f)** — Prop firm rules, with sources
+- **[ReInvestWealth](https://chatgpt.com/plugins/plugin_asdk_app_6a96f38595b88191af1c2cffccb12d43)** — Bookkeeping and reporting
+- **[Pocket Runway](https://chatgpt.com/plugins/plugin_asdk_app_6a7dc78f58bc8191a597e744c33b52d9)** — Know What’s Safe Until Payday
+- **[TrackMyStack](https://chatgpt.com/plugins/plugin_asdk_app_6ab0d4cbdd5081918c37d2a7a8f94a16)** — Know your net worth
+- **[Chronograph LP](https://chatgpt.com/plugins/plugin_asdk_app_6a15c452ae04819187569784a47f7243)** — Your trusted portfolio data
+- **[CaixaBank](https://chatgpt.com/plugins/plugin_asdk_app_6a9005c17db081919e6c9360a2e230c6)** — CaixaBank Products for you
+- **[SiftingIO](https://chatgpt.com/plugins/plugin_asdk_app_6ab3c92aa6c88191a11af64b6a40bb62)** — Explore market data
+- **[Strata](https://chatgpt.com/plugins/plugin_asdk_app_6aa2aa06423c8191b50fc625fa694205)** — Research markets and holdings
+- **[Trata](https://chatgpt.com/plugins/plugin_asdk_app_6a355fdecb088191b40e7874f8770721)** — AI-powered research desk
+- **[finerd](https://chatgpt.com/plugins/plugin_asdk_app_6a3cf95646208191bbbe827d9b44d0f2)** — Manage personal finances
+- **[Edgio Signals](https://chatgpt.com/plugins/plugin_asdk_app_6acdfe875e248191929a99b78533c672)** — Aktien & Sektoren einordnen
+- **[Datassist Net Brut Hesaplama](https://chatgpt.com/plugins/plugin_asdk_app_6aaa5e60fe2881919823679106d5099a)** — Net ve brüt maaş hesaplama
+- **[OptionsAhoy](https://chatgpt.com/plugins/plugin_asdk_app_6a2a589865a88191933e9bad10f5bc67)** — Equity comp tax planning
+- **[Coinversa Pulse](https://chatgpt.com/plugins/plugin_asdk_app_6abb47a3f574819184090119e269e240)** — Hyperliquid crypto & stocks
+- **[Ornn Data](https://chatgpt.com/plugins/plugin_asdk_app_6a7a2ca04a9c8191bbe0cbb69fce2c95)** — GPU rental & AI compute prices
+- **[PhillipCapital Türkiye](https://chatgpt.com/plugins/plugin_asdk_app_6ab3e501aef88191a5eca0ed900fe6ca)** — BIST prices & your portfolio
+- **[Rootline](https://chatgpt.com/plugins/plugin_asdk_app_6a759c48164c81918e5f7ae693e9cb07)** — Interact with payment data
+- **[Suitoly](https://chatgpt.com/plugins/plugin_asdk_app_6aa6a4f505a4819195a7e293b92c43fb)** — Track expenses in chat
+- **[Gemral Edge](https://chatgpt.com/plugins/plugin_asdk_app_6aa038baee1081919cbaecd905aec34e)** — Public-record market evidence
+- **[Parity](https://chatgpt.com/plugins/plugin_asdk_app_6a650ef7c4f481918e5f25240a0b8764)** — Model defined outcomes
+- **[Belgian Annual Accounts](https://chatgpt.com/plugins/plugin_asdk_app_6a84a2b67b2c81918fa5a978f052d64a)** — Belgian Annual Accounts
+- **[Rydoo](https://chatgpt.com/plugins/plugin_asdk_app_6a986f31a74081918c7257f3052a4e29)** — Manage your Rydoo expenses
+- **[RoboSystems](https://chatgpt.com/plugins/plugin_asdk_app_6a8f6d7d50d081918787990d4cab45ca)** — SEC filings knowledge graph
+- **[Mollie](https://chatgpt.com/plugins/plugin_asdk_app_6a906843cab08191875b1054ea7b609a)** — Build Mollie payment flows
+- **[Gasti](https://chatgpt.com/plugins/plugin_asdk_app_6ab3e9a42c088191a46a881585140275)** — Track personal finances
+- **[esure](https://chatgpt.com/plugins/plugin_asdk_app_6a9830f6b97c8191af83ce88f409de0e)** — Car Insurance Quotes
+- **[Testfolio](https://chatgpt.com/plugins/plugin_asdk_app_6a9f623cba108191ba258ab4f62548fa)** — Portfolio research tools
+- **[Morningstar Credit Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6a84635f0e7c8191af1ccc4ecd178533)** — CMBS & CRE CLO Surveillance
+- **[Briefcase](https://chatgpt.com/plugins/plugin_asdk_app_6abd0fee216c819191349465958a49d5)** — AI-native bookkeeping & ledger
+- **[Kintsugi AI](https://chatgpt.com/plugins/plugin_asdk_app_6a9b1dc7ae788191b768ce27459a2a08)** — Automate sales tax and VAT
+- **[PFT Edgebook - Trading Journal](https://chatgpt.com/plugins/plugin_asdk_app_6a58f43ae5f4819196825666be47d659)** — AI-ready trading journal
+- **[The Coin Daily](https://chatgpt.com/plugins/plugin_asdk_app_6abb749d2fa08191bac9bffe87b83215)** — Your crypto research desk
+- **[FinOpps](https://chatgpt.com/plugins/plugin_asdk_app_6a220e28603c81919d78c8d7e8cb8b6a)** — Business Assistant
+- **[AccountsOS](https://chatgpt.com/plugins/plugin_asdk_app_6a703a690370819194f6e23ab7cd6df8)** — Tax answers and company checks
+- **[Instant DSCR Term Sheet](https://chatgpt.com/plugins/plugin_asdk_app_6abba61bf6ec81918780077419899485)** — Term sheets for DSCR loans
+- **[AlgoVault](https://chatgpt.com/plugins/plugin_asdk_app_6a1c2d41062081919cb6e6d23a8f4405)** — Crypto trade-call analysis
+- **[Taxorio](https://chatgpt.com/plugins/plugin_asdk_app_6a745095d0208191865e0d53ae1c21ec)** — Czech invoices and taxes
+- **[Bullflow](https://chatgpt.com/plugins/plugin_asdk_app_6abc42db97a08191b0338c3fdb1ec07a)** — Options flow and market data
+- **[OnChainDiligence](https://chatgpt.com/plugins/plugin_asdk_app_6a9fee8ce4588191acea4720ab18c3dd)** — Inspect and verify payments
+- **[Mirabello Immigration](https://chatgpt.com/plugins/plugin_asdk_app_6a6b503925b0819188bd4b6519d60f1a)** — Citizenship and golden visas
+- **[Mizan](https://chatgpt.com/plugins/plugin_asdk_app_6abad97d264c8191a499833a128d5f60)** — Shariah stock screening
+- **[Ultralayer: Stock Analysis](https://chatgpt.com/plugins/plugin_asdk_app_6a9d533d1bd08191af522be547ae1e97)** — Market events, signals, alerts
+- **[Mortgage Industry Regulations](https://chatgpt.com/plugins/plugin_asdk_app_6ab991b89c4881918d676768665d33d4)** — FNMA + FHA + VA + Compliance
+- **[wlthy](https://chatgpt.com/plugins/plugin_asdk_app_6a21d188c1788191893deb2d369a4aed)** — Track net worth and cash flow
+- **[Bilköpskollen](https://chatgpt.com/plugins/plugin_asdk_app_6aa65649eb7c8191af38133eb70fc795)** — Vad bilen kostar att äga
+- **[SPACInsider](https://chatgpt.com/plugins/plugin_asdk_app_6ab3ca7ccf4481918ae50ceccc889e56)** — SPAC and de-SPAC market data
+- **[LuxAlgo](https://chatgpt.com/plugins/plugin_asdk_app_6ac8c9fde3848191b1033fe8824a0e82)** — Live trading charts in chat
+- **[GoFans Growth Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ad2155f4a1c81918894bb5c2c63c6d1)** — Earn and sell online on GoFans
+- **[Canary Data](https://chatgpt.com/plugins/plugin_asdk_app_6ab6a529c5f881918f8c2b996fe3b7b7)** — Perform investment analysis
+- **[Find My Money](https://chatgpt.com/plugins/plugin_asdk_app_6abae495b4908191b4d152d4cb719303)** — Find unclaimed money
+- **[Chargebee (AU Region)](https://chatgpt.com/plugins/plugin_asdk_app_6a79679963f4819194cf48da00997afa)** — Live billing intelligence
+- **[CXProWealth](https://chatgpt.com/plugins/plugin_asdk_app_6a9e1e1996c881919d7eaa6a878d5da9)** — Investment intelligence
+- **[StockViz Mutual Funds](https://chatgpt.com/plugins/plugin_asdk_app_6abe2b5fa26c819184a65a857608eb35)** — Mutual fund research
+- **[ZeniFlow](https://chatgpt.com/plugins/plugin_asdk_app_6aa2dcd27f1c8191892ae03329233372)** — Track spending and budgets
+- **[Fin3000](https://chatgpt.com/plugins/plugin_asdk_app_6a992ccc86a881918e84f1ec15f558cf)** — KI-Buchhaltung: du gibst frei
+- **[Tallyproof Statement Converter](https://chatgpt.com/plugins/plugin_asdk_app_6ac106e5863c8191a07d5eac1feb555f)** — Bank statement PDF to XLSX/CSV
+- **[Drivetrain](https://chatgpt.com/plugins/plugin_asdk_app_6a281c94af08819187b85a0f47abdddb)** — Analyze data from Drivetrain
+- **[ETFtracker](https://chatgpt.com/plugins/plugin_asdk_app_6abcf2d5e61c8191910db8726d38e07b)** — Australian ETF research
+- **[FocusPulse](https://chatgpt.com/plugins/plugin_asdk_app_6ac3971c547481918976091e72572f4e)** — Market-linked news, sourced
+- **[Spera](https://chatgpt.com/plugins/plugin_asdk_app_6a8437fecfec819181eda17dc8faa4c8)** — Build and test strategies
+- **[Intropic](https://chatgpt.com/plugins/plugin_asdk_app_6a918d3c4ed881919107b0851181aef5)** — Access Intropic products
+- **[CoinTracker](https://chatgpt.com/plugins/plugin_asdk_app_6ac7a2c128848191bd86846f5786a1c9)** — Track crypto and taxes
+- **[Finanse.app](https://chatgpt.com/plugins/plugin_asdk_app_6aa98aeb507c81918e2b55ebb7d1ddd0)** — Wspólny budżet domowy
+- **[BankPilot](https://chatgpt.com/plugins/plugin_asdk_app_6a983157d7f88191b7424697ca84a535)** — Recurring payment monitoring
+- **[Harmonic (new)](https://chatgpt.com/plugins/plugin_asdk_app_6ac1554df0888191a5721965473cc20a)** — Discover and research startups
+- **[Aveon Sigorta](https://chatgpt.com/plugins/plugin_asdk_app_6ace82f9ac108191822da19b7f83254d)** — Insurance in North Cyprus
+- **[Changelly](https://chatgpt.com/plugins/plugin_asdk_app_6a958a9e29308191a1459f6c18976445)** — Crypto swap rates & estimates
+- **[ABG Market Data](https://chatgpt.com/plugins/plugin_asdk_app_6ab0f141929c8191a46d8a6f2dcaee7d)** — Crypto market intelligence
+- **[Squidlor](https://chatgpt.com/plugins/plugin_asdk_app_6ac0e18d3dc081919a53d40f824bd9e5)** — Oracle prices and transfers
+- **[Financial AI®](https://chatgpt.com/plugins/plugin_asdk_app_6ad8fbc445f4819197bdc62c934b195f)** — Research, forecasts, backtests
+- **[Offera.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ad23ac508a881918b56bd5bac067f4b)** — Cupons de lojas brasileiras
+- **[WalletGraph: Address Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6ab7582503348191a1adc0ae4bbba4a1)** — Look up onchain addresses
+- **[MarketCrew — stock analysis](https://chatgpt.com/plugins/plugin_asdk_app_6adaf4980784819188aebb300d31db0e)** — Live market data, ETFs, crypto
+- **[Bilance](https://chatgpt.com/plugins/plugin_asdk_app_6accc361f04c8191a4eca56896996520)** — Your spending and net worth
+- **[Loris Crypto Markets](https://chatgpt.com/plugins/plugin_asdk_app_6ac519ab1504819199e7844e36ed4126)** — Live crypto perp markets
+- **[Revelata deepKPI](https://chatgpt.com/plugins/plugin_asdk_app_6a7275eb241c819199b44787090208b1)** — SEC KPIs and filings.
+- **[Yoshi](https://chatgpt.com/plugins/plugin_asdk_app_69b99bd669a481919598a5495d38a0f7)** — Your finances in ChatGPT
+- **[PortfolIQ](https://chatgpt.com/plugins/plugin_asdk_app_6aa8cacd3f288191ad182ced640b1e93)** — Track portfolio performance
+- **[MoveSurge](https://chatgpt.com/plugins/plugin_asdk_app_6abf39457d3c8191838f345cc341846c)** — What moved markets, and why
+- **[Antevo Wealth](https://chatgpt.com/plugins/plugin_asdk_app_6a9906f1027081918108471ed671995b)** — Ask about your own portfolio
+- **[Floyd by The F Suite](https://chatgpt.com/plugins/plugin_asdk_app_6acd598b967c819180fc79b0f8f89011)** — CFO peer answers & vendors
+- **[Trade Chart](https://chatgpt.com/plugins/plugin_asdk_app_6ac274872a948191bbcee3872f8e730a)** — Candlestick price chart
+- **[iAsig](https://chatgpt.com/plugins/plugin_asdk_app_6ac8b702b93881919b2db80e8146d184)** — Moldovan insurance, vignettes
+- **[Dubai Wealth Index Real Estate](https://chatgpt.com/plugins/plugin_asdk_app_6abd0f663c248191880a8ba9c99bd0a1)** — Property prices, rents, yields
+- **[Mergr: Private Equity & M&A](https://chatgpt.com/plugins/plugin_asdk_app_6a6bb87aadf08191860f8d9d81c473e8)** — PE firms, M&A deals & buyers
+- **[Wealth Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6abebd1d87cc8191a86f592eb8fddaeb)** — Net worth, history, spending
+- **[Public](https://chatgpt.com/plugins/plugin_asdk_app_6ac56a5ae09c8191ab3d7d913a2e4062)** — Brokerage and market data
+- **[QRate Mortgage Rates](https://chatgpt.com/plugins/plugin_asdk_app_6abfdef07140819196dab5c80bab4ab5)** — Live mortgage rates, no signup
+- **[Hyperline](https://chatgpt.com/plugins/plugin_asdk_app_6a1da415f0908191b74b5b89f9546b4f)** — CPQ, billing, and revenue
+- **[Revestor](https://chatgpt.com/plugins/plugin_asdk_app_6a88e3d0a28c8191a17802d7c011799f)** — Rental books and REPS hours
+- **[FindBroadband](https://chatgpt.com/plugins/plugin_asdk_app_6a903582749c81918a70aeef2acfadbd)** — Compare UK broadband deals
+- **[Stratify](https://chatgpt.com/plugins/plugin_asdk_app_6aa9f5eb007c819194248395d60a84b1)** — Describe a strategy. Test it.
+- **[Essentio](https://chatgpt.com/plugins/plugin_asdk_app_6abe2e2df63c819197b1a6c3a85e6eb0)** — Invoices and VAT from chat
+- **[Earnings Feed](https://chatgpt.com/plugins/plugin_asdk_app_6ac03d3026cc8191a07f9128f331f752)** — SEC filings and insider data
+- **[Finmode](https://chatgpt.com/plugins/plugin_asdk_app_6ac496319244819190dd0731c4816592)** — Stock & ETF research
+- **[ObligacjeIO](https://chatgpt.com/plugins/plugin_asdk_app_6ac2b27f657881919935bdf8cd4311d7)** — Polish bond data and research
+- **[Cancel My Sub](https://chatgpt.com/plugins/plugin_asdk_app_6abae404b9bc81918bd11cd40d24ae52)** — Cancel subscriptions
+- **[Slabline](https://chatgpt.com/plugins/plugin_asdk_app_6ad46d9290408191b22d112b0e10bae0)** — Card values & AI grading
+- **[OptionEdge AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac258cf74408191b1fc34e7683066eb)** — AI stock research and screens
+- **[Rillet](https://chatgpt.com/plugins/plugin_asdk_app_6a95f1295f7c819193d4e0f73131ae7b)** — Manage financial operations
+- **[akta.pro](https://chatgpt.com/plugins/plugin_asdk_app_6ab21ae706008191be31398b9349d879)** — Private company data & signals
+- **[Backtesting & Paper Trading](https://chatgpt.com/plugins/plugin_asdk_app_6ad081dc0b8c8191827e799b0d067207)** — Test any stock or ETF strategy
+- **[Fintable](https://chatgpt.com/plugins/plugin_asdk_app_6ab61158d27c8191bcc3f8852a4c6077)** — Keep track of your finances
+- **[Odometry Mileage Log](https://chatgpt.com/plugins/plugin_asdk_app_6ac104b0be9c8191a0402a9dbc21a9b6)** — Mileage log and reimbursement
+- **[Daffy](https://chatgpt.com/plugins/plugin_asdk_app_6abf9fd4b8108191b41d5a3ac8a8ea88)** — Give from your Daffy fund
+- **[Calculadora CLT](https://chatgpt.com/plugins/plugin_asdk_app_6ac18213b60c8191aa929d462d1309d6)** — Salário, 13º, férias, rescisão
+- **[CipherOwl](https://chatgpt.com/plugins/plugin_asdk_app_6ad2605af2dc8191b6686b30be115a22)** — Crypto address risk screening
+- **[LeaseLine Rent Ledger](https://chatgpt.com/plugins/plugin_asdk_app_6ac103789aec8191924400f571df35b4)** — Rent ledgers and prorated rent
+- **[QuarterWise 1099 Tax Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac101e47a848191b3e4c78618f006da)** — 1099 tax + quarterly payments
+- **[Finrep](https://chatgpt.com/plugins/plugin_asdk_app_6ac636c45284819182d4144637613d43)** — AI for SEC reporting
+- **[TableWealth](https://chatgpt.com/plugins/plugin_asdk_app_6a300c24d1348191914f5e32562e4582)** — Net Worth & Retirement Planner
+- **[Trackstone](https://chatgpt.com/plugins/plugin_asdk_app_6abe51e6cef88191bb205eef17f614c0)** — Rented homes: price and yield
+- **[WealthStoryLine](https://chatgpt.com/plugins/plugin_asdk_app_6ac07fbbe2f8819186948d82d1828ce6)** — Retirement & wealth simulator
+- **[MosoFin](https://chatgpt.com/plugins/plugin_asdk_app_696880c7e5a481919191a9a8b23f6a61)** — Profit, cash & sales together
+- **[StockPortfolio.pro](https://chatgpt.com/plugins/plugin_asdk_app_6abd5ccb15d48191a50f8fc678fd3732)** — SEC filings and financials
+- **[Insourcia](https://chatgpt.com/plugins/plugin_asdk_app_6aa97f8056408191aadc4a4f0738919e)** — Private Markets Intelligence
+- **[FilingSpy](https://chatgpt.com/plugins/plugin_asdk_app_6ad51f5adb688191bf16ffad27610e5d)** — SEC filings, funds & insiders
+- **[EarningsWatcher](https://chatgpt.com/plugins/plugin_asdk_app_6ac3fb60f3c88191b01f8da8b71c98e6)** — Earnings & options research
+- **[Gold Price Today](https://chatgpt.com/plugins/plugin_asdk_app_6ac668872f1c8191a95f78995a34efac)** — Gold prices and values in GBP
+- **[FINTRX](https://chatgpt.com/plugins/plugin_asdk_app_6ad22d719d4c81919f0cc46f71eedbcb)** — FINTRX data at your fingertips
+- **[Solana Intelligence by Nova](https://chatgpt.com/plugins/plugin_asdk_app_6ac5dd8fe8a081918d5f2f03f4e2b59c)** — Solana intelligence in chat
+- **[Territorio](https://chatgpt.com/plugins/plugin_asdk_app_6aa99b1ec1748191b8a8219f8dff7eed)** — Italian property and auctions
+- **[BeanHub](https://chatgpt.com/plugins/plugin_asdk_app_6ab05e3ed54881919f5fffaceda8caec)** — Read and update ledger books
+- **[Tradetron](https://chatgpt.com/plugins/plugin_asdk_app_6adc226d1c588191b1ad32def9e80b2d)** — Build and backtest strategies
+- **[UAE Gratuity Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6abe52f2ffa08191b10933f0bf3887c5)** — UAE end-of-service gratuity
+- **[Netwise Paycheck Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ac1007cdb188191b594d16ce5d5da79)** — 2026 paycheck after taxes
+- **[CashflowPot](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c029d4a88191ba0ea81cfcbe8ade)** — Construction cash-flow tools
+- **[MyLinedChart](https://chatgpt.com/plugins/plugin_asdk_app_6ac48fb398c48191aa21536154cab89c)** — Ask ChatGPT about your charts
+- **[Jurnool](https://chatgpt.com/plugins/plugin_asdk_app_6ad8fb75cfec8191b86477daf5919afa)** — Log money by chatting
+- **[Kryptos](https://chatgpt.com/plugins/plugin_asdk_app_6abf54b5b0ac8191a6bf0bf6b0e47ae9)** — Crypto portfolio, tax & books
+- **[Momentum](https://chatgpt.com/plugins/plugin_asdk_app_6ab284cdc7d48191b7b7e92e67f43039)** — Private equity data for Poland
+- **[e-invoices.it](https://chatgpt.com/plugins/plugin_asdk_app_6ad53628c9688191b92a38d0d7093969)** — Understand Italian e-invoices
+- **[DeepStack](https://chatgpt.com/plugins/plugin_asdk_app_6ac94bfcf7408191b756fb7256465b00)** — Where investors disagree
+- **[Solana Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6abe985d08848191a685d13fa52196f0)** — Solana data, RPC and API help
+- **[BrinkerAdvisor Rates](https://chatgpt.com/plugins/plugin_asdk_app_6a96000a76f88191a2b3eecaf8978e22)** — Compare current rates
+- **[InvoiceVista Invoice Maker](https://chatgpt.com/plugins/plugin_asdk_app_6abf9b92429081918d72aeb25daf55d8)** — Invoice revenue and aging
+- **[Hyperliquid PnL Auditor](https://chatgpt.com/plugins/plugin_asdk_app_6ac748e75c30819193c5567268f46b8b)** — Audit PnL, NAV & coverage
+- **[ether.fi](https://chatgpt.com/plugins/plugin_asdk_app_6ac96258d0ec8191aa3dbeff27d7a6cb)** — Read your ether.fi account
+- **[Jelli](https://chatgpt.com/plugins/plugin_asdk_app_6aceee29bb248191bbf0e02d453d9285)** — Your budget, jar by jar
+- **[GulfPitch](https://chatgpt.com/plugins/plugin_asdk_app_6ac9621bbd5481919db124d8ee0c97ed)** — Find GCC startup funding
+- **[Coindex](https://chatgpt.com/plugins/plugin_asdk_app_6abfd0dd55b88191afbabb4ef0dd2126)** — Bullion prices and coin albums
+- **[Budget Tracker by Smart Money](https://chatgpt.com/plugins/plugin_asdk_app_6ac5fb20f5748191be7767ce7ab70be7)** — Track expenses & budgets
+- **[Vega Options](https://chatgpt.com/plugins/plugin_asdk_app_6a7dfb31c6e081918aed8621241eb1b0)** — Analyze options risk
+- **[Live Earnings](https://chatgpt.com/plugins/plugin_asdk_app_6abef06b50b08191b7195fefff8a6cf3)** — Earnings calls, by speaker
+- **[Syndicate](https://chatgpt.com/plugins/plugin_asdk_app_6acf86ffaa188191b240ff51ca5c3e92)** — Crypto, perps and market odds
+- **[DEBYKO](https://chatgpt.com/plugins/plugin_asdk_app_6ac60acd07c481919529e5bd3b3c95c9)** — Crypto derivatives market data
+- **[Yield Clarity](https://chatgpt.com/plugins/plugin_asdk_app_6acf724813b48191b030c0363c9ff4a6)** — Your financial plan in chat
+- **[InsuranceMarket.ae](https://chatgpt.com/plugins/plugin_asdk_app_6ac6375bc7e88191bac4471803000100)** — Car Insurance UAE
+- **[Kreditano](https://chatgpt.com/plugins/plugin_asdk_app_6ac2c4676b388191a8a41445a01f37fe)** — Romanian loan cost scenarios
+- **[Preqin](https://chatgpt.com/plugins/plugin_asdk_app_6a97e10f874c81918821f8633151efd3)** — Private Markets Data
+- **[Expat Savings Rates](https://chatgpt.com/plugins/plugin_asdk_app_6abe55be60048191ab7869d88c72d341)** — Offshore savings rates
+- **[RaamTrade](https://chatgpt.com/plugins/plugin_asdk_app_6abd10274ad481918cceb04ba565f265)** — Invent And Optimize Strategies
+- **[Bankstatemently](https://chatgpt.com/plugins/plugin_asdk_app_6ac19b6690cc8191a624a003f3e732bc)** — Convert bank statements
+- **[Chiipin](https://chatgpt.com/plugins/plugin_asdk_app_6ac7e8231b548191b62a843ba0bdff68)** — Split bills, see who owes
+- **[AlphaYou: Smart Money Intel](https://chatgpt.com/plugins/plugin_asdk_app_6aca22e01fd081918dde85b14c78f16d)** — Congress, Insiders & Whales
+- **[Vike Data API](https://chatgpt.com/plugins/plugin_asdk_app_6adef8f770cc81919f6e15407ebc77dd)** — Crypto data for AI agents
+- **[MayRetire](https://chatgpt.com/plugins/plugin_asdk_app_6ac5650046d88191bac7494e47a01d83)** — Plan Canadian retirement
+- **[Lauki SIP Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ac443d5fc888191be528eb9658820aa)** — SIP Calculator
+- **[GrantLedger](https://chatgpt.com/plugins/plugin_asdk_app_6abc57115d6481919dcc860514c33734)** — Public funding across Europe
+- **[Notaio Chianese Calculators](https://chatgpt.com/plugins/plugin_asdk_app_6ac50f4273bc8191868f7515f42fbf36)** — Italy home & inheritance tax
+- **[DólarUY](https://chatgpt.com/plugins/plugin_asdk_app_6abed10090808191be7bad118ba3f9b5)** — Dólar bancario y conversión
+- **[Allianz Ireland](https://chatgpt.com/plugins/plugin_asdk_app_6ac4e0ed36bc8191be9736e2ede192fa)** — Get a home insurance quote
+- **[KontoCSV](https://chatgpt.com/plugins/plugin_asdk_app_6ac39be18a4c81918ac1eda876f87602)** — Bank statements to accounting
+- **[Vezna](https://chatgpt.com/plugins/plugin_asdk_app_6ac35d8dbd008191b7d7c9a48d800c58)** — Your company's books, in chat
+- **[Ziraat Bankası](https://chatgpt.com/plugins/plugin_asdk_app_6aca4ed345d48191a3a0562f3587912e)** — Banking Products and Services
+- **[Amortiza Loan Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d827304c8191965b6b30be122e7c)** — Mortgage & loan schedules
+- **[Redstone](https://chatgpt.com/plugins/plugin_asdk_app_6ad2bd32b6308191a4282552c1e7b098)** — Stock & fund risk, backtests
+- **[KashLog](https://chatgpt.com/plugins/plugin_asdk_app_6ac37292ceb48191b4f48eaab85f8fb0)** — Multi-currency expense tracker
+- **[TaxDome](https://chatgpt.com/plugins/plugin_asdk_app_6ad8d147263c819197fc378cfef44bb3)** — Tax firm and client portal
+- **[AeonData](https://chatgpt.com/plugins/plugin_asdk_app_6abf24202f4c8191aace7e1133728548)** — Insider and Congress trades
+- **[Harem Altın](https://chatgpt.com/plugins/plugin_asdk_app_6ac7758362d88191a9ba7caa8a898337)** — Altın fiyatı ve çevirici
+- **[Somantic](https://chatgpt.com/plugins/plugin_asdk_app_6ada165aaa5c8191a26bd3407ae250f5)** — German real estate search
+- **[Empruntis](https://chatgpt.com/plugins/plugin_asdk_app_6adba36ced888191b01c444e60a6fae4)** — My budget, my home
+- **[nextcard](https://chatgpt.com/plugins/plugin_asdk_app_6ada3f4fa21c8191805d8c0f3d55bedf)** — Cards, credits, and rewards
+- **[DB Investing AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac79af874b0819180ae6062fa590048)** — Your MT5 desk in ChatGPT
+- **[Consensus Market](https://chatgpt.com/plugins/plugin_asdk_app_6ace5cc69d78819188a4e2054d2e7155)** — Investment research, cited
+- **[Impact Economic Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6ac621cfe1988191b7b292df4de0c3ac)** — Economic releases & reactions
+- **[Monee Mate](https://chatgpt.com/plugins/plugin_asdk_app_6ac41417f20481918f6b7bdb4043d398)** — Track budgets and expenses
+- **[Ogmentive Cashback](https://chatgpt.com/plugins/plugin_asdk_app_6abf79820cbc819193f10331f3dfb039)** — Cashback on selected merchants
+- **[LiquidityWatch](https://chatgpt.com/plugins/plugin_asdk_app_6ab67387147081918f268897627aed79)** — Macro financial stress data
+- **[CostLiving](https://chatgpt.com/plugins/plugin_asdk_app_6ac7ad78e0ac819187268f6725355474)** — Cost of living for US cities
+- **[DigitalK2](https://chatgpt.com/plugins/plugin_asdk_app_6ad61070b9088191a7efe84279697be9)** — Swedish K2 annual reports
+- **[GammaFlip](https://chatgpt.com/plugins/plugin_asdk_app_6ace348cacd88191ab927642d0d5bc4c)** — Options gamma exposure levels
+- **[Cartage](https://chatgpt.com/plugins/plugin_asdk_app_6ac511abb6f48191b65bb88dc43cc04b)** — Understand motor insurance
+- **[QuickInvoice](https://chatgpt.com/plugins/plugin_asdk_app_6ac3ac6f1a408191b89841e495b802e4)** — Professional PDF invoices
+- **[InvoiceIQ by Analytos Labs](https://chatgpt.com/plugins/plugin_asdk_app_6a9fc977245081919f6d259f6dfd555c)** — AI AP & AR invoice automation
+- **[Cashly](https://chatgpt.com/plugins/plugin_asdk_app_6acca511a338819190d653eea12eb0c4)** — Track expenses, budgets & EMIs
+- **[Delos](https://chatgpt.com/plugins/plugin_asdk_app_6ac39d3125648191a96040a67fc692ac)** — Explore and submit enquiries
+- **[Remitly](https://chatgpt.com/plugins/plugin_asdk_app_6ac694dca7f8819194b6bb6c505614e9)** — Plan and track transfers
+- **[Property Analyser UK](https://chatgpt.com/plugins/plugin_asdk_app_6ad8f512abb881918f9210e770d5a811)** — Check if a UK deal stacks up
+- **[EconomicsAPI](https://chatgpt.com/plugins/plugin_asdk_app_6abf68847b708191a30eec042d9893d0)** — Macro, trade, commodities & FX
+- **[Volrix](https://chatgpt.com/plugins/plugin_asdk_app_6ac50e731f9c81919df6889cef12727f)** — Backtest trading strategies
+- **[Loan Factory](https://chatgpt.com/plugins/plugin_asdk_app_6adf0b9288208191b85418fd30e2de5e)** — Real-time mortgage rates
+- **[Expense Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6acfa6d0049c8191974099a7006608b9)** — Track and export expenses
+- **[IQ Score](https://chatgpt.com/plugins/plugin_asdk_app_6ac655468af08191a18fe5ac571ef27f)** — Beyond yield. Check quality.
+- **[Monthly](https://chatgpt.com/plugins/plugin_asdk_app_6ac8ea5a3e6081919fae36e5632fdb74)** — Your monthly budget
+- **[Morse](https://chatgpt.com/plugins/plugin_asdk_app_6ace08149bac819181748fa9a0036334)** — Send money abroad, pay friends
+- **[TaxFlow](https://chatgpt.com/plugins/plugin_asdk_app_6acbaf487a90819194718e287c45fc09)** — Collect and review invoices
+- **[Dados B3](https://chatgpt.com/plugins/plugin_asdk_app_6ad5433fc34c8191b9212de96c700777)** — Brazilian stock fundamentals
+- **[Invoa](https://chatgpt.com/plugins/plugin_asdk_app_6ad433b6c1e88191b8dbeb99f78486a0)** — Invoicing & LHDN e-invoices
+- **[Option Desk (hosted)](https://chatgpt.com/plugins/plugin_asdk_app_6a9928feca1c8191aa083ed88feb1e54)** — Analyze option-chain data.
+- **[Can I Retire Early? Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ac65b7eb6e08191a3b3d9e7191eff6e)** — Explore your early retirement
+- **[FinTrack](https://chatgpt.com/plugins/plugin_asdk_app_6add1cf3eef08191a7ab015eb453ecdb)** — Explore your personal finances
+- **[İyi Gelir](https://chatgpt.com/plugins/plugin_asdk_app_6ad088ca101881918f754a0246357885)** — Turkish mutual fund data
+- **[Beast Insights](https://chatgpt.com/plugins/plugin_asdk_app_6ac4a8271e948191aba5f0ff70bfa6fc)** — Decline & dispute answers
+- **[PayFresco Payment Planner](https://chatgpt.com/plugins/plugin_asdk_app_6abdfa6f80cc8191a7071a51f8afc0bc)** — Currency and readiness plans
+- **[LedgerBooks](https://chatgpt.com/plugins/plugin_asdk_app_6acb5724351881919b4f783d9ff8c758)** — Accounting for small business
+- **[OmniFlag](https://chatgpt.com/plugins/plugin_asdk_app_6ad5b3b501d08191b3f40beb3c63ce80)** — Income tax and country matches
+- **[Xpress BI](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ddce25ec819193be25d82c409617)** — Explore accounting data
+- **[Bancaverse™ Private Money](https://chatgpt.com/plugins/plugin_asdk_app_6ac2c90e80a48191a4d6e19038c16f48)** — Private money deal analyzer
+- **[CySo Invoicing](https://chatgpt.com/plugins/plugin_asdk_app_6ac8c803e37881918b5478d2819ca706)** — Invoices, quotes and receipts
+- **[FindEnergyRates](https://chatgpt.com/plugins/plugin_asdk_app_6ac84e0199188191b38ba42634be0465)** — Compare electricity plans
+- **[WiseData Finances](https://chatgpt.com/plugins/plugin_asdk_app_6accede791e0819192ebceba4706feff)** — Finanças pessoais e da empresa
+- **[Rift](https://chatgpt.com/plugins/plugin_asdk_app_6ad2631fdb4881918844733296aa6794)** — Market insights and education
+- **[Precifica](https://chatgpt.com/plugins/plugin_asdk_app_6ad416d5283081919ca75a1518b96264)** — Custos, preço e margem
+- **[Lucide Finance](https://chatgpt.com/plugins/plugin_asdk_app_6accc2e54fd88191af5c55c5faed3e87)** — Stock scores & your portfolio
+- **[Money4K](https://chatgpt.com/plugins/plugin_asdk_app_6aca46aa24788191a7a0911773588358)** — Split bills with friends
+- **[Zovo SEC Filings](https://chatgpt.com/plugins/plugin_asdk_app_6ad387f3d5308191b18d2488aa4bc9e1)** — SEC filings and financials
+- **[Layerz](https://chatgpt.com/plugins/plugin_asdk_app_6abcebba386c81918f046d4b6af3c4d0)** — Financial models that persist
+- **[StayinDE Study Budget](https://chatgpt.com/plugins/plugin_asdk_app_6abfe4fbaa20819191a3b5a414d5035e)** — Your study budget for Germany
+- **[Zovo Bill Splitter](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d3e9699c8191b5600056f8b81409)** — Split bills, settle up exactly
+- **[Sell My House - Anya](https://chatgpt.com/plugins/plugin_asdk_app_6ac16a80e4e48191b23f481b16463811)** — Home estimate & help selling
+- **[International School Fees](https://chatgpt.com/plugins/plugin_asdk_app_6acff53e4a948191933d375ccf6064c3)** — International school fees
+- **[FGO.ro](https://chatgpt.com/plugins/plugin_asdk_app_6acf9401eafc8191ab944522a930a76d)** — Financials for entrepreneurs
+- **[Underwrite](https://chatgpt.com/plugins/plugin_asdk_app_6adc4a6fa6d08191aa97b254e6ed418c)** — Dubai property facts, sourced
+- **[Evidence Deflator](https://chatgpt.com/plugins/plugin_asdk_app_6acfbf9acf4c8191b0ad33925e2eb189)** — Trader skill, or just luck?
+- **[ImmoFluss](https://chatgpt.com/plugins/plugin_asdk_app_6adb06b858348191b51bb5f635ccef6a)** — Manage your rental properties
+- **[Fragua Data USA](https://chatgpt.com/plugins/plugin_asdk_app_6ad23d15d2ac8191ab9415dc361983c2)** — U.S. real estate market data
+- **[InvestorPA](https://chatgpt.com/plugins/plugin_asdk_app_6ad15fc4c5808191a3f3ca01d1cbab19)** — ASX announcements and events
+- **[Feasly](https://chatgpt.com/plugins/plugin_asdk_app_6ace850103008191bf396e69e340dcd3)** — Real estate data & feasibility
+- **[Lower My Bill](https://chatgpt.com/plugins/plugin_asdk_app_6abae435b74c8191bf683597ea42744e)** — Scripts to lower your bills
+- **[CapitalGainsTax.net](https://chatgpt.com/plugins/plugin_asdk_app_6acc440f02b08191aae57a7a25d25fb3)** — Rates, rules and the tax owed
+- **[Cambio](https://chatgpt.com/plugins/plugin_asdk_app_6acbd2bdb7cc8191935f042bc1ca74b3)** — Crypto swaps, gas and tracking
+- **[Chronograph GP](https://chatgpt.com/plugins/plugin_asdk_app_6a1a374657a88191bc1e22f3e9862dc6)** — Your trusted portfolio data
+- **[BudgetSync](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d394317081918b9df64d5b587fd3)** — Understand household spending
+- **[Codon Valuation](https://chatgpt.com/plugins/plugin_asdk_app_6ad3e3a04b70819190d0cbfdb58dad47)** — 409A and HMRC value estimates
+- **[Dibsly](https://chatgpt.com/plugins/plugin_asdk_app_6ad4e73af0b88191be6796d645fdd30f)** — Your money, plans and goals
+- **[MUSITU Axiom](https://chatgpt.com/plugins/plugin_asdk_app_6ae058ee6cec81919329ae43b76a4c86)** — Quantitative analysis
+- **[Yatırım Getirisi Hesaplama](https://chatgpt.com/plugins/plugin_asdk_app_6ad08bb581808191a607fad9342f4555)** — Altın, dolar, borsa, enflasyon
+- **[InsiderCat](https://chatgpt.com/plugins/plugin_asdk_app_6acd554a4bbc81918efcb60d795597ab)** — Track political stock trades
+- **[Quantral](https://chatgpt.com/plugins/plugin_asdk_app_6ad0a75fa0588191b9086cc224a813c5)** — Stock conversation signals
+- **[BudgetSyncer](https://chatgpt.com/plugins/plugin_asdk_app_6adf6160096481919a9ec4963a517328)** — Read bank sync and YNAB data
+- **[Tax1099Payer](https://chatgpt.com/plugins/plugin_asdk_app_6ac7c58adf50819191a15c849882ba81)** — Create and manage Payers
+- **[bedrijfscijfers](https://chatgpt.com/plugins/plugin_asdk_app_6ad117fdcd4c81918f70692e61986c7d)** — Belgian company financials
+- **[catetin.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ace1f1af8388191bc8e580b70445857)** — Manage personal finances
+- **[InvoiceParser Pro](https://chatgpt.com/plugins/plugin_asdk_app_6ac8f14a399c8191a1f4bf85d88855c1)** — Invoice to Excel, math checked
+- **[Subvento](https://chatgpt.com/plugins/plugin_asdk_app_6ace61c288dc819191bb15fe70b6c58e)** — French public aid by SIREN
+- **[AsesorFacturas](https://chatgpt.com/plugins/plugin_asdk_app_6ac7952745c48191a2610d77c8ae90ac)** — Search and draft invoices
+- **[Signal Whisper](https://chatgpt.com/plugins/plugin_asdk_app_6adb64ff57d48191b505a0d2ed0c3631)** — Market signals & chart reads
+- **[Money You're Owed](https://chatgpt.com/plugins/plugin_asdk_app_6abcbd8960708191a849fec87fddcfa8)** — Find money you're owed
+- **[Canada Tax Answers](https://chatgpt.com/plugins/plugin_asdk_app_6ad59455ccd081918f7e2fa145e4da06)** — CRA limits, dates, penalties
+- **[The Happy Giraffe Budget](https://chatgpt.com/plugins/plugin_asdk_app_6ad671457d948191a5b65354a138e9aa)** — One weekly number to live on
+- **[Exness](https://chatgpt.com/plugins/plugin_asdk_app_6af6dc865cf4819196e0ec7371a0279f)** — Accounts, partners and API
+- **[EdgeBreak](https://chatgpt.com/plugins/plugin_asdk_app_6ac1a0a4223081918a6a241eb4da0a78)** — NASDAQ market intelligence
+- **[ChatARV](https://chatgpt.com/plugins/plugin_asdk_app_6accaeea949c8191ac04e6c08d1d64d0)** — Real estate comps and ARV
+- **[ProfitBooks](https://chatgpt.com/plugins/plugin_asdk_app_6ace14bcb784819194c1c3a8a691bac6)** — Talk to your bookkeeper.
+- **[Moniary](https://chatgpt.com/plugins/plugin_asdk_app_6a843a16915481919f370eedc589391c)** — Your accounting in Moniary
+- **[VnRebates - Trader Tools](https://chatgpt.com/plugins/plugin_asdk_app_6adad849ef448191a2269f0eaf0343d7)** — Tính lot, pip, margin XAUUSD
+- **[0xArchive](https://chatgpt.com/plugins/plugin_asdk_app_6ad6915a7c208191aeb3c0d49a954a96)** — Market data and webhooks
+- **[Finometr](https://chatgpt.com/plugins/plugin_asdk_app_6ae20dcb9f9481918eede1776e3ccbf5)** — Cash flow, forecast, budgets
+- **[dibsresearch](https://chatgpt.com/plugins/plugin_asdk_app_6ad73283fd308191b06e755486205921)** — Company KPIs from SEC filings
+- **[Monk.trade](https://chatgpt.com/plugins/plugin_asdk_app_6ad7b96f5b808191b9f2d75a1e735c8c)** — Stock scans, charts & filings
+- **[Analyzera](https://chatgpt.com/plugins/plugin_asdk_app_6ae1eecd89808191bed7261249530cd3)** — Build and backtest strategies
+- **[WhaleRider](https://chatgpt.com/plugins/plugin_asdk_app_6ac879284dfc8191ac27becfd7dd1fb4)** — Trading research & simulation
+- **[NetWorthTrackr](https://chatgpt.com/plugins/plugin_asdk_app_6acb85ccc46081918536fcde2af7d95c)** — Your net worth, in plain words
+- **[Receiptix](https://chatgpt.com/plugins/plugin_asdk_app_6ad3e5b43ed88191bb8a1aff7c8b2060)** — Ask about your spending
+- **[Zovo Currency Converter](https://chatgpt.com/plugins/plugin_asdk_app_6ad38699d6c48191beb6db5742d50cb6)** — Currency rates & history
+- **[AllRatesToday](https://chatgpt.com/plugins/plugin_asdk_app_6ae1e76098f48191a285ac3f5ab7a83b)** — Official rates for currencies
+- **[Nitrogen](https://chatgpt.com/plugins/plugin_asdk_app_6ab13dc8d71c81918cf9558564c43232)** — Fearless investing
+- **[Binq](https://chatgpt.com/plugins/plugin_asdk_app_6ad1ef41b6f08191b065e452bcdc22d0)** — Business finance made simple
+- **[VnRebates - Học Trading](https://chatgpt.com/plugins/plugin_asdk_app_6adad8c07b9481918d4c8d474bac3f7b)** — Học Forex, Crypto, Chứng khoán
+- **[Calculadora Simples Nacional](https://chatgpt.com/plugins/plugin_asdk_app_6acf9ffbf8748191a91e0bf73e9a75d4)** — DAS, Fator R e reforma
+- **[Propera](https://chatgpt.com/plugins/plugin_asdk_app_6ace3d88f74881918d0a9cb3e8b7a420)** — Organize personal finances
+- **[Investboard](https://chatgpt.com/plugins/plugin_asdk_app_6acd243688888191a3eda79bea1ca0d0)** — Second brain for investing
+- **[Moody's Struct & Pvt Cashflows](https://chatgpt.com/plugins/plugin_asdk_app_6a8eae2b487c8191a323716c3d7263d4)** — Generate SF & P Cashflows
+- **[QuantumFira](https://chatgpt.com/plugins/plugin_asdk_app_6ad3d1905d5481919762d66e73baf439)** — Quantum portfolio optimisation
+- **[Kikin](https://chatgpt.com/plugins/plugin_asdk_app_6acdf81a571c8191b780a91aa89281ec)** — Funding to grow your business
+- **[PU Prime: CFD Market Data](https://chatgpt.com/plugins/plugin_asdk_app_6ae7f15057bc8191ab37367adf54c6a5)** — Quotes and contract details
+- **[Centry Global Pension Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac561f0522481918032488f6e92ac8a)** — Organise pension review facts
+- **[CoinRebate](https://chatgpt.com/plugins/plugin_asdk_app_6ac6ebb9bed88191b95b8c8a2676d944)** — Compare crypto exchange fees
+- **[RetryHub](https://chatgpt.com/plugins/plugin_asdk_app_6abdd48a4f508191b1a541d4922a9cc4)** — Fit, shutdown, and disputes
+- **[AluguelManager](https://chatgpt.com/plugins/plugin_asdk_app_6ad1681284b88191ae21e2349376288b)** — Rent, IPTU and late fees
+- **[SankeyArt](https://chatgpt.com/plugins/plugin_asdk_app_6ada0e0503c881919bd528ca281e9388)** — Sankey diagrams of financials
+- **[baku](https://chatgpt.com/plugins/plugin_asdk_app_6abf0163455481918dd1ca4d07b7ee80)** — Your card credits, managed
+- **[Amore Insurance Quick Quote](https://chatgpt.com/plugins/plugin_asdk_app_6adb015ba6f08191b39b0aa96e6c458c)** — Get life insurance quotes
+- **[Centry Founder Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac55fd2aa748191bb2ca78c8371643d)** — Prepare founder decision packs
+- **[CredCore - Tusk Liquid](https://chatgpt.com/plugins/plugin_asdk_app_6a54e5d1fbe881919eddaddb1b77f2e6)** — Query public credit agreements
+- **[The AR Agent](https://chatgpt.com/plugins/plugin_asdk_app_6ace6c405eac8191b77c386353834c58)** — Get paid without the chasing
+- **[Kilter Money](https://chatgpt.com/plugins/plugin_asdk_app_6ad9096fc4ec8191bd028ae4578e4611)** — Track spending and budgets
+- **[NetNest SEC Fundamentals](https://chatgpt.com/plugins/plugin_asdk_app_6ae0d3112e3081919547d0c47587da0e)** — Company data from SEC filings
+- **[Tchin](https://chatgpt.com/plugins/plugin_asdk_app_6ae79de462448191ae1cc7d6041b2bd9)** — Mobile Money payments in FCFA
+- **[Numeric Close](https://chatgpt.com/plugins/plugin_asdk_app_6ad0fd1314948191b41de9bb8450769a)** — Manage month-end close
+- **[TchekMyPay](https://chatgpt.com/plugins/plugin_asdk_app_6ace71819158819185b0250c7acf4bc5)** — Audit your pay for errors
+- **[Centry IFICI Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac560f3b600819187675317096774f7)** — Organise IFICI evidence
+- **[Grundheim](https://chatgpt.com/plugins/plugin_asdk_app_6acb3c7ce3d8819188911ef4a4ce3818)** — Swiss home buying calculators
+- **[Otis](https://chatgpt.com/plugins/plugin_asdk_app_6adc8b3c2cc48191a94bb373698a5575)** — Client billing in your chat
+- **[Cash Flow Frog](https://chatgpt.com/plugins/plugin_asdk_app_6acdcd546da08191a3e34eaa70238947)** — Live cash flow for your AI
+- **[Reach Reporting](https://chatgpt.com/plugins/plugin_asdk_app_6adbe618d5d48191859e582a4e0375f3)** — Design reports from your books
+- **[Centry Adviser Coordination](https://chatgpt.com/plugins/plugin_asdk_app_6ac55b98b4188191b45aca153a5618d6)** — Reconcile adviser evidence
+- **[Agregator.ro](https://chatgpt.com/plugins/plugin_asdk_app_6ad7147936008191bf510f3757a4f635)** — Romanian news and bank rates
+- **[Trading Agent Data](https://chatgpt.com/plugins/plugin_asdk_app_6af26ca0c1388191a8199359fba1d5a3)** — Company financials as filed
+- **[Misfit Investor](https://chatgpt.com/plugins/plugin_asdk_app_6ad98affdba48191bc0935674f0986e6)** — See what you’re not seeing
+- **[CurrencyGo](https://chatgpt.com/plugins/plugin_asdk_app_6adc939d43048191a6134ca292f9cc45)** — Currency converter
+- **[Keel](https://chatgpt.com/plugins/plugin_asdk_app_6abdbe58e6a481919a03773b4c124fe0)** — Hyperliquid strategy builder
+- **[Fina](https://chatgpt.com/plugins/plugin_asdk_app_6ada95c2df48819199322a8e97725d2f)** — Your finances, together
+- **[Mais Retorno](https://chatgpt.com/plugins/plugin_asdk_app_6abd2f109cdc8191b48941abd636c12c)** — Analise ativos do mercado BR
+- **[Spliteo](https://chatgpt.com/plugins/plugin_asdk_app_6ac91dfbb9a08191bba699bee812bf6b)** — Split expenses and track money
+- **[SML RWA Evidence](https://chatgpt.com/plugins/plugin_asdk_app_6ae4064c6b248191a4eb1e37ab4dee46)** — Tokenized stock reference data
+- **[Filarise](https://chatgpt.com/plugins/plugin_asdk_app_6ad780412f70819186fab27a91bad6b9)** — Accounts, spending, and budget
+- **[Lipi](https://chatgpt.com/plugins/plugin_asdk_app_6ad7c4d59bcc81919dea9b5d410c0680)** — Your money books, made easy
+- **[Qalta](https://chatgpt.com/plugins/plugin_asdk_app_6adf106028908191997e01d45cd20d4d)** — Track spending, log expenses
+- **[Vianto - piața imobiliară](https://chatgpt.com/plugins/plugin_asdk_app_6ae1af9cdee8819190bd426ca6d78e1b)** — Piața imobiliară din România
+- **[Invoist](https://chatgpt.com/plugins/plugin_asdk_app_6ac12e472b1081918c31e5019b6841e4)** — Draft invoices from your work
+- **[Sentio Connect](https://chatgpt.com/plugins/plugin_asdk_app_6acca2dacbac8191a724d9200ba579c9)** — Wallet balances and DeFi
+- **[Trivis](https://chatgpt.com/plugins/plugin_asdk_app_6ad131d6bf5c8191ba2b82e863cccc99)** — Bookkeeping for your company
+- **[ValYou](https://chatgpt.com/plugins/plugin_asdk_app_6ac23acdb70c8191b347ac0deb87ed84)** — Ask about your own net worth
+- **[Unhosted](https://chatgpt.com/plugins/plugin_asdk_app_6ada2500fef48191a8f6c7a254722ba1)** — Crypto token & wallet research
+- **[Centry Crypto Records](https://chatgpt.com/plugins/plugin_asdk_app_6ac561a18bf08191b6b4e826b21fd125)** — Reconcile crypto record gaps
+- **[Alphascope](https://chatgpt.com/plugins/plugin_asdk_app_6acaf1a26888819182df9993a6137e1a)** — Prediction market insights
+- **[Seistream Blockchain Data](https://chatgpt.com/plugins/plugin_asdk_app_6aceb8351d5c8191b72146e9836ce9e5)** — Explore Sei EVM & Cosmos data
+- **[GrowPanel](https://chatgpt.com/plugins/plugin_asdk_app_6a73566fc6a48191b2fc45a03e6dd822)** — Subscription analytics
+- **[Cash-service.pl](https://chatgpt.com/plugins/plugin_asdk_app_6ade3275d47081919b744964ec5738a9)** — Polskie kalkulatory i rejestry
+- **[BeliefState](https://chatgpt.com/plugins/plugin_asdk_app_6aac2e7529fc819188f331a42e6d0a91)** — Cited financial research
+- **[Zovo Inflation Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ad3854581c48191b01948b137cd22c0)** — US CPI inflation calculator
+- **[Boliglånsberegner](https://chatgpt.com/plugins/plugin_asdk_app_6ad7b06a3144819194c1e0dfc82d608d)** — Sammenlign dine boliglån
+- **[Edetax](https://chatgpt.com/plugins/plugin_asdk_app_6ac2257207588191a83d209cd34d38fb)** — Check if you must file 5472
+- **[Elterngeld Help](https://chatgpt.com/plugins/plugin_asdk_app_6ae87a1e202c81918bbd0e38876c44fd)** — German parental allowance
+- **[Germany Home Valuation & Loans](https://chatgpt.com/plugins/plugin_asdk_app_6adf515b1ba881919bb9164484c442fd)** — Value your home, plan the loan
+- **[Kabuken](https://chatgpt.com/plugins/plugin_asdk_app_6ac386b94a6c8191a41d8630d2c31f04)** — Japanese company filings data
+- **[RetirementNeuron](https://chatgpt.com/plugins/plugin_asdk_app_6acbf2963b5c81918a4eb7de406a663f)** — Retirement Planning Insights
+- **[Altair Research](https://chatgpt.com/plugins/plugin_asdk_app_6adb0256eb208191bbed83a8e1102716)** — Read Altair stock/ETF research
+- **[Rendeu](https://chatgpt.com/plugins/plugin_asdk_app_6ac83b21f76c819196a74f30b943c22f)** — Clarity for everyday finances
+- **[Thinking of Selling](https://chatgpt.com/plugins/plugin_asdk_app_6ad9cea7bdb881919eda28d8dcb662ae)** — Should you sell your business?
+- **[Helious](https://chatgpt.com/plugins/plugin_asdk_app_6adfd6d8e6288191b37c46c229f664f4)** — Live US market data for AI
+- **[NL Tax Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ad502ebe8b48191bb09fe77bcaf572b)** — Dutch tax & benefit estimates
+- **[Ask the Clock](https://chatgpt.com/plugins/plugin_asdk_app_6ae8de2c94408191bc7dff34f20d1e1d)** — Material weakness lookups
+- **[ZenBot Stock Scanner](https://chatgpt.com/plugins/plugin_asdk_app_6ae50c9147a08191a102806d932f9b69)** — Real-time US stock scanner
+- **[Wally: Budget Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6acf73e07ffc8191a516661a965410ca)** — Log spending, see your budget
+- **[REIzer](https://chatgpt.com/plugins/plugin_asdk_app_6adac9d865708191b78ee63fb3b95859)** — AI real estate deal analyzer
+- **[Onramp Money](https://chatgpt.com/plugins/plugin_asdk_app_6adb19b603f881918c7d1082136bbe11)** — Crypto buy and sell quotes
+- **[POPA Recon](https://chatgpt.com/plugins/plugin_asdk_app_6ac04165be048191ab1f415e25a2a8bf)** — Crypto research with sources
+- **[AlphAI](https://chatgpt.com/plugins/plugin_asdk_app_6ac9df3f46e88191914f16c4af63ce64)** — Stock news, earnings & filings
+- **[Zovo LEI Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6adad8e91ee881919b0fda555147332c)** — LEI checks and renewal dates
+- **[Nurly Tau](https://chatgpt.com/plugins/plugin_asdk_app_6ae0590fba9c8191a7e2e0676d66dd34)** — Недвижимость, ремонт, стройка
+- **[Inderes](https://chatgpt.com/plugins/plugin_asdk_app_6adb7b3019e881919b7cbd54ce2e2b57)** — Find Nordic equity research
+- **[Swaps Wallet Screen](https://chatgpt.com/plugins/plugin_asdk_app_6aeffca29354819196bd5239a0b19983)** — Check wallet risk signals
+- **[EyeQuant](https://chatgpt.com/plugins/plugin_asdk_app_6aaa990aa90881918f0588f7f34186f0)** — Find Stock Trends with AI
+- **[Deal Screener](https://chatgpt.com/plugins/plugin_asdk_app_6ad9cc1eee88819197032726fd618556)** — Screen a deal before you buy
+- **[AdvPulse](https://chatgpt.com/plugins/plugin_asdk_app_6ac15456f4208191866e6c5ec4375dec)** — Search SEC adviser filings
+- **[Cardzen](https://chatgpt.com/plugins/plugin_asdk_app_6ac0562aa9d08191bc1aa05125c0072b)** — Credit card rewards made clear
+- **[Capable Cap Table](https://chatgpt.com/plugins/plugin_asdk_app_6abdd0e5e7a481919fe93d5aa8742159)** — AI-native cap table platform
+- **[Centry Global Cashflow](https://chatgpt.com/plugins/plugin_asdk_app_6ac560ba42708191b52c9eba9e17fd9c)** — Stress-test household cashflow
+- **[GoodbyeMatrix Residency Index](https://chatgpt.com/plugins/plugin_asdk_app_6ad82d5354648191adf2436498393a52)** — Residency & second passports
+- **[Paply](https://chatgpt.com/plugins/plugin_asdk_app_6ada258e027c81918a80964bf2bff43e)** — Invoices and payments in Paply
+- **[SonarFolio](https://chatgpt.com/plugins/plugin_asdk_app_6af27334bf30819197f2eadfbf8098b5)** — Your portfolio, read-only
+- **[Finanças Brasil](https://chatgpt.com/plugins/plugin_asdk_app_6ae14bec8dbc8191bd02c6b9c817798a)** — Finanças e renda fixa
+- **[Foliyo PMS Data](https://chatgpt.com/plugins/plugin_asdk_app_6acfb78503188191b26b499ec6406e9b)** — Indian PMS scheme returns.
+- **[EQUIRE](https://chatgpt.com/plugins/plugin_asdk_app_6ad0419de3708191a3b4f8a520b334fc)** — Agentic CRE Deal Intelligence
+- **[ClarioMoney](https://chatgpt.com/plugins/plugin_asdk_app_6acdcf923d9c8191b68d5e0bcad36c72)** — Invoices and bookkeeping
+- **[Kvickd](https://chatgpt.com/plugins/plugin_asdk_app_6ace2b1ed0e881918b1d5c4c37100c8c)** — Swedish bookkeeping & close
+- **[Harcourt Valuations](https://chatgpt.com/plugins/plugin_asdk_app_6adf9bf33f1c8191817c2a689b66dfd4)** — Published mining valuations
+- **[myocr.app](https://chatgpt.com/plugins/plugin_asdk_app_6ac3a9e503a48191be46ec2239c57e9f)** — Statements to Excel, checked
+- **[Finnce](https://chatgpt.com/plugins/plugin_asdk_app_6abe73dacabc8191ad9d4108107e4d6c)** — Your investments, organized
+- **[WealthSim Calculators](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d4ee00ec81919a5ed3bd6abec3ba)** — S&P 500 and money calculators
+- **[Duit Loan Match](https://chatgpt.com/plugins/plugin_asdk_app_6ade2b1df7348191934731fc9fdd4f0c)** — Match loans, zero PII shared
+- **[GoodbyeMatrix Citizenship](https://chatgpt.com/plugins/plugin_asdk_app_6ad4585ae5a08191b7d3bbad10205ff0)** — Citizenship by investment cost
+- **[QuantDesk](https://chatgpt.com/plugins/plugin_asdk_app_6af54acf86148191876d04c2bf3c5209)** — Build and backtest strategies
+- **[Kunkafa](https://chatgpt.com/plugins/plugin_asdk_app_6abd2555e7288191af2847eb673b83fb)** — Explore market probabilities
+- **[Financial Evidence](https://chatgpt.com/plugins/plugin_asdk_app_6ae1c81ac4f881918d8db7c17e3fc96b)** — Funding and bank research
+- **[VILAX](https://chatgpt.com/plugins/plugin_asdk_app_6ad8d76466a08191bf40f0a80db325e4)** — Navigation system for business
+- **[BlindPay](https://chatgpt.com/plugins/plugin_asdk_app_6ac5696ff104819192e785d09c7dce4e)** — Read-only BlindPay payments
+- **[YedaBase](https://chatgpt.com/plugins/plugin_asdk_app_6ad62f38f67c8191be027ff97d09ffb5)** — Family office & investor data
+- **[Zovo Cap Table Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6adf0d43da88819193b25e8da14c06a7)** — SAFE and dilution math
+- **[ASPERN](https://chatgpt.com/plugins/plugin_asdk_app_6ac76f7bef1081918872f7ff6860d595)** — The record, before you act
+- **[Skipo](https://chatgpt.com/plugins/plugin_asdk_app_6ada78a5fd7481918e144824892d4c54)** — Your Skipo account, read-only
+- **[cypro.one](https://chatgpt.com/plugins/plugin_asdk_app_6ae0949e75888191b9c5bd0df042ba1f)** — Cyprus company tax walkthrough
+- **[Worthbase](https://chatgpt.com/plugins/plugin_asdk_app_6abee604237481919b53866c9a04d644)** — Track your household net worth
+- **[Jupiter Invoice](https://chatgpt.com/plugins/plugin_asdk_app_6ac409aad1ac8191a31045f1c7a97a70)** — Create and send invoices
+- **[QuiverQuant](https://chatgpt.com/plugins/plugin_asdk_app_6af23129bd50819181e3e72c288b6e29)** — Alternative market data
+- **[Vocasa](https://chatgpt.com/plugins/plugin_asdk_app_6ac4b5aaea348191a44ee18f387941e1)** — Rental investment analysis
+- **[Centry Cross-Border Tax Pack](https://chatgpt.com/plugins/plugin_asdk_app_6ac56166da6481918940f7ebd7ca1524)** — Prepare cross-border tax facts
+- **[Brainrot Finance](https://chatgpt.com/plugins/plugin_asdk_app_6ad3ad4f1c448191a6843797b615fefb)** — Markets and your portfolios
+- **[NormAPI – XRechnung & ZUGFeRD](https://chatgpt.com/plugins/plugin_asdk_app_6ae095cc72f08191abefb95adb793f9f)** — Check and create e-invoices
+- **[DeltaFluency](https://chatgpt.com/plugins/plugin_asdk_app_6ae4edd7fba48191821ab5e7e92754a0)** — BTC and ETH options analytics
+- **[Tax Numbers](https://chatgpt.com/plugins/plugin_asdk_app_6ac274686b74819188809eed11bdc947)** — US tax figures, VAT, sales tax
+- **[Moloni ON](https://chatgpt.com/plugins/plugin_asdk_app_6ac50bbc42888191a9258cb0a045794e)** — Invoicing for Portugal
+- **[AveryGPT](https://chatgpt.com/plugins/plugin_asdk_app_6adfa97dceb88191aff560e07f39b4a1)** — CRE lender research and deals
+- **[StatementSheet](https://chatgpt.com/plugins/plugin_asdk_app_6ac429c9e1c88191a6c7ce86c524b6c4)** — Bank statement PDF to Excel
+- **[Pa-ga-me](https://chatgpt.com/plugins/plugin_asdk_app_6af23685e6e08191a3009c019729b4f6)** — Split group expenses
+- **[Payhawk](https://chatgpt.com/plugins/plugin_asdk_app_6ae9cebd8a24819181e0d5f882c42eb9)** — Ask and act on company spend
+- **[Centry Global Estate Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac56126519c8191bedadb5ed1dc79d2)** — Organise family asset evidence
+- **[Mal Bazaar](https://chatgpt.com/plugins/plugin_asdk_app_6adb75f603c48191afaeed85cf146f26)** — Compare car insurance quotes
+- **[BlockchainAnalysis](https://chatgpt.com/plugins/plugin_asdk_app_6ada13ce630881919a764bc5a814a3c8)** — On-chain compliance checks
+- **[Gastón](https://chatgpt.com/plugins/plugin_asdk_app_6aca840015c4819191d1c034e5f7092b)** — Ask about your expenses
+- **[Piensin](https://chatgpt.com/plugins/plugin_asdk_app_6adb4175145c81918d56832130f0ea15)** — Precio de tu seguro de vida
+- **[Stockastic](https://chatgpt.com/plugins/plugin_asdk_app_6af2307acebc8191995593abda27d00a)** — Egyptian stock market data
+- **[AlertaSubastas](https://chatgpt.com/plugins/plugin_asdk_app_6ae2fd4d943881918e674ea88b843ca1)** — Public auctions in Spain
+- **[Tilit](https://chatgpt.com/plugins/plugin_asdk_app_6adf6b12cb4881919f1ab200fe5a0839)** — Understand your accounting
+- **[Business Loan Finder Australia](https://chatgpt.com/plugins/plugin_asdk_app_6ae27458d2d88191a1d5444a7de8cf50)** — Find Australian business loans
+- **[AMLchain](https://chatgpt.com/plugins/plugin_asdk_app_6af39ef374a8819198159edcb054372b)** — Crypto wallet AML risk checks
+- **[Dividend Data](https://chatgpt.com/plugins/plugin_asdk_app_6aea68fde7f081919d54c8c23bbea25a)** — Stock and fund research
+- **[Trezzit](https://chatgpt.com/plugins/plugin_asdk_app_6ae3b7e86c18819195b3570273812df8)** — Track what you actually spend
+- **[VT Markets](https://chatgpt.com/plugins/plugin_asdk_app_6ae706158a58819188f3f1b674ff0c2c)** — Forex, stocks & crypto data
+- **[Liqwall](https://chatgpt.com/plugins/plugin_asdk_app_6adee89565ac8191b8e227822e38d51d)** — Crypto liquidations & funding
+- **[KODIAK](https://chatgpt.com/plugins/plugin_asdk_app_6adb5d9ccb00819187b04b5f0223b880)** — AI-ready financial data
+- **[Economico](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c55f4de881918441bf94bf8697e8)** — Your agentic finance function
+- **[Tobie Benefits Compare](https://chatgpt.com/plugins/plugin_asdk_app_6ad3db0708a08191b7d228d5bd7308c9)** — Compare health plan costs
+- **[Signal8](https://chatgpt.com/plugins/plugin_asdk_app_6aeede6fca4c8191ab60dc88d9a45514)** — Stock Data & Dilution
+- **[DealWise AI](https://chatgpt.com/plugins/plugin_asdk_app_6abead367a208191821669e9f6010982)** — CRE deals, NOI and rent rolls
+- **[Financial Tech Wiz](https://chatgpt.com/plugins/plugin_asdk_app_6af2658117bc8191a46a8c837b303c5f)** — Trading journal and scanners
+- **[Zovo GST Invoice Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae45cdd562481919e1617b0f8f14c5d)** — GST tax invoices for India
+- **[Quant Data](https://chatgpt.com/plugins/plugin_asdk_app_6adfb5cbd6d0819184fd4259801843cd)** — Options flow and market data
+- **[PredictionMarketsPicks](https://chatgpt.com/plugins/plugin_asdk_app_6ac01fd4fe188191aadeda47b83c761c)** — Fed rate odds & US macro data
+- **[InvestorLists](https://chatgpt.com/plugins/plugin_asdk_app_6ad99bde538c8191b5ddffb9558d89a8)** — Find investors for your round
+- **[Martia](https://chatgpt.com/plugins/plugin_asdk_app_6ad9f600ecf08191a49fbfad3a956fb0)** — Ask about your everyday money
+- **[Moola](https://chatgpt.com/plugins/plugin_asdk_app_6ad3f39955548191b0eb8221e58ea970)** — Net worth and money health
+- **[Veridion Markets](https://chatgpt.com/plugins/plugin_asdk_app_6ad3b2617a9081918fe9eb87248846f0)** — Government trade disclosures
+- **[TradingCalendars](https://chatgpt.com/plugins/plugin_asdk_app_6aebf2e63b848191a924eb6cd3715d43)** — Market holidays, business days
+- **[Source Data Research Workspace](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d6db8fa08191824a3da14b108090)** — Cited financial source data
+- **[SnapAccruals](https://chatgpt.com/plugins/plugin_asdk_app_6ac1423098388191ac07bb1c7e92aad7)** — Bonus accruals from Excel
+- **[Carta Investors](https://chatgpt.com/plugins/plugin_asdk_app_6aedc472641c8191b9877c920be8c0cd)** — Fund and portfolio data
+- **[Zovo Bill Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6ae45ab5ad28819186ce0d1484950715)** — Bill calendar and reminders
+- **[Bajaj Finance](https://chatgpt.com/plugins/plugin_asdk_app_6abe4fa17aa08191a0b49e5ed5da3845)** — Access Bajaj Finance
+- **[Investminder](https://chatgpt.com/plugins/plugin_asdk_app_6af2a22db0a481919e52dc5ef314d5f2)** — Stock Research & Backtesting
+- **[Crossave](https://chatgpt.com/plugins/plugin_asdk_app_6adf6912f7448191b10d1da3fcec694b)** — Real cost of buying abroad
+- **[TradingCalc](https://chatgpt.com/plugins/plugin_asdk_app_6aea049f60e48191b5f473b7036c4f97)** — Options, forex, risk math
+- **[Zovo Per Diem Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6adad8b098ec819189425947ce142059)** — Travel allowance worksheets
+- **[CardStack: Credit Card Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6aecbab359f88191870ebd7e4fb1b0a8)** — Track rewards, perks & points
+- **[Dubai Car Index](https://chatgpt.com/plugins/plugin_asdk_app_6ad99b4e2fc081918d9e2463a663ce72)** — Car prices: buy, rent, repair
+- **[TickerTrac](https://chatgpt.com/plugins/plugin_asdk_app_6ad40dc0203081919711384e957d6621)** — Saved theses, exact evidence
+- **[Totem](https://chatgpt.com/plugins/plugin_asdk_app_6abd4c224f9c81919503293a41bcc892)** — Access your Totem fund data
+- **[Zovo AR Aging Report](https://chatgpt.com/plugins/plugin_asdk_app_6adf28f212d08191ace84c0ad4cd5706)** — AR aging and statements
+- **[Cortena FinOps](https://chatgpt.com/plugins/plugin_asdk_app_6a6b6bbcfe108191aeb8e181761de29c)** — AP, AR, bank & ERP
+- **[MyCaisse](https://chatgpt.com/plugins/plugin_asdk_app_6ae4e25945288191b8c3ce4db0e28a93)** — Cash & budget tracking
+- **[CDIStock](https://chatgpt.com/plugins/plugin_asdk_app_6ae5cd5908548191a88adc7e95837ac3)** — US stocks in reais vs the CDI
+- **[BCA Research](https://chatgpt.com/plugins/plugin_asdk_app_6af73528f1f88191b883749d4e564f47)** — Search BCA research
+- **[Ecoinomy MiCA Check](https://chatgpt.com/plugins/plugin_asdk_app_6ad7289f108c8191b14bfa0e0691bb51)** — MiCA licence check for crypto
+- **[Timefire](https://chatgpt.com/plugins/plugin_asdk_app_6af4c3d3a2548191915865ed1de7e899)** — Graded stock forecast record
+- **[Stock Screener - ValuEdge](https://chatgpt.com/plugins/plugin_asdk_app_6ae9f5f9b494819181ffe0627e515fe1)** — Stock screener for value
+- **[Invoice Generator](https://chatgpt.com/plugins/plugin_asdk_app_6afc35add66c8191b06a12b600dedd2d)** — Invoices with the math done
+- **[Pagong Korean Auctions](https://chatgpt.com/plugins/plugin_asdk_app_6ae13a7b944c8191927e20017418369e)** — Korean property auction data
+- **[Pursuit](https://chatgpt.com/plugins/plugin_asdk_app_6adccef115dc8191aa5c8fa5706602e2)** — Vietnam stock market data
+- **[Sperax Trading Desk](https://chatgpt.com/plugins/plugin_asdk_app_6aea0b5be6608191a02eeebc810e235c)** — Size, test and sanity-check
+- **[AskTexasEnergy](https://chatgpt.com/plugins/plugin_asdk_app_6ad38199fc388191b97ba974437f26c9)** — Texas electricity, real prices
+- **[BaseEdge Labs Catalog](https://chatgpt.com/plugins/plugin_asdk_app_6b03de03fd008191b09fe3b270f1cdd0)** — TradingView strategy presets
+- **[Dubai Real Estate Data](https://chatgpt.com/plugins/plugin_asdk_app_6ad779c9705c8191841c90e290bd134f)** — Dubai property prices & yields
+- **[Amaltash Calculators](https://chatgpt.com/plugins/plugin_asdk_app_6af36f75a680819185adf8cdd026893e)** — Compound interest & retirement
+- **[Zovo Depreciation Schedule](https://chatgpt.com/plugins/plugin_asdk_app_6adf0ac50d5481919b3c95e1ccd8ecec)** — Depreciation and MACRS tables
+- **[invest-like](https://chatgpt.com/plugins/plugin_asdk_app_6aef66e3b7a4819181bd247b8d5a547c)** — Stocks explained simply
+- **[Options Whale](https://chatgpt.com/plugins/plugin_asdk_app_6af0d557dfec8191bdd0b30c5d2e3731)** — Verified earnings dates
+- **[Centry Account Access Check](https://chatgpt.com/plugins/plugin_asdk_app_6ac56224f6b08191bf9f1236f00608f4)** — Review bank and broker notices
+- **[Compare Forex Brokers](https://chatgpt.com/plugins/plugin_asdk_app_6aea5e4042ec819195086b994403b13e)** — Broker research with sources
+- **[Undertow](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d657959c8191a5d380ac1363fbba)** — Liquidity and BTC exit checks
+- **[SoriTrading](https://chatgpt.com/plugins/plugin_asdk_app_6ae884ac91208191bdb0850e2c39352e)** — Build and backtest strategies
+- **[Polywhaler](https://chatgpt.com/plugins/plugin_asdk_app_6ae76bcc3d608191be4121eab6d8107a)** — Prediction market whale data
+- **[General Index](https://chatgpt.com/plugins/plugin_asdk_app_6ad7878060b08191ad1355d4db863a1a)** — Commodity benchmark prices
+- **[Data4Traders](https://chatgpt.com/plugins/plugin_asdk_app_6ad8bf5df3b4819189c54d54e2d3b28b)** — Market context and watchlists
+- **[My Budget Control](https://chatgpt.com/plugins/plugin_asdk_app_6af05eb7b6d4819185517dd83c28be38)** — Your monthly budget in chat
+- **[ITIN.com](https://chatgpt.com/plugins/plugin_asdk_app_6aebd0c93bec8191bbf05d6ca445bc73)** — Check if you need an ITIN
+- **[CryptoETF Flows](https://chatgpt.com/plugins/plugin_asdk_app_6af176f448f08191a6810e1b121f4082)** — Crypto ETF flows, 17 assets
+- **[Imprest](https://chatgpt.com/plugins/plugin_asdk_app_6ae7f32528088191a99991e357465002)** — Your books, in ChatGPT
+- **[Baseline](https://chatgpt.com/plugins/plugin_asdk_app_6ae8a18ded48819191212e33f79a8482)** — Equity research and screening
+- **[OptionWhales](https://chatgpt.com/plugins/plugin_asdk_app_6acd355f6334819186f8a29368059df3)** — Options flow & market data
+- **[Immoprobe](https://chatgpt.com/plugins/plugin_asdk_app_6acfe268209881919e32ea8bb54f5f67)** — Immobilien-Rendite & Cashflow
+- **[SN Data by Shikshan Nivesh](https://chatgpt.com/plugins/plugin_asdk_app_6ae5a8250444819183909ad9da993024)** — US company filings, cited
+- **[MoneyTransfers](https://chatgpt.com/plugins/plugin_asdk_app_69e262f68b7c8191afc2e435aff27ba8)** — Compare money transfer fees
+- **[Zovo Bank Insurance Check](https://chatgpt.com/plugins/plugin_asdk_app_6ae8466242908191a16f96d78a54e8b0)** — FDIC bank lookup and coverage
+- **[Dinzo](https://chatgpt.com/plugins/plugin_asdk_app_6abec28580748191b5d15f87754b0bbd)** — Personal finance for Brazil
+- **[Zovo Installment Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ae47a8a0b788191915e4665e2e2f3b6)** — Payment plans with reminders
+- **[SquawkFlow](https://chatgpt.com/plugins/plugin_asdk_app_6ac53571d1c481918450444f3bf4a41c)** — Dated, cited market structure
+- **[BacktestLoop](https://chatgpt.com/plugins/plugin_asdk_app_6aedfcdbb3388191a338069dc884317e)** — Backtest trading strategies
+- **[YESbusiness](https://chatgpt.com/plugins/plugin_asdk_app_6aef48989d308191b3d690a2eaeb7e34)** — Swiss accounting, VAT, banking
+- **[AltiBooks](https://chatgpt.com/plugins/plugin_asdk_app_6ae2e8bf02288191a52f7c359ebddcb8)** — Your books, from your AI
+- **[InvoicePig](https://chatgpt.com/plugins/plugin_asdk_app_6ad096211b4c81918e1fbd059dfba11e)** — Generate invoice PDFs
+- **[cubrik](https://chatgpt.com/plugins/plugin_asdk_app_6aedef59f1108191bf9c15562066e8e5)** — Backtests and trading agents
+- **[73 Auto](https://chatgpt.com/plugins/plugin_asdk_app_6aea24d265108191a9f5a07dd74b4770)** — UK car running cost estimates
+- **[Panoramix](https://chatgpt.com/plugins/plugin_asdk_app_6aac43244c508191a7b0a87234349aab)** — Client and portfolio insights
+- **[abacova](https://chatgpt.com/plugins/plugin_asdk_app_6aece5775e8c8191a137942ded986e0d)** — Your finances, answered
+- **[GME Radar](https://chatgpt.com/plugins/plugin_asdk_app_6ad8185826188191a70a4701e0bfd4c1)** — GME flow, gamma & filings
+- **[Dividee Aí](https://chatgpt.com/plugins/plugin_asdk_app_6aeccdb821b08191a1291d9c996739d0)** — Split bills with friends
+- **[Docyt](https://chatgpt.com/plugins/plugin_asdk_app_6ac3559fa1b48191b2fd47f4df17b233)** — Financial reports in your chat
+- **[RetailVest Hedge Fund Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6afa8e71f52881919716cbf0e72c0862)** — 13F, insider & futures data
+- **[ON Dijital](https://chatgpt.com/plugins/plugin_asdk_app_6ad605f29a488191872bd425fa94f2a5)** — Explore ON Dijital campaigns
+- **[Hey Bill](https://chatgpt.com/plugins/plugin_asdk_app_6af5eed5ebec819189f23d8af7995e13)** — Log expenses to your device
+- **[Fragua Data Spain](https://chatgpt.com/plugins/plugin_asdk_app_6ad87e8268a8819194cc50381219039b)** — Spanish real estate insights
+- **[KeyBid Genius](https://chatgpt.com/plugins/plugin_asdk_app_6ad7deb3362081919f471edd8af8dc71)** — Short-term rental ROI
+- **[Immopal](https://chatgpt.com/plugins/plugin_asdk_app_6aecf3746fc48191a2150826155998f4)** — Kapitalanlagen prüfen
+- **[Netto](https://chatgpt.com/plugins/plugin_asdk_app_6af72ebfd2b48191a6fbb16ff2d60672)** — Dutch freelancer bookkeeping
+- **[PayVora](https://chatgpt.com/plugins/plugin_asdk_app_6ad8a51917d481918fa7749e1e35fa66)** — Public fees and FX snapshots
+- **[Calculadora MEI](https://chatgpt.com/plugins/plugin_asdk_app_6acf9cb8b32881918e9328b33d4fc5a9)** — DAS, limite e IR do MEI
+- **[Zerion](https://chatgpt.com/plugins/plugin_asdk_app_6aec91a600308191a0442ac666e66b91)** — Explore public crypto wallets
+- **[NULA](https://chatgpt.com/plugins/plugin_asdk_app_6ad995f63f508191a751dffadd3819c1)** — Accounting, invoices and VAT
+- **[Hubity](https://chatgpt.com/plugins/plugin_asdk_app_6ace536fd91c81918be37fb7f5860d21)** — Bill the month, draft invoices
+- **[ProFormaEngine](https://chatgpt.com/plugins/plugin_asdk_app_6ae966436f088191a0ce1519aa911385)** — Build financial models in chat
+- **[BananaSplit](https://chatgpt.com/plugins/plugin_asdk_app_6af1b11cca488191bfa4c41b4d4ebf7b)** — Track and split expenses
+- **[Zovo MT940 Converter](https://chatgpt.com/plugins/plugin_asdk_app_6ae45b9d1e288191b6c4df1bae01fb7b)** — MT940 and camt.053 to XLSX
+- **[Stock Watchlist by ValuEdge](https://chatgpt.com/plugins/plugin_asdk_app_6af0443c467c8191bb9ffa1f76fe188a)** — Track stocks and ETFs
+- **[Circlemark](https://chatgpt.com/plugins/plugin_asdk_app_6ad1cf642a1c8191ad8f0743bf1eea37)** — CRE maturities, who to reach
+- **[Custodia Sandbox](https://chatgpt.com/plugins/plugin_asdk_app_6adf76a55c3081919338872b9db83f39)** — Test spending requests
+- **[Nuvio](https://chatgpt.com/plugins/plugin_asdk_app_6aeceada3f1c8191a3e705f18d8185c8)** — Cash, invoices and bookkeeping
+- **[HomeCalc Canada](https://chatgpt.com/plugins/plugin_asdk_app_6aee1631f0748191ab4a080093d2c032)** — 34 Canadian home calculators
+- **[Korra](https://chatgpt.com/plugins/plugin_asdk_app_6ae137eec08c8191bea7dc9606a2e940)** — Your AI market analyst
+- **[sniff.trade](https://chatgpt.com/plugins/plugin_asdk_app_6adf2674846c8191a716ab54f95b7477)** — Research from sniff.trade
+- **[Teller Loan Prequal](https://chatgpt.com/plugins/plugin_asdk_app_6aeee8836278819186eccc230d35adc8)** — Loan prequal, no credit impact
+- **[DoubleTaxation](https://chatgpt.com/plugins/plugin_asdk_app_6aebceb2766c8191b09c7a39fe1d42fc)** — Tax residence & treaty rules
+- **[OpenAccountants](https://chatgpt.com/plugins/plugin_asdk_app_6a71c9a590788191bf03d6bf3fc38ea6)** — Accounting and tax skills
+- **[Allpay](https://chatgpt.com/plugins/plugin_asdk_app_6ac2b484506c81918002a0ed5a85423e)** — Accept and analyze payments
+- **[Well Habit Bill & Budget Board](https://chatgpt.com/plugins/plugin_asdk_app_6ae36899a2488191a94f27f0e278fe63)** — Bills and budget, no bank link
+- **[Halel](https://chatgpt.com/plugins/plugin_asdk_app_6aee7b2f64988191a23d241f450ea01b)** — Saudi stocks & Shariah checks
+- **[ACI Risk Indicators](https://chatgpt.com/plugins/plugin_asdk_app_6aed9ac519bc8191b5e1a396c02219d9)** — Digital-asset risk analytics
+- **[TradeOS](https://chatgpt.com/plugins/plugin_asdk_app_6ae2e909fb1c819193f1fd3b5adc6216)** — Market data & chart analysis
+- **[Zovo Sales Payout Summary](https://chatgpt.com/plugins/plugin_asdk_app_6adf0d86072081918eda8764e765235c)** — Monthly income from payouts
+- **[Zovo Charity Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6ae83276defc81919e24469dae218744)** — Nonprofit 990 filings, ratios
+- **[FlywheelDayOne - GoMining Calc](https://chatgpt.com/plugins/plugin_asdk_app_6ad7726f774881919a583f5f128d2dde)** — GoMining costs and scenarios
+- **[Forward Model](https://chatgpt.com/plugins/plugin_asdk_app_6aebc3161e94819180272edc26ad9bab)** — Daily scores for US stocks
+- **[ISI Markets](https://chatgpt.com/plugins/plugin_asdk_app_6ae0a624cee4819186b818c05fdf2e61)** — Global data and intelligence
+- **[Stock Analysis by ValuEdge](https://chatgpt.com/plugins/plugin_asdk_app_6af0ea64ca008191a5be665bc08e6287)** — Stock Analysis & Valuation
+- **[Kostivo](https://chatgpt.com/plugins/plugin_asdk_app_6af197b638d48191990d859bddc222ad)** — Family finance planning
+- **[Kira Financial](https://chatgpt.com/plugins/plugin_asdk_app_6b0062d698bc8191beb3b366df422d63)** — Forex, gold, indices & stocks
+- **[Mortgage IQ](https://chatgpt.com/plugins/plugin_asdk_app_6ae75e78a7308191a639820f8bdb763f)** — Mortgage payment estimates
+- **[AirDNA](https://chatgpt.com/plugins/plugin_asdk_app_6af3390298a081918904eb25d7ca7d29)** — Short-term rental data
+- **[Ma Ptite Paperasse](https://chatgpt.com/plugins/plugin_asdk_app_6ac657f2026c81918991b5b01ca72fe3)** — Compta et impôts en France
+- **[Mosaic](https://chatgpt.com/plugins/plugin_asdk_app_6aecb073e1848191a31c0522dd47254a)** — Financial models for PE deals
+- **[Moniaro](https://chatgpt.com/plugins/plugin_asdk_app_6ae7eb788334819183164be87a9a4b2d)** — Bookkeeping for NZ businesses
+- **[409.AI](https://chatgpt.com/plugins/plugin_asdk_app_6adf882139648191b0110e0c26ec71fb)** — Valuation answers with sources
+- **[Chartick](https://chatgpt.com/plugins/plugin_asdk_app_6af0608a3c9c819195a5acdbb715763f)** — AI technical analysis
+- **[BLINDA](https://chatgpt.com/plugins/plugin_asdk_app_6af389b6c7a88191a838c229ac60376a)** — Learn to invest with a method
+- **[VnRebates - Giá Vàng](https://chatgpt.com/plugins/plugin_asdk_app_6ada85468bbc8191850a7a3b584c2c31)** — Giá vàng hôm nay SJC PNJ DOJI
+- **[Zovo Invoice Reader](https://chatgpt.com/plugins/plugin_asdk_app_6aec824c693c8191a943dee21851c62f)** — Invoice PDFs to checked sheets
+- **[FacturaDirecta](https://chatgpt.com/plugins/plugin_asdk_app_6af48094ea948191b98c8909efcec34f)** — Invoicing and accounting
+- **[AlphaGen](https://chatgpt.com/plugins/plugin_asdk_app_6ab6957405748191a2672f0e8e10d395)** — PSX research and portfolios
+- **[WealthCheck Financial Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ae75e705c288191a6e6fadeed96f97e)** — Personal budget & balances
+- **[DilutionScan](https://chatgpt.com/plugins/plugin_asdk_app_6aefe51081c081918a49f66d6c9d385f)** — Dilution data from SEC filings
+- **[stockrow](https://chatgpt.com/plugins/plugin_asdk_app_6aecc44daee881918ef9098f438f4647)** — US company financial data
+- **[Homepedia Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ae8fb1062788191a689d504cf732ddf)** — Australian tax and rate tools
+- **[ModelWeaver](https://chatgpt.com/plugins/plugin_asdk_app_6adcca328748819194d11f23b46bdae5)** — Financial models and valuation
+- **[Budgeting & Loan Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6af0a6ee97888191a9234102e59bd9e5)** — Budgets, loans & debt payoff
+- **[Risk Desk (hosted)](https://chatgpt.com/plugins/plugin_asdk_app_6ad14fbde9b0819187b057c265098666)** — Portfolio risk from your data
+- **[InvestmentIQ](https://chatgpt.com/plugins/plugin_asdk_app_6ae75e70c1d881918b1ca5a00f7cbbe0)** — Plan, Project & Grow Wealth
+- **[Kurrant.ai](https://chatgpt.com/plugins/plugin_asdk_app_6af2cb0f7de48191a1570d452965eb4b)** — Company intelligence for VCs
+- **[Fundrise](https://chatgpt.com/plugins/plugin_asdk_app_6aff9d57f0b48191bb300d423e7771cb)** — Explore funds and your account
+- **[iPlugin Stocks: Market Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6afda9a0166c8191a646215cb418b59e)** — Track stocks, ETFs, and news
+- **[Well Financial](https://chatgpt.com/plugins/plugin_asdk_app_6ad76ba698a081919bed68ee72da5231)** — CBA, NAB, ANZ, Westpac & more
+- **[Pepper](https://chatgpt.com/plugins/plugin_asdk_app_6acdf1134d3481918f346c113e0e8dd3)** — Talk to your money.
+- **[FXMacroData](https://chatgpt.com/plugins/plugin_asdk_app_6ad1ebd54e8c8191a8dbc788a72b2b92)** — Official macro data for FX
+- **[CatCapital](https://chatgpt.com/plugins/plugin_asdk_app_6b04b1a0b73c8191852aa5c681a5c210)** — Stock research and demo trades
+- **[Trame](https://chatgpt.com/plugins/plugin_asdk_app_6b00bbce63f4819187a2985be82f7118)** — Your finance engineer
+- **[Aprilis](https://chatgpt.com/plugins/plugin_asdk_app_6aecb23e5c508191bc3052927b351036)** — Reviewer-ready CPA workpapers
+- **[Chorus](https://chatgpt.com/plugins/plugin_asdk_app_6af99552a914819192d6f551e9ab6ad1)** — What investors are saying
+- **[Granter](https://chatgpt.com/plugins/plugin_asdk_app_6aebd5c36bb881918e68a977b0d6e66d)** — Manage business finances
+- **[Sekond Alternatives](https://chatgpt.com/plugins/plugin_asdk_app_6af32b9cbce881919515eec074ad24e6)** — Private equity fund research
+- **[StockConviction](https://chatgpt.com/plugins/plugin_asdk_app_6ae7401d67e88191805f9b88ba833a12)** — Educational stock readings
+- **[MoMenu](https://chatgpt.com/plugins/plugin_asdk_app_6ae3956b791c8191930e554e6458dce5)** — Facturação AGT no assistente
+- **[stockinsights.ai - India](https://chatgpt.com/plugins/plugin_asdk_app_6ac94264e164819184136b88f7f9bd11)** — Public market research
+- **[Capital Company](https://chatgpt.com/plugins/plugin_asdk_app_6ac046cfbc9c819181b8d1b6fe919150)** — Launch SPVs and funds in chat
+- **[copy.top](https://chatgpt.com/plugins/plugin_asdk_app_6b059e8f6e0c8191adc39541fb959ba3)** — Hyperliquid, pump.fun & fomo
+- **[Custodia](https://chatgpt.com/plugins/plugin_asdk_app_6b05bcd340708191b39205e9a63e15d9)** — Request and track spending
+- **[Fair Value Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ac34984a41c8191a3010428a827e1ab)** — Fair value of 40,000+ stocks
+- **[VeriActa](https://chatgpt.com/plugins/plugin_asdk_app_6afbb430a13c81918e31d7e80e12bf1e)** — EU and national law, cited
+- **[R+V Versicherung](https://chatgpt.com/plugins/plugin_asdk_app_6a5511017a1881919d441c7a625aa253)** — Find insurances in ChatGPT
+- **[BlockIQ](https://chatgpt.com/plugins/plugin_asdk_app_6ae6b19299f48191952ce4e01a30271b)** — Compare crypto yield scenarios
+- **[Mani](https://chatgpt.com/plugins/plugin_asdk_app_6aedf5add5d48191bf01ed4fa850ef0a)** — Review expenses and receipts
+- **[LoanHelp](https://chatgpt.com/plugins/plugin_asdk_app_6afb5938488081918918cf00a008340e)** — Equipment financing guidance
+- **[Bilanz](https://chatgpt.com/plugins/plugin_asdk_app_6adfd45918108191b631bf15a361675c)** — Personal finances in chat
+- **[Normi](https://chatgpt.com/plugins/plugin_asdk_app_6ad90558ac4c819196318898e7db9bc0)** — French property prices
+- **[American Fox Trading Platform](https://chatgpt.com/plugins/plugin_asdk_app_6afc8773aa3c8191a076b20b1fa28026)** — Self-Evolving AI Trade Signals
+- **[Regime Card](https://chatgpt.com/plugins/plugin_asdk_app_6afa25abb6988191bf952db45f69b451)** — US market regime, daily
+- **[Prop-AI](https://chatgpt.com/plugins/plugin_asdk_app_6aee171297c48191bdff2eea59394327)** — Property market intelligence
+- **[DomFond](https://chatgpt.com/plugins/plugin_asdk_app_6afd49ee8db88191be1e7fa27814df7b)** — Slovak ŠFRB renovation loans
+- **[Altın Bülteni](https://chatgpt.com/plugins/plugin_asdk_app_6acb3b7c60a08191ba5d4fdcdd831beb)** — Altın, döviz ve değer hesabı
+- **[Terrapin](https://chatgpt.com/plugins/plugin_asdk_app_6ae202b68724819193464f26d77465f1)** — Fixed income data
+- **[AkshayaAI](https://chatgpt.com/plugins/plugin_asdk_app_6afd3c07ec3c8191956f052b02297e4b)** — Measured US & India stock data
+- **[Kipper for QuickBooks](https://chatgpt.com/plugins/plugin_asdk_app_6af5adce6f3481918001a974cdfa6a12)** — Ask about your QuickBooks data
+- **[FinWise](https://chatgpt.com/plugins/plugin_asdk_app_6af2046c47bc8191837e48f0df6e5370)** — Your budgets and net worth
+- **[FinEye](https://chatgpt.com/plugins/plugin_asdk_app_6aeb901781e88191af4a6634ccc940a5)** — All your finances, in chat
+- **[Quant Sentiment](https://chatgpt.com/plugins/plugin_asdk_app_6af33a9e9cb4819188febe63ae3726a1)** — Niveles de opciones y diario
+- **[GoRoute E-Invoicing](https://chatgpt.com/plugins/plugin_asdk_app_6b05e90d9338819185f4b0da432f732f)** — Send and receive e-invoices
+- **[Trade Inc](https://chatgpt.com/plugins/plugin_asdk_app_6ad273463118819180817c31e9818079)** — Indonesian stock research
+- **[Financial Statement Generator](https://chatgpt.com/plugins/plugin_asdk_app_6afdeb8c79208191a492f9063a409f50)** — P&L, balance sheet, cash flow
+- **[Omnyra](https://chatgpt.com/plugins/plugin_asdk_app_6acfa7de391481919e5f6da552eb12d7)** — Run your business numbers
+- **[Pliant](https://chatgpt.com/plugins/plugin_asdk_app_6ad16149e10881918fb0d3baa39cb982)** — Manage corporate spend
+- **[Heart Homes: Dubai Real Estate](https://chatgpt.com/plugins/plugin_asdk_app_6ae8848a16608191b26eec7fd6cc614c)** — Dubai property prices & rents
+- **[Syrto AI](https://chatgpt.com/plugins/plugin_asdk_app_6ab3a484ba90819195ecdb246738cea0)** — Italian company intelligence
+- **[Stage2Stocks India](https://chatgpt.com/plugins/plugin_asdk_app_6af938a81be88191870a5ee9be01ae42)** — Stage analysis for NSE stocks
+- **[TailSpend](https://chatgpt.com/plugins/plugin_asdk_app_6aee70ebf9bc8191a61423f552931cd9)** — Split costs and track balances
+- **[Untilfree](https://chatgpt.com/plugins/plugin_asdk_app_6aea315c3d4c8191b62710687389ab43)** — When can I retire? FIRE date
+- **[CommodIQ](https://chatgpt.com/plugins/plugin_asdk_app_6b05c03782948191b41c33e68318d30b)** — Commodity trade compliance
+- **[Fin Codes API](https://chatgpt.com/plugins/plugin_asdk_app_6ae325cd78708191a8f9a745a04d5143)** — Bank codes, payees & sanctions
+- **[Leverage Immo](https://chatgpt.com/plugins/plugin_asdk_app_6af6f3f42eec8191a65b390463389dac)** — Property search and analysis
+- **[Metal Fundraising](https://chatgpt.com/plugins/plugin_asdk_app_6abf80865f4c81918521024b580bb3b6)** — Investors, pipeline and intros
+- **[Mortgage Calculator Ratelune](https://chatgpt.com/plugins/plugin_asdk_app_6b016ffa12a88191a7db4496884492b6)** — Mortgage and home buying math
+- **[FX Reference Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6affe924537081918a5477ba60c2a6fa)** — Reference rates and conversion
+- **[Fatura Go](https://chatgpt.com/plugins/plugin_asdk_app_6af47b1e5764819186e3726de6be0b4b)** — Invoicing and VAT for the UAE
+- **[Grunda](https://chatgpt.com/plugins/plugin_asdk_app_6abfb9a265088191b873e6566b0ed60a)** — Signera avtal med BankID
+- **[Marginal AI](https://chatgpt.com/plugins/plugin_asdk_app_6af87ef880488191960cb92cebff8749)** — Cited market research
+- **[LedgerBrain](https://chatgpt.com/plugins/plugin_asdk_app_6af5731f0ec88191a79c6807d5424d54)** — Crypto risk screening
+- **[Sortefi](https://chatgpt.com/plugins/plugin_asdk_app_6adb1b841584819185a8660dc33c6754)** — Market screens & quant answers
+- **[pmnt](https://chatgpt.com/plugins/plugin_asdk_app_6aeecf0253bc81919bbda24c91d71282)** — Ukrainian IBAN QR invoices
+- **[Poof Bookkeeping](https://chatgpt.com/plugins/plugin_asdk_app_6adec8d8a54881919666e907baba1602)** — Ask about your business books
+- **[DiscoverMF](https://chatgpt.com/plugins/plugin_asdk_app_6af93929c82c8191808eff1d1b1c28f9)** — Indian mutual fund data
+- **[SECTOR ON News](https://chatgpt.com/plugins/plugin_asdk_app_6ae4b522c72c8191a4783d3eda0840e2)** — US Technology News & Insights
+- **[Freeboard: Budget & Cash Flow](https://chatgpt.com/plugins/plugin_asdk_app_6af24f10316c8191a90fc6f105e6a120)** — Know what you can spend today
+- **[Stanovina](https://chatgpt.com/plugins/plugin_asdk_app_6adff0c75ad0819191f117ef7155e2ff)** — Montenegro property search
+- **[Before Invest](https://chatgpt.com/plugins/plugin_asdk_app_6af8815ef0fc8191a702d7357755c11e)** — SEC filings, as reported
+- **[Budget Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b097706da348191a2a3e4b34d26aa80)** — Plan budgets, savings and debt
+- **[Depreciation Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6afdec2798908191b27485ce06b8546f)** — Asset depreciation schedules
+- **[Evela AI](https://chatgpt.com/plugins/plugin_asdk_app_6ae81dfe2d548191a1f5c55bd7820f42)** — Your money tracker
+- **[RealEstateIQ](https://chatgpt.com/plugins/plugin_asdk_app_6ae75e7732e08191a6da3cec48611ce1)** — Cash Flow & ROI Analysis
+- **[Portfolio Optimizer Pro](https://chatgpt.com/plugins/plugin_asdk_app_6af98d0a4c488191a3524fac1c29a09f)** — Grade a portfolio A to F
+- **[Seiche Market Atlas Corpus](https://chatgpt.com/plugins/plugin_asdk_app_6ae1dad890408191b4ccd48883f9be03)** — Market datasets and rights
+- **[Fintel](https://chatgpt.com/plugins/plugin_asdk_app_6af5954c42a88191af438468a0a96730)** — Financial research tools
+- **[FAM](https://chatgpt.com/plugins/plugin_asdk_app_6ae0a30565e48191b26cedf134e09fa7)** — Earn cashback at 5,000+ stores
+- **[Insider Trades](https://chatgpt.com/plugins/plugin_asdk_app_6af9091baf588191ab1a2ef0880b4dcc)** — Track insider buys and sells
+- **[Invoisata](https://chatgpt.com/plugins/plugin_asdk_app_6ac7b99d09d48191862132a0d8aebd8a)** — Create invoices by chatting
+- **[MoneyCoach](https://chatgpt.com/plugins/plugin_asdk_app_6ad8903f05908191b6e560f34087a43f)** — Ask about your own finances
+- **[PipYard](https://chatgpt.com/plugins/plugin_asdk_app_6af72306150481918a2bf76fa69d4744)** — Test forex strategies
+- **[MyQuant Editorial](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d9e1e4088191b34a3ebf62acaa63)** — Financial research stories
+- **[OunceScout](https://chatgpt.com/plugins/plugin_asdk_app_6b051cb385408191850f59cd3541cf54)** — Live bullion price comparison
+- **[Portfolio Covariance Desk](https://chatgpt.com/plugins/plugin_asdk_app_6af7f44dde5481919caec2d6a8cca7f7)** — Portfolio Covariance Desk
+- **[Trading Journal & Backtesting](https://chatgpt.com/plugins/plugin_asdk_app_6b07616a2b708191bafc2c58be6191ab)** — Trading P&L and backtesting
+- **[Sifter](https://chatgpt.com/plugins/plugin_asdk_app_6b07260286f08191b52fb2be90fe14e7)** — Internships and student funds
+- **[SplitScanner](https://chatgpt.com/plugins/plugin_asdk_app_6af54c564640819191da7a525af06ce2)** — Reverse stock split tracker
+- **[Systematix](https://chatgpt.com/plugins/plugin_asdk_app_6af81b7ccd1c81918eec3147cdd8509a)** — Decode earnings & stock health
+- **[Dividend Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6af8d6f743588191ba0d3c4e736abcdc)** — Your portfolio and dividends
+- **[EMC2AI](https://chatgpt.com/plugins/plugin_asdk_app_6a8da86b7e288191a3355cfd5bd61fcd)** — AI crypto forecasts and data
+- **[Kelo](https://chatgpt.com/plugins/plugin_asdk_app_6afd8a1008608191b3fc07c852c587b1)** — Subscriptions and expenses
+- **[Fillfolio](https://chatgpt.com/plugins/plugin_asdk_app_6abe7147db188191978d317b987c7253)** — Portfolio and spending chat
+- **[Investorstack](https://chatgpt.com/plugins/plugin_asdk_app_6b0a71c79f208191a919e0443e54422e)** — Indian and US stock research
+- **[Zenit Solar](https://chatgpt.com/plugins/plugin_asdk_app_6adb9efec01c8191838a9e45afe549a6)** — CFE bills & solar savings (MX)
+- **[Abacum](https://chatgpt.com/plugins/plugin_asdk_app_6ae34cad17d88191a821936c3fd5bad4)** — AI-native FP&A insights
+- **[刀-Katana Japan Stock Screener](https://chatgpt.com/plugins/plugin_asdk_app_6af0b70aad8c8191a1d3fbc9c04a6fd0)** — Screen all Japanese stocks
+- **[Official Records by Bosco Labs](https://chatgpt.com/plugins/plugin_asdk_app_6af100b723588191898356f291ceeff6)** — EU tenders, EU law, LEIs
+- **[Coil Stock Research](https://chatgpt.com/plugins/plugin_asdk_app_6ae23aaf58248191bc25858dedce26c9)** — Stock market reads for your AI
+- **[CREparser Deal Review](https://chatgpt.com/plugins/plugin_asdk_app_6ad278180f248191bea5866f3ce63160)** — Rent rolls, T12s, OMs, loans
+- **[FatPitches](https://chatgpt.com/plugins/plugin_asdk_app_6b0d4e7ddc6881918d9d37e1522a11ab)** — Buffett-style value research
+- **[Dollar Odyssey](https://chatgpt.com/plugins/plugin_asdk_app_6b0a2f411cd88191bb269a38cb807bf7)** — Ask about your portfolio
+- **[ExactMelt](https://chatgpt.com/plugins/plugin_asdk_app_6ae88b2bc3348191b3ed7eb3f7ae8b88)** — Metal and coin melt values
+- **[Folionomiq](https://chatgpt.com/plugins/plugin_asdk_app_6afc7dbbc7388191bb50ab9654394232)** — Measures investment portfolios
+- **[Money You're Owed IFTA](https://chatgpt.com/plugins/plugin_asdk_app_6ae365ac57448191bbde8f4e9a086ddc)** — IFTA fuel-tax answers
+- **[IBAN-Test](https://chatgpt.com/plugins/plugin_asdk_app_6b0731fae3908191abaf65d05a1488a8)** — Validate IBANs and BICs
+- **[InsurWatch](https://chatgpt.com/plugins/plugin_asdk_app_6adc12150fd481918546cc04b87e4225)** — Compare car insurance prices
+- **[OpenFinancials](https://chatgpt.com/plugins/plugin_asdk_app_6b0757feeab88191bed7944031d8c7ef)** — Explore SEC financial filings
+- **[Puravida Edge Prop Firm Rules](https://chatgpt.com/plugins/plugin_asdk_app_6af8eba75ed8819194b00543f08e7847)** — Prop firm rules and sizing
+- **[Zovo Financial Model](https://chatgpt.com/plugins/plugin_asdk_app_6b0aea7339348191a8645bf31f7279f2)** — 3-statement SaaS & SMB models
+- **[Zovo Balance Sheet](https://chatgpt.com/plugins/plugin_asdk_app_6b0af580a4748191b46d169bb310d545)** — Multi-period balance sheet
+- **[Zovo Break-Even Analysis](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae1d6046481918933706df5ed6531)** — Break-even & unit economics
+- **[Zovo ROI Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae30079bc81918a2076bf85a845da)** — B2B ROI, NPV & IRR .xlsx
+- **[Stage2Stocks US](https://chatgpt.com/plugins/plugin_asdk_app_6af938f1c1fc819190a9b056eb610181)** — Stage analysis for US stocks
+- **[TinyCashflow](https://chatgpt.com/plugins/plugin_asdk_app_6af5b4cb778c81918f9e2e18b7a84599)** — Forecast and record cash flow
+- **[BharatStock](https://chatgpt.com/plugins/plugin_asdk_app_6b0b683bb4a4819181b26b61b31f0bd2)** — Indian market data for AI
+- **[Walletee](https://chatgpt.com/plugins/plugin_asdk_app_6af952f113148191b64fe570239ad87e)** — Track your money by chat
+- **[cTrader](https://chatgpt.com/plugins/plugin_asdk_app_6af726f67d8c819185e8fcffd0348766)** — Account and market data
+- **[Saturation](https://chatgpt.com/plugins/plugin_asdk_app_6ac3d532ddcc8191aac0f365330b705b)** — Film & TV production finance
+- **[PlugContas](https://chatgpt.com/plugins/plugin_asdk_app_6ae0e23347408191946359d6aef80cc9)** — Financeiro das suas lojas
+- **[CatalystWire](https://chatgpt.com/plugins/plugin_asdk_app_6b09f6083cb481919efc4d4b3d6b9beb)** — UK small-cap filings, read
+- **[GAMS Standards](https://chatgpt.com/plugins/plugin_asdk_app_6af5c195d0488191b19f8f3c4c5244f1)** — Asset-management standards
+- **[Kevala](https://chatgpt.com/plugins/plugin_asdk_app_6afad53c34688191b859ae3b0f7b7770)** — India market data & analytics
+- **[Keyva](https://chatgpt.com/plugins/plugin_asdk_app_6ade03f1bc788191b682fa716bcba472)** — Dubai property records
+- **[Life Adviser Cover Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6afae24a73bc81919041f6f4a5d95d10)** — Life cover amount and term
+- **[Lombardo Cycle](https://chatgpt.com/plugins/plugin_asdk_app_6af2618f706481918435d44c3fcc7a45)** — Daily Bitcoin cycle readouts
+- **[Reccito](https://chatgpt.com/plugins/plugin_asdk_app_6af62c3a3d7c8191b77f2b8233b3f77c)** — Manage shared expenses
+- **[Zovo DCF Valuation Sheet](https://chatgpt.com/plugins/plugin_asdk_app_6b0b8d38be4c819182dd20e043bcd9ca)** — Live-formula DCF Excel model
+
+Pages: **1** · [2](finance-2.md)

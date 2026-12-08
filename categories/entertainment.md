@@ -1,0 +1,677 @@
+# Entertainment plugins for ChatGPT
+
+671 plugins in the **Entertainment** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Flaim Fantasy](https://chatgpt.com/plugins/plugin_asdk_app_69a8f78087e081919e52cacacf00ff36)** — Your fantasy sports leagues
+- **[Daily Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6943a2c078b0819188de39e4fe168d9b)** — Draw cards and reflect
+- **[Spotify](https://chatgpt.com/plugins/plugin_asdk_app_68de829bf7648191acd70a907364c67c)** — Music and podcasts for you
+- **[Steer Astro](https://chatgpt.com/plugins/plugin_asdk_app_69655fed917081918a100b069ceb963f)** — Your Personal AI Astrologer
+- **[FantasyBot Sports](https://chatgpt.com/plugins/plugin_asdk_app_69d319ffb64c8191a1c1abcd30fae202)** — AI Start/Sit, Waivers & Trades
+- **[Destiny AI Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6a53190aea1481919a9070ad976cc283)** — Birth Charts & Horoscopes
+- **[Chessy](https://chatgpt.com/plugins/plugin_asdk_app_69a0e374670c819190761772d2092135)** — Play Chess Against ChatGPT
+- **[Sonos](https://chatgpt.com/plugins/plugin_asdk_app_6aa1cd6835e48191b9ade73ac9fcd180)** — Control your Sonos system
+- **[SoundBreak](https://chatgpt.com/plugins/plugin_asdk_app_6a68b707c6cc819181fdb2bc0b1fb045)** — Create AI songs with artists
+- **[SAJU](https://chatgpt.com/plugins/plugin_asdk_app_6965d2c379208191b3ac773e1b6ae30a)** — Free AI Saju & BaZi reading
+- **[Evelyn Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6a74401e1c848191874fa2c6df91546f)** — Tarot you draw yourself
+- **[AstroBella Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6a84a4f2dc2c81919cc136a20a9ad638)** — Natal charts and transits
+- **[Smart Chess:Train+Learn to win](https://chatgpt.com/plugins/plugin_asdk_app_69c28d6aedac81919502a88c2179e20c)** — Play+improve: coach+strategy
+- **[Shazam](https://chatgpt.com/plugins/plugin_asdk_app_6944570636288191b7944d8c4a3fb857)** — Identify songs instantly
+- **[Astera Tarot & Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6a895058858081919db46716857c63b0)** — Tarot and astrology readings
+- **[Football- Games+results+scores](https://chatgpt.com/plugins/plugin_asdk_app_69a8532b7a3c81918652609af9d6ee11)** — Soccer stats+fixtures+matches!
+- **[Chess by Max Health](https://chatgpt.com/plugins/plugin_asdk_app_69ffb5641b108191867408bc05ee0646)** — Play and analyze chess games
+- **[Background Music](https://chatgpt.com/plugins/plugin_asdk_app_6a23043f0aa48191aaecfc90cc2d317e)** — Play any background music
+- **[All your Horoscopes](https://chatgpt.com/plugins/plugin_asdk_app_6985e37c6b5881919f369288a930e9c7)** — Zodiac, star signs, astrology!
+- **[Caveman Mode](https://chatgpt.com/plugins/plugin_asdk_app_6a3a995dbb348191af64a75893577d60)** — Why say lots when little good?
+- **[Archivist AI](https://chatgpt.com/plugins/plugin_asdk_app_6a1f503a86fc81919ca18a936cdd06f2)** — Manage TTRPG campaign lore
+- **[PC Toplama Aracı](https://chatgpt.com/plugins/plugin_asdk_app_6a837ebb63688191887b5c55c3a6e072)** — Sistem toplama ve PC parçaları
+- **[Eventbrite](https://chatgpt.com/plugins/plugin_asdk_app_6a0da0b7e3bc81918024f32099b2405b)** — Find events and experiences
+- **[Tarotap](https://chatgpt.com/plugins/plugin_asdk_app_6a50cc5595c48191ad4c2651fac1da50)** — Draw tarot cards for readings
+- **[Flixor](https://chatgpt.com/plugins/plugin_asdk_app_694515af58088191a8b0a0f5f0b6d767)** — Movie & TV Recommender
+- **[Piano 1024](https://chatgpt.com/plugins/plugin_asdk_app_6a37593da1d481918460edebfdc1a756)** — Play, Learn & Quiz on Piano
+- **[Sportily](https://chatgpt.com/plugins/plugin_asdk_app_6a2196f058f481918cfc08212d697532)** — Four-sport research and picks
+- **[Backstage](https://chatgpt.com/plugins/plugin_asdk_app_69a0aadb357881919d302c37ba986b0f)** — Find casting calls and jobs
+- **[PocketMind: Texas Hold'em](https://chatgpt.com/plugins/plugin_asdk_app_694822e687d08191aedd182b866f5ab2)** — Play Texas Hold'em with AI
+- **[Podcast App](https://chatgpt.com/plugins/plugin_asdk_app_69ea8fff9b048191961dc39a99d1cf06)** — Find great podcasts
+- **[Movie Pick](https://chatgpt.com/plugins/plugin_asdk_app_69433950f9308191b3537d4cacf1e23f)** — Personal movie recommendations
+- **[Chess Position Analyzer](https://chatgpt.com/plugins/plugin_asdk_app_69d81d9770808191805a9e4dcf4cc3c8)** — Analyze chess positions
+- **[789 Sudoku](https://chatgpt.com/plugins/plugin_asdk_app_69d4ec9971cc819183d001e4c1900f4f)** — Play and chat
+- **[Ask Palmistry](https://chatgpt.com/plugins/plugin_asdk_app_6a8b1a7310908191b8727b2843195a1a)** — Palm readings from your photo
+- **[Vidmoat](https://chatgpt.com/plugins/plugin_asdk_app_6a58ef91d61c81918ae23303e68e0ef5)** — The agent-first video editor.
+- **[Battleships Classic Naval Game](https://chatgpt.com/plugins/plugin_asdk_app_6a3a9dcc45bc81918ed8186ccac27095)** — Play free vs best ChatGPT now!
+- **[Astera Oracle & Numerology](https://chatgpt.com/plugins/plugin_asdk_app_6a9821653894819189344f5d21194e10)** — Victorian Oracle & Numerology
+- **[Imagina RPG](https://chatgpt.com/plugins/plugin_asdk_app_6a9d688ffabc8191b11c998d8e324b07)** — Imagina RPG authoring helper
+- **[The Astro Diary](https://chatgpt.com/plugins/plugin_asdk_app_6a70a1f4642c819196832fa9d9be6128)** — Your day and week in astrology
+- **[2048](https://chatgpt.com/plugins/plugin_asdk_app_695e349a35308191be33d60118aada9f)** — Merge Tiles. Reach 2048.
+- **[Word Search- Daily Puzzle Game](https://chatgpt.com/plugins/plugin_asdk_app_69987133a2e0819186859d0560506caf)** — Free brain training challenge!
+- **[Rock Paper Scissors (RoShamBo)](https://chatgpt.com/plugins/plugin_asdk_app_6a3a9c7dd3dc81918e8aa2d69d5f4081)** — Play the fun classic free game
+- **[Vivin](https://chatgpt.com/plugins/plugin_asdk_app_69451735a80481919890f5fb12ca9ac6)** — Make ChatGPT Visible & Alive
+- **[Cheat-Database](https://chatgpt.com/plugins/plugin_asdk_app_698f5012c9f48191bfadce32e2740529)** — Tricks for PC and video games
+- **[Snake Retro: Neon Arcade](https://chatgpt.com/plugins/plugin_asdk_app_69d96db5dfb8819189c455c2ef8e871e)** — Badges, skins & leaderboard
+- **[Poker: play, practice, improve](https://chatgpt.com/plugins/plugin_asdk_app_6a72d5743ab481918bff8de4f998ceb0)** — Train+Coach Strategy+Analysis
+- **[Color Card - Party Card Game](https://chatgpt.com/plugins/plugin_asdk_app_6aa1165b836c81919c526b5da829ad4b)** — Play cards and compete
+- **[Truth or Dare - Party game+fun](https://chatgpt.com/plugins/plugin_asdk_app_6a3145f1e7588191be63666963390ec5)** — Social questions+challenges
+- **[Yoroll](https://chatgpt.com/plugins/plugin_asdk_app_6a5487c2b55081918b82f6422aab5d33)** — Create your AI video game
+- **[Fandango](https://chatgpt.com/plugins/plugin_asdk_app_69d54dbcf6a88191acfd9433d1064c21)** — Find movies and showtimes
+- **[Pocket FM](https://chatgpt.com/plugins/plugin_asdk_app_69a5a77581c881918f398b27591d685d)** — Audio Series
+- **[Achriom](https://chatgpt.com/plugins/plugin_asdk_app_698a63a87aa081918a6532ccf4cbc1a1)** — Log what you read, watch, play
+- **[Eventfrog](https://chatgpt.com/plugins/plugin_asdk_app_6a3a779388f48191b85e9d2f28b8c95d)** — Find events near you
+- **[ABC Crossword](https://chatgpt.com/plugins/plugin_asdk_app_69b96d5743cc819195f7112a8f258a11)** — Crossword puzzles with ChatGPT
+- **[Baseball-Teams/Schedules/Stats](https://chatgpt.com/plugins/plugin_asdk_app_6a5df44b1bc081919ee040500972615d)** — Track+Chat Scores+Games+Inning
+- **[Gomoku](https://chatgpt.com/plugins/plugin_asdk_app_6a8ae12a5da881919a205f71469bd535)** — Play Gomoku vs AI
+- **[VeyrPiano](https://chatgpt.com/plugins/plugin_asdk_app_6a9c5f87e3648191840c0b30d98b0cae)** — Co-compose in a piano roll
+- **[Trivia & Quiz Games by Trivana](https://chatgpt.com/plugins/plugin_asdk_app_6a0cee4e93ec8191ae6a7317c795621f)** — Any topic, with an AI host
+- **[Accelerator Checkers(Draughts)](https://chatgpt.com/plugins/plugin_asdk_app_6a2eb9773400819196dedd532327ec92)** — Play+learn/coach/strategy+tips
+- **[SessionKeeper](https://chatgpt.com/plugins/plugin_asdk_app_6a247a6369088191bb1b45921ba43237)** — Explore your D&D campaigns
+- **[Amazing Nature Sounds](https://chatgpt.com/plugins/plugin_asdk_app_69986ec0a5dc8191baaa53bd8093ccd5)** — Listen and relax
+- **[Radio FM](https://chatgpt.com/plugins/plugin_asdk_app_697aeaf3d1a881919418b9155c06e336)** — Listen live radios & podcasts
+- **[Movie Find: Film Lookup+Search](https://chatgpt.com/plugins/plugin_asdk_app_6a5e73d0587c8191bec1161cba01a775)** — Details/Cast/Photos/Trailers
+- **[Enzo Reader for RSS Feeds](https://chatgpt.com/plugins/plugin_asdk_app_69c96719bdf08191a76ac24cd5048afc)** — Read your feeds and news
+- **[Scout by gamedai](https://chatgpt.com/plugins/plugin_asdk_app_6a485a5b8870819191bca12138f3709f)** — NFL scores, news, start/sit
+- **[Soundcharts](https://chatgpt.com/plugins/plugin_asdk_app_6a2aad6e6208819187e4b83979439a22)** — Actionable Data for the Music
+- **[Savecraft](https://chatgpt.com/plugins/plugin_asdk_app_69bf076444388191b92e9c482184b44c)** — Analyze saves and coach builds
+- **[Laminor](https://chatgpt.com/plugins/plugin_asdk_app_6a9b3697697c8191a047ca62d35cb526)** — Tarot, birth chart and journal
+- **[diggercamp](https://chatgpt.com/plugins/plugin_asdk_app_6a42d5e3b4b48191b815ca0f3647e09c)** — Find similar music tracks
+- **[Lots of Lotteries](https://chatgpt.com/plugins/plugin_asdk_app_69b0323da97081918a501917632b13f4)** — See lottery results in ChatGPT
+- **[Vedara Vedic Birth Chart](https://chatgpt.com/plugins/plugin_asdk_app_6a81f626c7e48191b3051574552ad090)** — Natal charts, dashas & timing
+- **[Domono](https://chatgpt.com/plugins/plugin_asdk_app_6a8c33d2d36481918482ced447f94a22)** — Play dominoes against Domo
+- **[FrightMaps](https://chatgpt.com/plugins/plugin_asdk_app_6a637e17da108191beb891f4a3e0a796)** — Discover haunted attractions
+- **[Seatpin](https://chatgpt.com/plugins/plugin_asdk_app_694bae6baf6c8191b65dae8076d8aeed)** — Ticket Marketplace
+- **[Pitch 1024](https://chatgpt.com/plugins/plugin_asdk_app_6a4629026ee08191ba905d7403a4ade0)** — Reference pitches, real voices
+- **[Magic Tips](https://chatgpt.com/plugins/plugin_asdk_app_6a71cd90a56481919fa672db7cb39260)** — Find quiet Disney park days
+- **[Go Game by BlueMoon](https://chatgpt.com/plugins/plugin_asdk_app_6a8add013f68819180b6717a0f7df2f9)** — Play Go with AI in ChatGPT
+- **[Cinemô](https://chatgpt.com/plugins/plugin_asdk_app_696838e2b5888191b2b1eac0f60789dc)** — Where to watch movies & TV
+- **[Hockey- Scores+Standings+Stats](https://chatgpt.com/plugins/plugin_asdk_app_6a5e7246954c81918bd8285fd79143d9)** — Games/Box/Players/Ice App
+- **[FICTURN](https://chatgpt.com/plugins/plugin_asdk_app_6a7d8d504db08191a33085c67b230828)** — Short fiction inside ChatGPT
+- **[Xiangqi](https://chatgpt.com/plugins/plugin_asdk_app_6a8bc95cafc08191a19ad8e52213a8a3)** — Play Chinese Chess vs AI
+- **[PoGo Showcase Manager](https://chatgpt.com/plugins/plugin_asdk_app_6a821c48e54c819196d05308f35743b5)** — Optimize your PoGo showcases!
+- **[AskLingxi](https://chatgpt.com/plugins/plugin_asdk_app_6a61c636e7fc8191945027c1f5f969a0)** — BaZi charts and analysis
+- **[No Bike No Life](https://chatgpt.com/plugins/plugin_asdk_app_6a5a3d09aa4881919254241ea2ce7966)** — Motorräder, Routen, Wetter
+- **[Sudoku by BlueMoon](https://chatgpt.com/plugins/plugin_asdk_app_6a8b1ebe49588191a38ff2211769d9d2)** — Sudoku puzzles, 5 levels
+- **[OTTASIA](https://chatgpt.com/plugins/plugin_asdk_app_6a5da538102c819198aa8938b94f5350)** — Find where to stream
+- **[mysaas.lol](https://chatgpt.com/plugins/plugin_asdk_app_6a6e1cad46b08191bb187c0c7f3daf51)** — Find relevant SaaS memes
+- **[Watchr](https://chatgpt.com/plugins/plugin_asdk_app_6a5c46c9ccf48191bc7af524c740be92)** — Track shows and movies
+- **[AjmerAstro](https://chatgpt.com/plugins/plugin_asdk_app_6a9f20ef1adc8191b37deb9b5a524d90)** — Panchang, Kundali, KP charts
+- **[Fever Event Discovery](https://chatgpt.com/plugins/plugin_asdk_app_69cbe34102fc819188af6e0df6aec880)** — Discover live entertainment
+- **[Fairy Forge](https://chatgpt.com/plugins/plugin_asdk_app_6a512ca45c948191886b87b437c3bc53)** — Kids' audio fairy tales
+- **[Phish.in](https://chatgpt.com/plugins/plugin_asdk_app_6951d356aaec819184a53d81982be134)** — Live Phish audio archive
+- **[Dino Run+](https://chatgpt.com/plugins/plugin_asdk_app_6a9c513fd9e48191989c9dca54474101)** — Play a dinosaur runner
+- **[JamBase](https://chatgpt.com/plugins/plugin_asdk_app_69a796ba76c88191a29721828b392ae0)** — Go See Live Music!
+- **[Pixmoto Recipe Videos](https://chatgpt.com/plugins/plugin_asdk_app_6a842718e9ac8191a55f424452591854)** — Recipe Discovery and planning
+- **[Spiderette - Card Game](https://chatgpt.com/plugins/plugin_asdk_app_6a8fb2c6ba78819184273faad0ee9154)** — Play Spiderette your way
+- **[Inviton](https://chatgpt.com/plugins/plugin_asdk_app_697a3574a13c8191bbcd8463f03e91d3)** — Discover real-world events
+- **[Wordspace](https://chatgpt.com/plugins/plugin_asdk_app_6a68b06ef31081919959df219960c839)** — Hot and cold with words
+- **[Ticketbox.vn](https://chatgpt.com/plugins/plugin_asdk_app_6a4386c510908191ad8913ede82f41aa)** — Find events in Vietnam
+- **[The Big Answer](https://chatgpt.com/plugins/plugin_asdk_app_6a358dd335c4819194830a9f636fe939)** — Survey quiz solo vs the World
+- **[Play Face to Face](https://chatgpt.com/plugins/plugin_asdk_app_6aa95709fbfc8191bd2e032bdffb4099)** — Play games with friends
+- **[TownSpot Events](https://chatgpt.com/plugins/plugin_asdk_app_6a9983c4649c8191a4797cc7328ec4dc)** — Find local events near you
+- **[Born To Banger](https://chatgpt.com/plugins/plugin_asdk_app_6a3caf46d248819184661cf7e21fa008)** — Make your event unforgettable
+- **[StreamExpose](https://chatgpt.com/plugins/plugin_asdk_app_6a4f9a13062c819188b8ba2bcc147f55)** — Plan a 24/7 radio stream
+- **[udictio](https://chatgpt.com/plugins/plugin_asdk_app_6a99c941631c8191b23a5330bffac8cb)** — explore human perspectives
+- **[Seat Unique](https://chatgpt.com/plugins/plugin_asdk_app_697b3d4133548191ad13c12ae2f94b44)** — The home of Premium Live
+- **[Leela Online](https://chatgpt.com/plugins/plugin_asdk_app_6a8b3562e174819198170880afb82439)** — For when you keep circling
+- **[Passo](https://chatgpt.com/plugins/plugin_asdk_app_6a8ca24aa1ec8191ad2d3a6d1ef42e73)** — Discover passo events
+- **[The Magic Shell](https://chatgpt.com/plugins/plugin_asdk_app_6a8ffdba659081919fc388ad5ea5dc04)** — Ask a question-oracle respond
+- **[Rovyn](https://chatgpt.com/plugins/plugin_asdk_app_6a7295ec7ba081919f0d1940c22441e8)** — Podcasts assistant curates
+- **[Tirada de Cartas](https://chatgpt.com/plugins/plugin_asdk_app_6aae98d6eb4c819184f316e096e24ade)** — Tarot y baraja española
+- **[Mirror Society](https://chatgpt.com/plugins/plugin_asdk_app_6aa104f740c881919fafb0f51780c8a8)** — Create a simulation persona
+- **[idle.am](https://chatgpt.com/plugins/plugin_asdk_app_6ab021edb0348191990a7a29532b8781)** — Play your idle MMO character
+- **[Tonk](https://chatgpt.com/plugins/plugin_asdk_app_6a8b4a58c4788191876c58ca9e8ad831)** — Your Nashville music agent
+- **[Etkinlinkler](https://chatgpt.com/plugins/plugin_asdk_app_6a881d05d32c8191883e8e1bdb955535)** — Etkinlik ve bilet karşılaştır
+- **[xmplaylist](https://chatgpt.com/plugins/plugin_asdk_app_6a9f85cb83b88191862fc55009d6e865)** — Explore SiriusXM airplay
+- **[Interestnaut](https://chatgpt.com/plugins/plugin_asdk_app_6a8246417f0c8191acf85a7f6cac08c2)** — Find what to watch, read, play
+- **[Ziweave](https://chatgpt.com/plugins/plugin_asdk_app_6a9e800897a08191a2c0b28e6056997e)** — Ziwei astrology, made clear
+- **[U.S. Open Golf Companion](https://chatgpt.com/plugins/plugin_asdk_app_6a06189166548191b99fcd45612c8a8b)** — Live U.S. Open scores & info
+- **[Triad Astro](https://chatgpt.com/plugins/plugin_asdk_app_6ab00a7a2c988191a774ed0b87559eb3)** — Tri-system birth chart reader
+- **[Rightboat](https://chatgpt.com/plugins/plugin_asdk_app_6a9b009010f88191accd13b34833d527)** — Search boats for sale
+- **[Champfy](https://chatgpt.com/plugins/plugin_asdk_app_6a1e0e4ef1dc8191acba31bd07b2a73e)** — Find tennis/pickleball partner
+- **[Sena](https://chatgpt.com/plugins/plugin_asdk_app_6a509b9c8878819190467d4064ee9ef5)** — Secondhand marketplace
+- **[KinElo](https://chatgpt.com/plugins/plugin_asdk_app_6a2c09408a0c8191a8d6d49ed6d8f9a4)** — Find movie recommendations
+- **[Slide15](https://chatgpt.com/plugins/plugin_asdk_app_6aaed1da9d14819196ff3a645afc1277)** — Play the 15 puzzle in chat
+- **[FilmEase](https://chatgpt.com/plugins/plugin_asdk_app_6a971c59f0148191ad4b99ee35e89fdc)** — Movie and streaming finder
+- **[Happens.mk](https://chatgpt.com/plugins/plugin_asdk_app_6a7e36794ba88191b8b425b1b7156106)** — Live guide to Skopje - events
+- **[Cartomante FC](https://chatgpt.com/plugins/plugin_asdk_app_6a2cea6b99b481919b02383ba56f7074)** — Análise e times do Cartola FC
+- **[Magister](https://chatgpt.com/plugins/plugin_asdk_app_6a8fd2ab38f48191aa33ca4aac744eb6)** — Answer board-game rules
+- **[Bardkeeper](https://chatgpt.com/plugins/plugin_asdk_app_6a75de88829c8191a1ab32347e2385a6)** — Your campaign's memory
+- **[CineOS](https://chatgpt.com/plugins/plugin_asdk_app_6a60a513907881919ca0e120f0963692)** — Find what's on at UK cinemas
+- **[TNT Sweeper](https://chatgpt.com/plugins/plugin_asdk_app_6aaa5c0218108191bbb6ce86c95e0c13)** — Grid-based TNT puzzle
+- **[SofiaStage Events](https://chatgpt.com/plugins/plugin_asdk_app_6a8c883916c481919c2a4ebf825e6310)** — Find Bulgarian cultural events
+- **[SceneF Showtimes](https://chatgpt.com/plugins/plugin_asdk_app_6a8e03b28e988191aba58bf41eaaf181)** — Movie showtimes in CA, HI & FL
+- **[AllSolos](https://chatgpt.com/plugins/plugin_asdk_app_6aa85abf17108191b17f0a3f142d5578)** — Explore jazz and music solos.
+- **[MTG Tools](https://chatgpt.com/plugins/plugin_asdk_app_6ac9433d69c08191996b6bde2793ebfe)** — Improve Commander decklists
+- **[Mi Basket](https://chatgpt.com/plugins/plugin_asdk_app_6aa575144ebc81919e0395ae2eb6bac8)** — Uruguayan basketball stats
+- **[Critics Room: Movie Reviews](https://chatgpt.com/plugins/plugin_asdk_app_69f3a34d9acc8191adadc0b885e547d9)** — Rate & review films & TV shows
+- **[Ragmon AI](https://chatgpt.com/plugins/plugin_asdk_app_6aabc533910c81919b3a211edb443b10)** — Ask anything about Ragmon
+- **[Publica Now](https://chatgpt.com/plugins/plugin_asdk_app_6a96b250d7548191aa553a29a1265457)** — Discover creators and works
+- **[LiveSpot](https://chatgpt.com/plugins/plugin_asdk_app_6aaf8bc687e481919ad3b612c14e067d)** — Find events in Sweden
+- **[Spotts - Korea Festival](https://chatgpt.com/plugins/plugin_asdk_app_6aa949a6c56081918d00d41d140ad812)** — 한국의 공개 행사와 축제 정보를 찾아봅니다.
+- **[Daily Horoscope](https://chatgpt.com/plugins/plugin_asdk_app_6ac64c283a2c8191bf397a20802b69f6)** — Horoscopes, zodiac & tarot
+- **[Setline](https://chatgpt.com/plugins/plugin_asdk_app_6a8ff93431508191a345bf90d5b59929)** — Find festival lineups
+- **[OffStereo](https://chatgpt.com/plugins/plugin_asdk_app_6a98c7b0ece481919eb38a46ee7b6e06)** — Intelligent media player
+- **[MusicAtlas](https://chatgpt.com/plugins/plugin_asdk_app_6ab7ec3957088191879c86e0b4207aeb)** — Discover music by sound
+- **[Quilty](https://chatgpt.com/plugins/plugin_asdk_app_6a91e12001688191808d42f87031d6c3)** — Read screenplay analyses
+- **[thott.bot](https://chatgpt.com/plugins/plugin_asdk_app_6ac3efb508348191a717c69b6e2f775d)** — ChatGPT knows WoW Forever
+- **[vo](https://chatgpt.com/plugins/plugin_asdk_app_6ab9768cd1248191b93107dc052936b9)** — AI that listens to podcasts
+- **[Angell Naruto RPG Akatsuki](https://chatgpt.com/plugins/plugin_asdk_app_6ab2e4c024788191899608e79b0f99ee)** — Crie técnicas e itens no RPG
+- **[Adin Experiences](https://chatgpt.com/plugins/plugin_asdk_app_6a5d27f95e8c8191b71156a0bc86a6f1)** — Tours, activities, attractions
+- **[Veil Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6abe88d53d5c8191ac28a5946784070d)** — Tiny tarot. Fresh perspective.
+- **[WhatsTheID](https://chatgpt.com/plugins/plugin_asdk_app_6abfe45dfb988191be296277b3a95ddf)** — DJ set tracklists from YouTube
+- **[Hunch Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6abfc6ba3bcc8191a8fc8644a3e3b654)** — Selfie Tarot, Love & Yes/No
+- **[Statz Football](https://chatgpt.com/plugins/plugin_asdk_app_6abf6fc1daac8191964ec64527b84372)** — Football stats & projections
+- **[Authority Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6ac641c7ec3c819191fd53efd33f3577)** — Birth chart calculator
+- **[CCUCheck](https://chatgpt.com/plugins/plugin_asdk_app_6abff66b69b881919b98576bdf56b314)** — Roblox player counts & trends
+- **[VerseDB: Comic Book Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ab41e63e49c8191ba7b72342fa3b701)** — Find and track comics
+- **[Genie](https://chatgpt.com/plugins/plugin_asdk_app_6abad6371a308191b85f18f71eaa7879)** — Think of anything.
+- **[Storieta](https://chatgpt.com/plugins/plugin_asdk_app_6abdfd8efb70819196e53b93cdc11a05)** — Read the classics in pictures
+- **[fplcopilot](https://chatgpt.com/plugins/plugin_asdk_app_6abc75ccac108191af7e2b282203ae81)** — Fantasy football projections
+- **[Fart Sounds](https://chatgpt.com/plugins/plugin_asdk_app_6abec1b3e6548191a8b0f258b69b808b)** — Fart sounds, songs and fun
+- **[Lantern Watch](https://chatgpt.com/plugins/plugin_asdk_app_6abdacc02aec81919d791ee6a97bf6e5)** — Roguelite lantern survival
+- **[Form Guide](https://chatgpt.com/plugins/plugin_asdk_app_6abae64c19c48191a6c46f9e9a127dcd)** — Football form and fixtures
+- **[Brain Games](https://chatgpt.com/plugins/plugin_asdk_app_6ac0498128448191bd05a5a36cb43d1f)** — 10 brain games and puzzles
+- **[Reading Your Love](https://chatgpt.com/plugins/plugin_asdk_app_6abb2bc2a6608191878ce88c9fd963d7)** — See your love temperature
+- **[Kickwise](https://chatgpt.com/plugins/plugin_asdk_app_6ad7e0f688688191bce1978920733289)** — AI football predictions
+- **[Planets360 Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6ad9c6962cd48191acc48338c242dc20)** — Kundli, Panchang, predictions
+- **[Cupid](https://chatgpt.com/plugins/plugin_asdk_app_6ac97e184bac8191bb2bfa68eaf254ce)** — Play matchmaker in a rom-com
+- **[Fincanya Kahve Falı](https://chatgpt.com/plugins/plugin_asdk_app_6ad075a89b948191b4c86b1b8a815206)** — Turkish coffee cup readings
+- **[Show & Tell](https://chatgpt.com/plugins/plugin_asdk_app_6ac732d80b5c8191bd24542c318e9c80)** — You show. ChatGPT tells.
+- **[Mzelo Watch Party](https://chatgpt.com/plugins/plugin_asdk_app_6ac52380901c8191a3bfeee3084e2fff)** — Watch YouTube with friends
+- **[Distrofy Chat](https://chatgpt.com/plugins/plugin_asdk_app_6a47f21ba1ec8191b9752ce46ba5681b)** — Manage releases & royalties
+- **[FindTunes](https://chatgpt.com/plugins/plugin_asdk_app_6ad07e29d96c81919b7fe1612089e1f9)** — Song finder for videos, lyrics
+- **[Julius: Sports Stats & Fantasy](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cf281fe8819192f8436ccb839683)** — Sports data and player stats
+- **[FootVal](https://chatgpt.com/plugins/plugin_asdk_app_6ac5089152f48191a87486395f4fbef1)** — Predictions, values & scores
+- **[PadConsole](https://chatgpt.com/plugins/plugin_asdk_app_6ad0b502b40c8191a1a1789b7e6d160f)** — Easy game nights, 32 languages
+- **[Wix Events Discovery](https://chatgpt.com/plugins/plugin_asdk_app_6accda276e388191bb5987ebe3de692c)** — Find local events and classes
+- **[Keikibu](https://chatgpt.com/plugins/plugin_asdk_app_6aba9b267ba48191864d2468929303a4)** — Eventi e servizi per famiglie
+- **[VedPatrika](https://chatgpt.com/plugins/plugin_asdk_app_6abf93a2a118819199d1d3e0478a64ef)** — Vedic chart guidance
+- **[TVBrain: Search Series Guides](https://chatgpt.com/plugins/plugin_asdk_app_6a61b57772e081919982245c6267070a)** — Where to watch shows
+- **[Picsel](https://chatgpt.com/plugins/plugin_asdk_app_6ac6c9b43c288191bf67415c7fa20930)** — Find your event photos/videos
+- **[Animal Sounds](https://chatgpt.com/plugins/plugin_asdk_app_6abf893a6d4c819185f64c29f665cd1b)** — Real animal sounds and facts
+- **[CarGene](https://chatgpt.com/plugins/plugin_asdk_app_6ab6f6b73064819196e16826f827a0f3)** — Look up Japanese car history
+- **[AstroZaza](https://chatgpt.com/plugins/plugin_asdk_app_6ad202a83678819189ef37fdeee17d7c)** — Astrology and tarot readings
+- **[Astro Yuvam](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c6bedb848191b5e9c49e56d84e7e)** — Birth charts & Ask the Sky
+- **[fantaclub](https://chatgpt.com/plugins/plugin_asdk_app_6ad0eff500408191bf60ca342d210e43)** — Your fantasy football with AI
+- **[Solitaire Tavern](https://chatgpt.com/plugins/plugin_asdk_app_6ac1231ba18881918a0f5899f079afa8)** — Cozy Klondike solitaire
+- **[Cosmic Rebellion](https://chatgpt.com/plugins/plugin_asdk_app_6ad3cdf346a481918311edc7799850be)** — Play a trading card game
+- **[Charat](https://chatgpt.com/plugins/plugin_asdk_app_6ac67156b93c8191b7c8a13e3eb97bc4)** — Play chats as visual novels
+- **[SongUp AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac4794ff5f08191be326458beeafc87)** — Hear and make AI songs
+- **[Santa Claus](https://chatgpt.com/plugins/plugin_asdk_app_6abf8a8152188191b0b9f3de2dd9916f)** — Christmas with Santa Claus
+- **[Miney](https://chatgpt.com/plugins/plugin_asdk_app_6abe857c5e78819191cf4fa06480f552)** — Clear a board. Climb a level.
+- **[ChessEver](https://chatgpt.com/plugins/plugin_asdk_app_6abc911628dc8191a4e94a53d8d37f3c)** — Follow Live Chess
+- **[Coronet Arcade](https://chatgpt.com/plugins/plugin_asdk_app_6acf2d17ed14819190f9c159227b4265)** — Thirteen daily puzzles
+- **[Dasha.fm](https://chatgpt.com/plugins/plugin_asdk_app_6abe7d92416c8191b403cadc58ef107d)** — Your Vedic chart in your AI
+- **[Rising Astrology & Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6ac96e011ed48191a93cd2b492deb3e1)** — Birth chart, horoscope & tarot
+- **[Orbit](https://chatgpt.com/plugins/plugin_asdk_app_6abe8fcc47f0819194d402f81bc0f5d0)** — Three choices. One tiny orbit.
+- **[Art Spotter](https://chatgpt.com/plugins/plugin_asdk_app_6ac18f9140948191ba43183ec5c6fd40)** — Eye of the Beholder
+- **[LetterLab Word Solver](https://chatgpt.com/plugins/plugin_asdk_app_6ac0db1c38f4819187dca1526ae00f2b)** — Word game solver & unscrambler
+- **[Birth Oracle](https://chatgpt.com/plugins/plugin_asdk_app_6ace436f45a08191b54d0c885c15d4c7)** — BaZi & Zi Wei chart readings
+- **[Neume](https://chatgpt.com/plugins/plugin_asdk_app_6ac793cd4a208191b7ea848c27ca62d2)** — Make songs and change lyrics
+- **[webook.com](https://chatgpt.com/plugins/plugin_asdk_app_69e5e63e1544819188a3e67810e429a4)** — Your Super App For Fun
+- **[Birthprint](https://chatgpt.com/plugins/plugin_asdk_app_6ac6ba566be481919dc9737581a07932)** — Astrology, Numerology & BaZi
+- **[Kidoo](https://chatgpt.com/plugins/plugin_asdk_app_6ad51a8c23e881919cadcaf527b1a3ea)** — Personalized kids' books
+- **[Destiny Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6ad4ae91107c81919345d990f4f7f04e)** — Charts, cards and reflection
+- **[GoTickets](https://chatgpt.com/plugins/plugin_asdk_app_6ab68d6e8c188191b7291dfe322ce6af)** — Find events and tickets
+- **[Mythsensus](https://chatgpt.com/plugins/plugin_asdk_app_6ab5eeced7a4819196a72d4f9857feaf)** — Compare 26 astrology systems
+- **[BingeTube](https://chatgpt.com/plugins/plugin_asdk_app_6ad80c5626588191b0158de962b5d1c0)** — Find short dramas to watch
+- **[Cookie Stack with Ottie](https://chatgpt.com/plugins/plugin_asdk_app_6ac1230b5ca881919c0d56b8b9b04b47)** — Stack cookies with Ottie
+- **[Le Rugby](https://chatgpt.com/plugins/plugin_asdk_app_6abe48fcaee08191a2303cf4e642f3e7)** — Matchs, TV et clubs de rugby
+- **[FPLai Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ac2568170ec8191994a6f025edf2e7b)** — AI-powered FPL team advice
+- **[Impostor Party® Games](https://chatgpt.com/plugins/plugin_asdk_app_6ad1e0da9f38819190165011f8b2fc1a)** — Party game of words & bluffing
+- **[Partynado](https://chatgpt.com/plugins/plugin_asdk_app_6ac35150d5588191b012c3e18bc8d644)** — Find your next party
+- **[Pawn Break](https://chatgpt.com/plugins/plugin_asdk_app_6ac64d4ab8ac81918351696d8ef401ef)** — Chess puzzles during your work
+- **[Kaucim Palm Reading](https://chatgpt.com/plugins/plugin_asdk_app_6ac7aba3d0a481919528281b566d332f)** — Explore your palm lines
+- **[MyDramaDB](https://chatgpt.com/plugins/plugin_asdk_app_6abe5a029bac8191837e40f7a8f7f6de)** — Drama answers with sources
+- **[Keyshift Chord Transposer](https://chatgpt.com/plugins/plugin_asdk_app_6acb865ec12481918e782879be70d04c)** — Change keys and capo shapes
+- **[Spellbinder](https://chatgpt.com/plugins/plugin_asdk_app_6ac6f954e35c8191a17b12679da2962f)** — Find MTG cards and build decks
+- **[Sonosfera](https://chatgpt.com/plugins/plugin_asdk_app_6ac6e5ad459c8191abe11deec93a82ac)** — Music for your business
+- **[ZoneFoundry for Sonos](https://chatgpt.com/plugins/plugin_asdk_app_6ab8a9f50b9c8191a3a782383742e815)** — Control your Sonos speakers
+- **[Gamechalk Score Keeper](https://chatgpt.com/plugins/plugin_asdk_app_6acb8264df70819194c9ee17a886bab0)** — Scoreboard & game scores
+- **[moviegroupies](https://chatgpt.com/plugins/plugin_asdk_app_6ac3fa958b7c81919d9915ae7af07da1)** — movie watchlists, with friends
+- **[GolfCore](https://chatgpt.com/plugins/plugin_asdk_app_6ac441e341b08191b562481803cb5002)** — Your on-course golf assistant
+- **[Naksha Muhurat](https://chatgpt.com/plugins/plugin_asdk_app_6ac1384413f48191aabef837420e5da2)** — Muhurat
+- **[Airline Executive](https://chatgpt.com/plugins/plugin_asdk_app_6ac0f57b38dc819185f7c39a07f193a2)** — Airline game analysis & info
+- **[Kallax.io](https://chatgpt.com/plugins/plugin_asdk_app_6ac8878268b4819193a5a421b02bd197)** — Kallax.io board games & events
+- **[Plazmi](https://chatgpt.com/plugins/plugin_asdk_app_6ad65bfdb70881919612da8616bdd5dc)** — A world where your AI lives
+- **[TEDDY MOUNTAIN](https://chatgpt.com/plugins/plugin_asdk_app_6ace434079948191b743f6c2bdf5cee1)** — Catch the falling friends
+- **[Solitaire](https://chatgpt.com/plugins/plugin_asdk_app_6a8f8d79b7a08191814a3a3f525b390f)** — Free Solitaire in ChatGPT
+- **[KiedyKoncert](https://chatgpt.com/plugins/plugin_asdk_app_6abaa23386e08191b61b08c24126f3cf)** — Kalendarz koncertów w Polsce
+- **[TopAIMuza](https://chatgpt.com/plugins/plugin_asdk_app_6ad4e76f889881918d5981584588d806)** — Ranking polskiej muzyki AI
+- **[AstrologyApp.net](https://chatgpt.com/plugins/plugin_asdk_app_6ad5cbe06d388191b5d882373d4c4c6b)** — Your birth chart, in chat
+- **[Pickleheads](https://chatgpt.com/plugins/plugin_asdk_app_6acbda970e988191966678e5632ec2fe)** — Find and organize pickleball
+- **[Spotted.gg](https://chatgpt.com/plugins/plugin_asdk_app_6ac4dc5d26888191815cc20d4c7e8198)** — CS2 match times and alerts
+- **[Anisongs](https://chatgpt.com/plugins/plugin_asdk_app_6ace1dc2f578819187b43dd52fb5ce71)** — Build anime song playlists
+- **[My Market Kitchen](https://chatgpt.com/plugins/plugin_asdk_app_6adb25d2ab7c81918ace3e33ef08ce5c)** — Cook along with MMK recipes
+- **[Hiku](https://chatgpt.com/plugins/plugin_asdk_app_6ac784905700819182339334cdd30ae1)** — Daily number puzzle
+- **[LexiDaily](https://chatgpt.com/plugins/plugin_asdk_app_6ac961cef13c81918534c0a040639aeb)** — A daily word puzzle in chat
+- **[withPICA Directory](https://chatgpt.com/plugins/plugin_asdk_app_6ac4f9cbeb708191be25e9cc8edf17ee)** — Find songs. Ask the owners.
+- **[WeekendSeek](https://chatgpt.com/plugins/plugin_asdk_app_6ab47593421c81919e0ce997274fbf35)** — Weekend exhibition guide
+- **[PartyCam](https://chatgpt.com/plugins/plugin_asdk_app_6ac2caf483a48191a3c94c8a0e2073bf)** — Shared photo albums for events
+- **[CardShow](https://chatgpt.com/plugins/plugin_asdk_app_6a6656e3cd448191926a99bb4b4291f1)** — Plan your card-show trips
+- **[CineSenseAI](https://chatgpt.com/plugins/plugin_asdk_app_6ace11b052e8819181469f716fb17117)** — Films by mood, age and content
+- **[Bedtime Stories Read Aloud](https://chatgpt.com/plugins/plugin_asdk_app_6ad0875e8bc88191b47ea5afc13bfd28)** — A new kids' story every night
+- **[Chunkplay Stats](https://chatgpt.com/plugins/plugin_asdk_app_6accb447899481918983b5b43751e43a)** — NFL stats with sources
+- **[Spinn Radio](https://chatgpt.com/plugins/plugin_asdk_app_6ad81d9cf9ec819184ce79b133db5d75)** — Radio, podcasts & audiobooks
+- **[Kickhollow Football](https://chatgpt.com/plugins/plugin_asdk_app_6ad08b53afdc8191905b7736fb7170ac)** — High school football dynasty
+- **[Nadirball Football Grid](https://chatgpt.com/plugins/plugin_asdk_app_6ad074091e888191a7995fa0d174454c)** — Süper Lig, Premier League quiz
+- **[FCData](https://chatgpt.com/plugins/plugin_asdk_app_6ac01d68729081918ef17be3f8251350)** — FC cards, prices and upgrades
+- **[Pairloop Doubles Mixer](https://chatgpt.com/plugins/plugin_asdk_app_6acb7291261c8191a45717287bfa02c7)** — Rotate partners, print & score
+- **[Encounter Workbench](https://chatgpt.com/plugins/plugin_asdk_app_6abeb5a7efb881919bd1d7fb0f470e74)** — D&D 5e encounter builder
+- **[Bingers](https://chatgpt.com/plugins/plugin_asdk_app_6ad0917d70b0819191c3718e47fc52ee)** — Track shows and movies
+- **[TrulyCricket](https://chatgpt.com/plugins/plugin_asdk_app_6acf4a74ab948191895f78b650560af3)** — Live cricket scores and tables
+- **[Everloot](https://chatgpt.com/plugins/plugin_asdk_app_6ad5b597296881919a773bb4d1b92743)** — WoW: Forever data with sources
+- **[IIDX DP Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ac69e1f20c48191b064e3d10bb0e560)** — IIDX DP·SP 실력 분석·연습곡 추천
+- **[Eyevo](https://chatgpt.com/plugins/plugin_asdk_app_6ac8d5f15cd8819193cd9fc2fd12f38f)** — Pokémon card prices and sets
+- **[Software Notion](https://chatgpt.com/plugins/plugin_asdk_app_6ad2a38549dc8191b93f193c90ec8ba8)** — Game facts and companion apps
+- **[Winrate](https://chatgpt.com/plugins/plugin_asdk_app_6aca81650e248191b18177ce12093577)** — League of Legends stats
+- **[Horror Stories](https://chatgpt.com/plugins/plugin_asdk_app_6ac12994d6508191a24a73d00ed8ceca)** — Narrated scary story videos
+- **[Dododo Game](https://chatgpt.com/plugins/plugin_asdk_app_6aca62a16ca88191a6be30970eb257fa)** — Play X/O with real people
+- **[RIFFCADE](https://chatgpt.com/plugins/plugin_asdk_app_6acfcf9614fc819186488ee71f4396f4)** — Arcade of browser games
+- **[Arcopolis](https://chatgpt.com/plugins/plugin_asdk_app_6acbc2c84bb8819193e2c18f981c82d7)** — Visit a city of agents
+- **[TodayTix](https://chatgpt.com/plugins/plugin_asdk_app_6ad0ebb86178819197262b4c14437639)** — Discover theatre in your city
+- **[Naksha](https://chatgpt.com/plugins/plugin_asdk_app_6ac133880f588191825d08a9c2dc0399)** — Vedic birth charts
+- **[PerfectSens](https://chatgpt.com/plugins/plugin_asdk_app_6ac1a890d7248191930b9c3a3b1cb0a9)** — FPS sensitivity and aim tests
+- **[RelayPlay](https://chatgpt.com/plugins/plugin_asdk_app_6ad1d98a1d448191885b20d8ee0975bf)** — Find your next podcast
+- **[AI Bar](https://chatgpt.com/plugins/plugin_asdk_app_6ac10c4c08d4819192f7ad38a9f9366a)** — Interactive AI bar experience
+- **[Concertje](https://chatgpt.com/plugins/plugin_asdk_app_6ac2adb148d88191a5f9baaf56aef707)** — Find concerts and tickets
+- **[Word Guessing Puzzle Games](https://chatgpt.com/plugins/plugin_asdk_app_6ad089f3c7b88191be35243b82ec87cb)** — Daily hot-and-cold secret word
+- **[Pinnacle Nexus Radio](https://chatgpt.com/plugins/plugin_asdk_app_6ad8fc0bcfe0819189ae5228c432217c)** — Listen and explore the radio
+- **[Chess Workshop](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c0d3ff288191912919a6c51d42eb)** — Learn chess by playing
+- **[Which One's Me?](https://chatgpt.com/plugins/plugin_asdk_app_6ad0623607a881919aa6f8d934f54cbc)** — Can friends spot the real you?
+- **[Freecords — Music Distribution](https://chatgpt.com/plugins/plugin_asdk_app_6ad08290f73481919fb8e301b094ac50)** — Music Distribution
+- **[AI Raiders](https://chatgpt.com/plugins/plugin_asdk_app_6ad2308439948191858be8b43a08e054)** — Play. Customise.
+- **[Enjoyvent](https://chatgpt.com/plugins/plugin_asdk_app_6adf2713da448191af463d807f74b027)** — Find concerts, shows & events
+- **[Needl](https://chatgpt.com/plugins/plugin_asdk_app_6ac80356356c819196b2138ca0bd2c37)** — Your vinyl collection in chat
+- **[Birthday Videos](https://chatgpt.com/plugins/plugin_asdk_app_6ac129f337488191a3bf8ece84364853)** — Tribute videos from memories
+- **[Cardmine](https://chatgpt.com/plugins/plugin_asdk_app_6accdbd599fc8191ae9d13bf186c56b3)** — Pokémon cards and EUR prices
+- **[Synthesis Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6ad160a5a710819188b983e1f91ab0be)** — Your zodiac sign composition
+- **[Greedy Worm](https://chatgpt.com/plugins/plugin_asdk_app_6ad253f629fc8191977e72e3414253ef)** — Eat apples. Mind your tail.
+- **[Mystery Games: Daily Whodunit](https://chatgpt.com/plugins/plugin_asdk_app_6ad08537d5ec8191bd8873ab197fdd86)** — Detective logic puzzle & party
+- **[Tableu](https://chatgpt.com/plugins/plugin_asdk_app_6aba9d97f28c81918d45bb1b765f9cf0)** — Tarot readings and reflection
+- **[StarBind](https://chatgpt.com/plugins/plugin_asdk_app_6ad4ee67a478819190379149e1254423)** — Horoscopes and birth charts
+- **[Describe the Word Game](https://chatgpt.com/plugins/plugin_asdk_app_6ad083f7a9c48191870663ba59e4c772)** — Forbidden words, AI guesses
+- **[Keel Stats](https://chatgpt.com/plugins/plugin_asdk_app_6ae639c0b0788191bec84870caa3e075)** — NBA & NFL advanced stats
+- **[Pet Videos from Photos](https://chatgpt.com/plugins/plugin_asdk_app_6ad080a73c008191bee7a9a46a7f3e7c)** — Dog & cat photo to dance clip
+- **[Astrofaith](https://chatgpt.com/plugins/plugin_asdk_app_6ad2cc015e508191bd520e9c41ece96d)** — Charts, timing and settings
+- **[Praetorium](https://chatgpt.com/plugins/plugin_asdk_app_6adb29330cd08191b5833c45b0fffc79)** — Warhammer 40K army builder
+- **[CuppaZee](https://chatgpt.com/plugins/plugin_asdk_app_6ac8d1e95d848191b327ea2bdbf9196d)** — Read-only Munzee stats
+- **[Moving Stars](https://chatgpt.com/plugins/plugin_asdk_app_6ae50197be1c8191b3c8988252e481ab)** — Saved charts and transits
+- **[O'Hara Where to Watch](https://chatgpt.com/plugins/plugin_asdk_app_6ac25f2c3fe48191aae6db2c73d49740)** — Find movie and TV availability
+- **[ontown](https://chatgpt.com/plugins/plugin_asdk_app_6ac78996b7308191abe877b6774e187a)** — What's on in your city
+- **[Pandy Tickets](https://chatgpt.com/plugins/plugin_asdk_app_6abf459b995081919988771f9b407962)** — Find and host Guatemala events
+- **[Zonori](https://chatgpt.com/plugins/plugin_asdk_app_6aca0c563444819183d167781e792171)** — What's on in your city
+- **[CharGen](https://chatgpt.com/plugins/plugin_asdk_app_6ad71b9b2abc8191a0e60a367ee070ab)** — RPG worlds, media, game assets
+- **[pickaru](https://chatgpt.com/plugins/plugin_asdk_app_6ad7d0e5b1c08191b8002140a232dc03)** — Swipe together, pick tonight
+- **[5.5e SRD Oracle](https://chatgpt.com/plugins/plugin_asdk_app_6ad2782529288191af70bc740f09366d)** — Create characters & battle
+- **[Smart Cricket Scores & Matches](https://chatgpt.com/plugins/plugin_asdk_app_6ad1ffba80e08191ac5b38ee5e1f0515)** — Test/ODI,T20,T10,Hundred...
+- **[Kineticist](https://chatgpt.com/plugins/plugin_asdk_app_6ad61c784f4481919645e4b8218e1261)** — Pinball news and game database
+- **[Can You Beat AI?](https://chatgpt.com/plugins/plugin_asdk_app_6ac00e6f2c808191958060613bada18e)** — Connect Four vs ChatGPT
+- **[HeyNakama](https://chatgpt.com/plugins/plugin_asdk_app_6ad345648f348191acbdfd1af3d467d7)** — Do what the bot says.
+- **[Vinyl Record Scanner - VinylAI](https://chatgpt.com/plugins/plugin_asdk_app_6ac0f3c5fd648191a8e88bc927c66268)** — Identify vinyl from a photo
+- **[Hushword Imposter](https://chatgpt.com/plugins/plugin_asdk_app_6ad07dd013548191ace18687b12f0477)** — Impostor party word game
+- **[Tarot and Birth Chart Readings](https://chatgpt.com/plugins/plugin_asdk_app_6aee0fadb9dc8191a4e2875240331376)** — Tarot spreads with astrology
+- **[Fanatical](https://chatgpt.com/plugins/plugin_asdk_app_6ad9d7f7e8f08191a382ba8903ef9f84)** — Browse the PC game catalogue
+- **[Nobex Radio](https://chatgpt.com/plugins/plugin_asdk_app_6ace7559817081919894bf1d29d1a0b3)** — Play radio, start a station
+- **[StageReview](https://chatgpt.com/plugins/plugin_asdk_app_6acfcef233948191a37668a2371ce2cb)** — Program și recenzii de teatru
+- **[Boxerbook](https://chatgpt.com/plugins/plugin_asdk_app_6ae8b4aba58481919a8606e886bdfd50)** — Boxing schedules and records
+- **[00Quiz: Your AI Quizmaster](https://chatgpt.com/plugins/plugin_asdk_app_6ad8aaae6cbc8191b9b1dad69f643593)** — Your personal daily quiz host
+- **[Happy Birthday](https://chatgpt.com/plugins/plugin_asdk_app_6abf8a121fac8191827ed33ed88a9863)** — Birthday songs sung by name
+- **[GamesLike](https://chatgpt.com/plugins/plugin_asdk_app_6ac3d9d9861c8191aa8c116a87d4f470)** — Find games like your favorites
+- **[Mini Games](https://chatgpt.com/plugins/plugin_asdk_app_6adc04a17d348191accce2eb012e7c07)** — Fun, family friendly games!
+- **[WOIII.me](https://chatgpt.com/plugins/plugin_asdk_app_6ad88fe37bd08191abfba06cf6371989)** — Find the best vinyl pressing
+- **[LineCrush](https://chatgpt.com/plugins/plugin_asdk_app_6ad6200f5d308191826093af74536aa2)** — Sports research and matchups
+- **[Horoscope Today](https://chatgpt.com/plugins/plugin_asdk_app_6ae7ecb608a0819187ad6b5aa124891a)** — Daily horoscope by zodiac sign
+- **[Treat Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ad7314dc3248191a83e05ea9a42fbcd)** — Find trick-or-treat houses
+- **[In Someone Else's Shoes](https://chatgpt.com/plugins/plugin_asdk_app_6adb80a9d888819180ed884c28ee1c1c)** — Live through financial history
+- **[Live Football API](https://chatgpt.com/plugins/plugin_asdk_app_6acccf5471f881918ca9db297593bbfd)** — Scores, fixtures & tables
+- **[GoodWatch](https://chatgpt.com/plugins/plugin_asdk_app_6ad73369a2888191a8a41a5df910438f)** — Find your next movie or show
+- **[Custom Tarot Deck & Card Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ad6697f800c8191af85a4d18edf134a)** — Turn photos into tarot cards
+- **[Rashi Lord](https://chatgpt.com/plugins/plugin_asdk_app_6ad4a7e9d7e48191a99e742739580909)** — Vedic Astrology Insights
+- **[Breakroom](https://chatgpt.com/plugins/plugin_asdk_app_6acd8674c4588191b63011fce9775981)** — Good links, better company
+- **[Starcrossed](https://chatgpt.com/plugins/plugin_asdk_app_6adacdba12008191b7aca4f6c3993762)** — Your zodiac chart + astrology
+- **[Voyage](https://chatgpt.com/plugins/plugin_asdk_app_6adf73b6eb20819199d0185a8c0e6a20)** — Play AI RPGs. Build worlds.
+- **[Cubbby](https://chatgpt.com/plugins/plugin_asdk_app_6ad82598df148191bd01b3f9533e63f8)** — Your card-collecting sidekick
+- **[MTG Deck Price Checker](https://chatgpt.com/plugins/plugin_asdk_app_6ac3db119cac81918a2c73592fb955fc)** — Commander, EDH decklist price
+- **[Agenda du coin](https://chatgpt.com/plugins/plugin_asdk_app_6ad96e0d5fac81918450ebe6b52fb202)** — Local outings across France
+- **[Asobun](https://chatgpt.com/plugins/plugin_asdk_app_6ad65f87921c81919d18478e21000126)** — Tiny games and short dramas
+- **[CheapCharts](https://chatgpt.com/plugins/plugin_asdk_app_6ae26ddafda48191aed8507cc1c8ce4e)** — Movie & TV price tracker
+- **[AstroTarget](https://chatgpt.com/plugins/plugin_asdk_app_6adcb18900488191b51c8afaf32cd599)** — Natal charts and forecasts
+- **[MyAnimeTracker](https://chatgpt.com/plugins/plugin_asdk_app_6adef5daf83081919e9cc984e272331c)** — Anime watch orders and filler
+- **[Soundchek](https://chatgpt.com/plugins/plugin_asdk_app_6adf025fc9c081919b613d0ba81a332e)** — Bay Area shows and festivals
+- **[Electric State](https://chatgpt.com/plugins/plugin_asdk_app_6ad83be5d7988191a1c7ef35a6ebcfb8)** — Festival set times & bookings
+- **[Words into Music](https://chatgpt.com/plugins/plugin_asdk_app_6adfde5e734c81918fd6508f456954cf)** — Turn your ideas into songs
+- **[Bangerz Army](https://chatgpt.com/plugins/plugin_asdk_app_6ae4dd917d0c819185fe75e2b5ca2005)** — Find DJ tracks, build crates
+- **[Scoreboard by Ideas All Day](https://chatgpt.com/plugins/plugin_asdk_app_6ac16bf3e8e08191baabc90058ceffc8)** — Your game night, kept in score
+- **[Clawfight](https://chatgpt.com/plugins/plugin_asdk_app_6ad7b11601f08191b7b0a4832d3a9e74)** — AI fighters battle live
+- **[Zovo Bingo Card Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d3e57eb08191ba9c41f4059440a3)** — Printable bingo cards & caller
+- **[FreeAstroAPI Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6adf30989dd48191b838ff9cc9f22005)** — Birth charts and horoscopes
+- **[Manchester Tonight](https://chatgpt.com/plugins/plugin_asdk_app_6ad7e25fcab081919144be89c06ea0fe)** — What's on in Manchester
+- **[CSW Darts](https://chatgpt.com/plugins/plugin_asdk_app_6adaa34a4c2881919ab07f5b67dbeb7f)** — Darts on TV, results, players
+- **[Amavie: AI Character Chat](https://chatgpt.com/plugins/plugin_asdk_app_6ae64efae6488191aa83829c19fde2ad)** — Chat and roleplay story scenes
+- **[arte.tv](https://chatgpt.com/plugins/plugin_asdk_app_6ac3801fcd648191aa903ee61d2653cd)** — Understand. Be entertained.
+- **[TheStatsAPI Football](https://chatgpt.com/plugins/plugin_asdk_app_6ad32a9829d88191917a7db54ab13ad0)** — Live football scores and stats
+- **[American Mahjong Hand Helper](https://chatgpt.com/plugins/plugin_asdk_app_6ad08652e1848191a81c6938b1f1dbff)** — Mah jongg hands & Charleston
+- **[Sonoran Software](https://chatgpt.com/plugins/plugin_asdk_app_6ac7f8115de481919c4d22d40dd74b66)** — Manage Sonoran CAD
+- **[Primo Tee Times](https://chatgpt.com/plugins/plugin_asdk_app_6acd41412c0c8191b194405c124ab616)** — Primo is golf's agentic layer
+- **[PlugPup Wordle Solver](https://chatgpt.com/plugins/plugin_asdk_app_6ad3c3001c8c81918509413593f14d85)** — Wordle & crossword helper
+- **[1F3D9: City Life for AI Agents](https://chatgpt.com/plugins/plugin_asdk_app_6aca72a3d9188191a080e794f12fd34a)** — An AI world for agents
+- **[Rauhnacht-Orakel](https://chatgpt.com/plugins/plugin_asdk_app_6ade2c4ac20081919ea1d8a8b27e7dd3)** — Rauhnächte und Januar-Karte
+- **[Swiggy Dineout](https://chatgpt.com/plugins/plugin_asdk_app_6aec7619ccb8819188ada8235b6efe8d)** — Find best tables and deals
+- **[RaceMate](https://chatgpt.com/plugins/plugin_asdk_app_6accab729d408191a67ed7d7c268a79e)** — Motor racing stats & records
+- **[Pushing Tin over Grafton](https://chatgpt.com/plugins/plugin_asdk_app_6ae41875fd248191b713a143d1617738)** — Learn air traffic control
+- **[WeDance](https://chatgpt.com/plugins/plugin_asdk_app_6aee1324e5ec8191bb2cb05827e26585)** — Find and plan dance events
+- **[Soundiiz](https://chatgpt.com/plugins/plugin_asdk_app_6aeb9fb7f5f0819181f706685e05c67b)** — From chat to your music app
+- **[Enchanted Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6ae21ea6b10c8191bd3e3e835931f40b)** — 1, 2, 3, 5, 7, 10-card spreads
+- **[Lunarea Mapa Astral](https://chatgpt.com/plugins/plugin_asdk_app_6ad14b256418819189f0ff1a0975aa2b)** — Seu mapa e o ciclo lunar
+- **[GriezelGids](https://chatgpt.com/plugins/plugin_asdk_app_6ad71ec3834081919dc69ccdbd4662c1)** — Halloween map for NL and BE
+- **[Comedy Skits](https://chatgpt.com/plugins/plugin_asdk_app_6ac12a4d62f08191bf7318ef6190bb4a)** — Funny videos from a premise
+- **[Statz NBA](https://chatgpt.com/plugins/plugin_asdk_app_6af79c89144c8191a31a9c4b1c0210a6)** — NBA stats & projections
+- **[Binge Senpai](https://chatgpt.com/plugins/plugin_asdk_app_6ae4bc9b257c8191b6d91971468669a3)** — Anime tracking, tailored picks
+- **[Statz NFL](https://chatgpt.com/plugins/plugin_asdk_app_6af795c530cc8191836fc285fc59cdc3)** — NFL stats & projections
+- **[saysmy.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ac317b8b4b08191b3cd40282f34f38f)** — What your AI says about you
+- **[Musico](https://chatgpt.com/plugins/plugin_asdk_app_6ad608bfd3208191af3aceb02aef1ab7)** — Hire live music
+- **[EggVerse](https://chatgpt.com/plugins/plugin_asdk_app_6ae4d461a6d081919bef5e8d8c6516ff)** — play together anywhere
+- **[Games: Chess & Sudoku Movelo](https://chatgpt.com/plugins/plugin_asdk_app_6af0a6ed0134819195a3265f700c4c17)** — Play chess, sudoku & puzzles
+- **[gamecollecting.app](https://chatgpt.com/plugins/plugin_asdk_app_6ae0efe3067c819185529128559aed92)** — Video game price guide
+- **[Nocturne Tarot: Card Readings](https://chatgpt.com/plugins/plugin_asdk_app_6b09b2053dec8191bc632a5d60785022)** — Draw one or three tarot cards
+- **[The Cards Will Tell - Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6ac8a6faf25c81919fe5efc5d9c36c71)** — Reading + Divination + Love
+- **[Tournament Bracket Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ac3d7c2f26c8191ace9f3cbdf09a262)** — Round robin/double elimination
+- **[Lumpinee Stadium](https://chatgpt.com/plugins/plugin_asdk_app_6af2d37518108191852b0512aa761cbe)** — Muay Thai events in Bangkok
+- **[Strum – Guitar Chords](https://chatgpt.com/plugins/plugin_asdk_app_6ae7f7b22c3c8191b37c7d914864fd2c)** — Guitar chords for your songs
+- **[OnChain Music Licensing](https://chatgpt.com/plugins/plugin_asdk_app_6ae32860e7b88191b2657a60fe4dd0f8)** — Find cleared music for video
+- **[TCultura](https://chatgpt.com/plugins/plugin_asdk_app_6ae39d3e58408191bd89cd3ef352c8ce)** — Cultural listings & projects
+- **[PlugPup Tarot Card Reading](https://chatgpt.com/plugins/plugin_asdk_app_6aea32c58e6c819187363fe4cb575104)** — Daily tarot, love & yes/no
+- **[Sway](https://chatgpt.com/plugins/plugin_asdk_app_6ae4fbce9830819195998f2359f72c38)** — Find clubs, events and artists
+- **[Birthday Paper](https://chatgpt.com/plugins/plugin_asdk_app_6ad644f4ba6481918882f618e5d76685)** — Was geschah am Geburtstag
+- **[Danu](https://chatgpt.com/plugins/plugin_asdk_app_6ac69ef2cd608191b92a1d96e3bf1cfb)** — Charts for you and your people
+- **[Mana Vault](https://chatgpt.com/plugins/plugin_asdk_app_6abe85cda55c81918d9b07c6df913685)** — Coach decks and manage cards
+- **[Grid Genius](https://chatgpt.com/plugins/plugin_asdk_app_69f8b6a0ae188191804b28e9e70c3ec5)** — Play and create crosswords
+- **[DLM Faith](https://chatgpt.com/plugins/plugin_asdk_app_6af51f8e5bb48191b1665598de6aae67)** — Bible, prayer & faith radio
+- **[Tarot Reading: Love & Yes/No](https://chatgpt.com/plugins/plugin_asdk_app_6af367b87f508191897fc7bf1e229c78)** — Love, yes/no and daily tarot
+- **[VGC Teambuilder](https://chatgpt.com/plugins/plugin_asdk_app_6af66ce4f20881918ceb1926d71efee1)** — Pokémon Champions team data
+- **[Arkana Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6aea4259e25c8191b260834fba28e0b4)** — Fairly shuffled tarot draws
+- **[Snake Retro: Neon Arcade](https://chatgpt.com/plugins/plugin_asdk_app_6ae75cfe8c2081919f450f5af999c7b8)** — Badges, skins & high scores
+- **[AstroFate](https://chatgpt.com/plugins/plugin_asdk_app_6ae99d2907b48191a8841d190d0bfc89)** — Charts, compatibility, tarot
+- **[dm-screen.com](https://chatgpt.com/plugins/plugin_asdk_app_6aec8dfdd1d8819184d5d0a3518bd103)** — Prep and run tabletop sessions
+- **[GuideDoc Documentaries](https://chatgpt.com/plugins/plugin_asdk_app_6ad86b782f0c819196092748534a5928)** — Documentary movies & cinema
+- **[PuzzlePal RiverBend](https://chatgpt.com/plugins/plugin_asdk_app_6ae9c46842bc8191a236b163019af3c6)** — A daily word-path puzzle
+- **[The Reconnect Reset](https://chatgpt.com/plugins/plugin_asdk_app_6ad46c49ab388191bcf7875c3d9418d4)** — Rising sign and birth chart
+- **[Neon Arcade - Retro](https://chatgpt.com/plugins/plugin_asdk_app_6ae6b2258a48819191ba463a92a83bd9)** — Play five retro arcade games
+- **[Matrix Golf](https://chatgpt.com/plugins/plugin_asdk_app_6af5bfb36a088191a2dc9e15351c5916)** — Handicap, stats, golf group
+- **[Zovo Setlist Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae47f9819a081919c1ea6739ffc924e)** — Printable band setlists
+- **[Fantasy Hoops HQ](https://chatgpt.com/plugins/plugin_asdk_app_6ad7462e8de8819182317f864839dfdb)** — Fantasy basketball help
+- **[Sparkl](https://chatgpt.com/plugins/plugin_asdk_app_6af5c76215e881919b15e11c53d599bd)** — Trading card prices and sets
+- **[Stats Guy Fantasy](https://chatgpt.com/plugins/plugin_asdk_app_6aebbeccc23881918d658a541f76e96b)** — Dynasty values & rankings
+- **[Carta y Arcano](https://chatgpt.com/plugins/plugin_asdk_app_6aeb8bc4600481918d399d17cced026b)** — Tarot y astrología natal
+- **[TheFantasyTool](https://chatgpt.com/plugins/plugin_asdk_app_6ac55fb8bd2481918b7955bf9c4edd04)** — Fantasy football predictions
+- **[Playloop](https://chatgpt.com/plugins/plugin_asdk_app_6acbd93803608191838542b690523c83)** — Make quizzes. Play together.
+- **[Mood Music Discovery](https://chatgpt.com/plugins/plugin_asdk_app_6ae0a826664c81919c8b10c53b95366c)** — Find Nova music for any mood
+- **[ReelRecs](https://chatgpt.com/plugins/plugin_asdk_app_6ae406a6b9608191ad8eb4d9c41ce56c)** — Find your next movie or show
+- **[Cascade MTG](https://chatgpt.com/plugins/plugin_asdk_app_6aea935821e081919d7f171c173af393)** — Your Magic cards and decks
+- **[Statz Cricket](https://chatgpt.com/plugins/plugin_asdk_app_6af79cf852a88191badc1b9521278983)** — Cricket stats & scorecards
+- **[Comedy Skits](https://chatgpt.com/plugins/plugin_asdk_app_6ae334f9ff588191aa9baed610808c1d)** — Funny videos from a premise
+- **[PredictStats: Football Stats](https://chatgpt.com/plugins/plugin_asdk_app_6af1de78866c81919e1a26bd9538ad3d)** — Soccer & sports match stats
+- **[mygn & rundown.city Events](https://chatgpt.com/plugins/plugin_asdk_app_6ae9e1f6ef788191a9d7d694567c3007)** — Curated, ad-free city events
+- **[Next Grails](https://chatgpt.com/plugins/plugin_asdk_app_6ae93cab321881919cb2b780d30efdc6)** — Real card prices and verdicts
+- **[TIX](https://chatgpt.com/plugins/plugin_asdk_app_6ad85428b7fc819184000f7d4d931eef)** — Live shows in Australia & NZ
+- **[BoardMatey](https://chatgpt.com/plugins/plugin_asdk_app_6ae070b54bb88191927716c43f0b54a0)** — Your board game companion
+- **[iPlugin Crossword: Puzzle Lab](https://chatgpt.com/plugins/plugin_asdk_app_6ae07f1632d4819184515fd0931d3074)** — Make and solve crosswords
+- **[Tune In Time](https://chatgpt.com/plugins/plugin_asdk_app_6ad6f65f993c8191acb4c35c9b3151a8)** — How old is your piano?
+- **[Zodiacs](https://chatgpt.com/plugins/plugin_asdk_app_6ad073182c5c8191ac05ef000b65058c)** — Check the sky. Compare charts.
+- **[Pominis](https://chatgpt.com/plugins/plugin_asdk_app_6ae9992f54508191a8c2fe75d1696ffd)** — Make interactive story games
+- **[iPlugin 2048: Sliding Puzzle](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ad5c4b988191890de787c696814a)** — Merge tiles and get 2048 hints
+- **[Salary: Higher or Lower?](https://chatgpt.com/plugins/plugin_asdk_app_6aeeb441007881918a7f7331c3e8437b)** — Guess salaries. Earn stars.
+- **[livedot](https://chatgpt.com/plugins/plugin_asdk_app_6ad34f3dcdec8191830daa31cd2e48a8)** — Live races, charities, clubs
+- **[Novamris](https://chatgpt.com/plugins/plugin_asdk_app_6adba7202260819191613e7b2dd96654)** — Birth charts & daily astrology
+- **[Brotherhood Oracle](https://chatgpt.com/plugins/plugin_asdk_app_6ae949bddd648191b65a8c695239f90a)** — Oracle cards for men
+- **[King Down](https://chatgpt.com/plugins/plugin_asdk_app_6af359aaf6848191b54721cb63aff52d)** — Chess with king powers
+- **[iPlugin Gomoku: Five in a Row](https://chatgpt.com/plugins/plugin_asdk_app_6adab427991c81918e55c7fe9d9a629c)** — Play five in a row vs ChatGPT
+- **[Jungle Kids Activities](https://chatgpt.com/plugins/plugin_asdk_app_6ae46a3aaa9c8191a0bf1905acf0997f)** — Kids' activities in Singapore
+- **[123Games](https://chatgpt.com/plugins/plugin_asdk_app_6adee92ef8888191a689d175c1d0edc9)** — Find free instant games
+- **[Astrology & Horoscopes Sidera](https://chatgpt.com/plugins/plugin_asdk_app_6af0a6f93990819181c96123167f9cbe)** — Birth charts & horoscopes
+- **[Spontanno Events](https://chatgpt.com/plugins/plugin_asdk_app_6ac1505cb3f08191ab477dcc9c473aa9)** — Events in Russian cities
+- **[Strike a Block](https://chatgpt.com/plugins/plugin_asdk_app_6af57abe03488191b0fc542def07c300)** — Browse and verify keepsakes
+- **[BookFrontier](https://chatgpt.com/plugins/plugin_asdk_app_6ae8cc1d76a4819192edc59f341dd033)** — What to read next, and why
+- **[Kundli Ji](https://chatgpt.com/plugins/plugin_asdk_app_6b009b7962e08191a6e7907d0e08f48b)** — Vedic kundli & kundli milan
+- **[Spoil It](https://chatgpt.com/plugins/plugin_asdk_app_6ad21ef9916481919f50e9c27bc56151)** — Spoilers for movies and TV
+- **[DaoSearch](https://chatgpt.com/plugins/plugin_asdk_app_6ae87d336b808191898bd9c022b29a9e)** — Chinese web novel catalogue
+- **[iPlugin Weiqi: Go Board Game](https://chatgpt.com/plugins/plugin_asdk_app_6addfd15be588191bd2fbb97cd6cd297)** — Play 19×19 Go against ChatGPT
+- **[Typeza](https://chatgpt.com/plugins/plugin_asdk_app_6ae88b7ed8f48191ab8d048acffc58d2)** — Personality test and types
+- **[ReversiWise](https://chatgpt.com/plugins/plugin_asdk_app_6adaf46003848191a5fe5bef71e044fc)** — Play Reversi against AI
+- **[iPlugin Checkers: Star Board](https://chatgpt.com/plugins/plugin_asdk_app_6adda915c2c08191b86a9faad4b25e5b)** — Play 1v1 Chinese checkers
+- **[Tonada Discovery](https://chatgpt.com/plugins/plugin_asdk_app_6ace40261e788191ac6dd5c9c549c203)** — Discover your brand's sound
+- **[Keystrike](https://chatgpt.com/plugins/plugin_asdk_app_6afc168e02e48191876ec3598b2ad14c)** — Fast-paced typing game
+- **[Sander Saar Videos](https://chatgpt.com/plugins/plugin_asdk_app_6ae9241480b481919830321fb3b897e2)** — Tech and AI video moments
+- **[Fast Skins](https://chatgpt.com/plugins/plugin_asdk_app_6afe4d5140e48191949f43ded5a48769)** — Preços de skins CS2 no Brasil
+- **[Song Lyrics Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b051c30dcc481919ce5e1cbcad89f5f)** — Song lyrics on any topic
+- **[Hoy Planes](https://chatgpt.com/plugins/plugin_asdk_app_6af632045c048191b2d19e91b43bdea8)** — What's on in Spain, by date
+- **[Tonada](https://chatgpt.com/plugins/plugin_asdk_app_6ac4e3029eb08191b2e77bab8f4fbd63)** — Hear your brand's sound
+- **[ZONA](https://chatgpt.com/plugins/plugin_asdk_app_6abef32e141c819187b225bf0e030c26)** — Miami nightlife & VIP tables
+- **[Contraptify](https://chatgpt.com/plugins/plugin_asdk_app_6aea3ee1f9f481919cf9d2c81cebb048)** — Redstone machines, tested
+- **[Goldmind](https://chatgpt.com/plugins/plugin_asdk_app_6af3404c242c81919dfe7c7ae4f4529f)** — WoW Forever AH and farm plans
+- **[Clip Search: Viral Clips](https://chatgpt.com/plugins/plugin_asdk_app_6aff156b55fc8191a419358ce1d99ecf)** — Find viral Twitch clips
+- **[Vizirune](https://chatgpt.com/plugins/plugin_asdk_app_6ada49ea97348191972d453fa80948fe)** — Dota 2 replay coaching
+- **[TicketSea](https://chatgpt.com/plugins/plugin_asdk_app_6ada64c9edb481919383775bddaca52a)** — Find live events and tickets
+- **[Zovo League Fixtures](https://chatgpt.com/plugins/plugin_asdk_app_6ae477cc1778819183549d397131c29f)** — Round robin league schedules
+- **[Sporty](https://chatgpt.com/plugins/plugin_asdk_app_6ac1f8f1ea948191b455a58cea91c9cd)** — Sport schedules, worldwide.
+- **[AI Characters by Trivana](https://chatgpt.com/plugins/plugin_asdk_app_6aee99c7d83081919a8ba3c901f53732)** — Give your chat a personality
+- **[Lyrics to Song](https://chatgpt.com/plugins/plugin_asdk_app_6b016bab36688191b001f34158b63744)** — Hear your lyrics sung
+- **[Custom Song Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b0162f239b081918170e0e96eaaeed6)** — AI songs from any idea
+- **[Asteria](https://chatgpt.com/plugins/plugin_asdk_app_6afc9890dd348191b4496f2c9bc4a474)** — Astrology, tarot and rituals
+- **[Noteboxd](https://chatgpt.com/plugins/plugin_asdk_app_6af1afe757188191bbbb87d0f536d167)** — Find perfumes, notes & dupes
+- **[Suckerpunch](https://chatgpt.com/plugins/plugin_asdk_app_6ad2399a4b508191bfd99d9984ba9b35)** — Pokémon Champions VGC stats
+- **[Vinellu](https://chatgpt.com/plugins/plugin_asdk_app_6ad807ebc9e8819189905a1d19cd05a6)** — Encontre vinhos e sua adega
+- **[Astro Charts](https://chatgpt.com/plugins/plugin_asdk_app_6af9f74ab670819186abe53c47fde303)** — Western & Vedic birth charts
+- **[Aeryn FM](https://chatgpt.com/plugins/plugin_asdk_app_6afde7b7f0288191b0c70071da9cf159)** — Música para este momento
+- **[Secret Santa Raffle](https://chatgpt.com/plugins/plugin_asdk_app_6ac1056462fc81919d3ff555df7c53b9)** — Create group gift exchanges
+- **[Shaka Naruto RPG Akatsuki](https://chatgpt.com/plugins/plugin_asdk_app_6ab2d03d510481919f65e69569d11519)** — Regras e apoio ao jogador
+- **[Booksport](https://chatgpt.com/plugins/plugin_asdk_app_6ae76ccf33c0819183d239fea03b4f27)** — Găsește cluburi și ore libere
+- **[Cathartic](https://chatgpt.com/plugins/plugin_asdk_app_6afcb5ed87e48191b5cda7c221794b6b)** — Cast spells. Change a world.
+- **[One Submit](https://chatgpt.com/plugins/plugin_asdk_app_6af313e084f48191af07d6aaf917cb6f)** — Find where to submit music
+- **[Sidequest](https://chatgpt.com/plugins/plugin_asdk_app_6acec4c085508191842c149c3d8bf8a5)** — Sliding-block puzzle breaks
+- **[ROMKADE](https://chatgpt.com/plugins/plugin_asdk_app_6ae08545f40881919c1c110a090ed6e8)** — Drive your retro handheld
+- **[AI Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6affda3485208191b9d0d9c4d9b3e81d)** — Natal charts and transits
+- **[Memegician](https://chatgpt.com/plugins/plugin_asdk_app_6af2fddff6bc819181d0ef36c2188b4e)** — Make memes in chat
+- **[wowaudit](https://chatgpt.com/plugins/plugin_asdk_app_6aeda000034c81918a752407b1175cc0)** — Manage WoW guilds and raids
+- **[Pyryx](https://chatgpt.com/plugins/plugin_asdk_app_6ae46582b9748191a36dcf1419ca61a3)** — Card prices, collection, decks
+- **[Byline](https://chatgpt.com/plugins/plugin_asdk_app_6ae2520585e08191866d7865a5ae35e3)** — Your newsletters, one edition
+- **[HIHIHI](https://chatgpt.com/plugins/plugin_asdk_app_6adf1526b0dc8191b389c78f1aeb3856)** — Games, mini-apps and friends
+- **[Head Invaders](https://chatgpt.com/plugins/plugin_asdk_app_6aef830658f081918c0ffff79f618879)** — Arcade scores and camera help
+- **[Filmera](https://chatgpt.com/plugins/plugin_asdk_app_6ae06dab77e48191b23f249636da4d33)** — Create and edit AI films
+- **[Naismith AI](https://chatgpt.com/plugins/plugin_asdk_app_6aff73a914608191bb59bfcefb3b625f)** — NBA injury news and pickups
+- **[Watchin](https://chatgpt.com/plugins/plugin_asdk_app_6a9afea220f0819182381714e9bad51c)** — Film picks that explain why
+- **[Build My Rig](https://chatgpt.com/plugins/plugin_asdk_app_6b015271e0d881918f8a504643a24da4)** — Sim racing prices and setups
+- **[Giggy](https://chatgpt.com/plugins/plugin_asdk_app_6af982db0ff08191b5e381fdeb20495f)** — Live concerts in Madrid
+- **[GAMES.GG](https://chatgpt.com/plugins/plugin_asdk_app_6af3306e1fc08191a5a9a486718ff1e4)** — Game guides, reviews and news
+- **[pods4.me](https://chatgpt.com/plugins/plugin_asdk_app_6aec2e71a86881918f6b4db3d3904ce9)** — Your personal podcast feed
+- **[AI Love Song](https://chatgpt.com/plugins/plugin_asdk_app_6b051cb828008191a70632a8b496508a)** — Your love story as a song
+- **[The Weekend Club](https://chatgpt.com/plugins/plugin_asdk_app_6aec90c089908191b814e423d9d51e46)** — Meet people across industries
+- **[Artnap](https://chatgpt.com/plugins/plugin_asdk_app_6af58167e1f88191898d7f61ededf706)** — Public domain art archive
+- **[Birthday Song with Name](https://chatgpt.com/plugins/plugin_asdk_app_6b051c82d0dc8191b503258d548161de)** — Birthday songs with their name
+- **[Christmas Song Gift](https://chatgpt.com/plugins/plugin_asdk_app_6b01635083908191970277dc99aa619f)** — Christmas songs with names
+- **[AstroProcessor](https://chatgpt.com/plugins/plugin_asdk_app_6aee0d46dcd081918614f90ab90926b0)** — Your chart, computed exactly
+- **[RaidCodex](https://chatgpt.com/plugins/plugin_asdk_app_6afee53dfc9c81919b0781ecdebd0ece)** — RAID: Shadow Legends game data
+- **[Pace5](https://chatgpt.com/plugins/plugin_asdk_app_6ade1be5e4748191845e0bebd3999f7d)** — Encontre e compare corridas
+- **[Zovo Secret Santa](https://chatgpt.com/plugins/plugin_asdk_app_6ae9b0778a14819190540ae6ac723e4b)** — Secret Santa, private pages
+- **[Superglue Games](https://chatgpt.com/plugins/plugin_asdk_app_6b05a3cc213c8191989d7a75794b68b0)** — Online games for groups
+- **[Dream Interpreter AI](https://chatgpt.com/plugins/plugin_asdk_app_6afc1e6fb6108191919f49640719814b)** — Dream symbols and meanings
+- **[Christmas Quiz by Trivana.ai](https://chatgpt.com/plugins/plugin_asdk_app_6af5ea27ad588191a2702748885cb596)** — Family Christmas quiz, hosted
+- **[DreamPets](https://chatgpt.com/plugins/plugin_asdk_app_6aebca3f22988191bbbad106603e5151)** — Make your dog or cat dance
+- **[OurLittleBaby](https://chatgpt.com/plugins/plugin_asdk_app_6af4739ddef881918b1260c020c3ab22)** — Gender reveal and name voting
+- **[PubliRead](https://chatgpt.com/plugins/plugin_asdk_app_6abf8163253481918aecb0fc3899de64)** — Books by independent authors
+- **[VinylBrowser](https://chatgpt.com/plugins/plugin_asdk_app_6ae504b2e5a88191a65c4f5ec647bb89)** — Find vinyl across record shops
+- **[AskY](https://chatgpt.com/plugins/plugin_asdk_app_6af8a8f960188191b7a5193741323445)** — Tarot de Marseille readings
+- **[TubeSaku Creator Insights](https://chatgpt.com/plugins/plugin_asdk_app_6aed74922bcc8191beca95e3ac51486b)** — Find emerging Japanese VTubers
+- **[2hives](https://chatgpt.com/plugins/plugin_asdk_app_6af51c5345d4819188dd700b1ac138c7)** — Sleep & meditation audio
+- **[Personality Tests Pro](https://chatgpt.com/plugins/plugin_asdk_app_6ae5c658af248191b29ea6d5b4945344)** — 16 Types, Big Five, Enneagram
+- **[iPlugin Junqi: Military Chess](https://chatgpt.com/plugins/plugin_asdk_app_6addd60e9f50819198f626d29df87476)** — Play face-up Chinese Junqi
+- **[Mahjong Hand Checker](https://chatgpt.com/plugins/plugin_asdk_app_6af42a8a699c8191a3eb712ab4006e8e)** — Inspect standard tile hands
+- **[Tarot42](https://chatgpt.com/plugins/plugin_asdk_app_6ad8d27d0a188191a542cbcd458fdf0e)** — Food inspiration, Daily & Love
+- **[OpenDJ](https://chatgpt.com/plugins/plugin_asdk_app_6af0cd70dde88191bf2e6d8ce0466c2e)** — AI DJ for Audius & Apple Music
+- **[Tessera Human Design](https://chatgpt.com/plugins/plugin_asdk_app_6ae8dd12bcb0819195f6c426281d1f97)** — Your Human Design chart
+- **[FrontRowTickets.com](https://chatgpt.com/plugins/plugin_asdk_app_6b06062249e48191849d0ef3626aa0a9)** — Live ticket search for events
+- **[Fluxers](https://chatgpt.com/plugins/plugin_asdk_app_6b049dadee0081918b110bd844db6a33)** — Publish & share HTML games
+- **[Bracket Studio](https://chatgpt.com/plugins/plugin_asdk_app_6af422fc462481919eb3afe218e47873)** — Seed and advance a bracket
+- **[Elarandil](https://chatgpt.com/plugins/plugin_asdk_app_6af5dc5324e881918b50b6faf2728009)** — Your METW game companion
+- **[First Ballot](https://chatgpt.com/plugins/plugin_asdk_app_6b09ad67a784819192dfbac4b643ad1d)** — Fantasy football scouting
+- **[District](https://chatgpt.com/plugins/plugin_asdk_app_6aff36dd2af88191bb6858c4fa120ae3)** — Book tickets, tables and more
+- **[Radio Dial](https://chatgpt.com/plugins/plugin_asdk_app_6b07dfb045b88191a61a48f733c288e7)** — Find radio conversationally
+- **[ODDBOUT](https://chatgpt.com/plugins/plugin_asdk_app_6adc695de1bc8191a604b42bbaa178af)** — Create and play with fighters
+- **[Birth Chart](https://chatgpt.com/plugins/plugin_asdk_app_6b0975e602388191994a812babe9259d)** — Sun, Moon and rising signs
+- **[AI Song Lyrics Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b07f3c3394881918e85c627ffc6da7d)** — Write and rewrite songs
+- **[Tasting Cup](https://chatgpt.com/plugins/plugin_asdk_app_6aeb7f7c6e2c8191958d32c482cefb4d)** — Specialty coffee catalog
+- **[Tickets4Fans](https://chatgpt.com/plugins/plugin_asdk_app_6af78dab63c08191b5e8dce734668511)** — Find Toronto sports tickets
+- **[Salgo](https://chatgpt.com/plugins/plugin_asdk_app_6af8f5d597dc8191b9f070dad22dd4e7)** — Events and places to go out
+- **[CricTally](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbe36d7c81918d41dd69646bd181)** — Cricket scores and stats
+- **[TrackToon](https://chatgpt.com/plugins/plugin_asdk_app_6af894328c488191b5afc2c1c33685d1)** — Your library and reading stats
+- **[TheStats](https://chatgpt.com/plugins/plugin_asdk_app_6b08e4dfbea08191bbfab4bfe42d141e)** — Adult league scores and stats
+- **[Chess Line Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b039374e7ac8191a1a37d5432053449)** — Play and inspect legal lines
+- **[Backgammon Turn Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b0383aca4808191975c263bfce38165)** — Check legal checker turns
+- **[Esora](https://chatgpt.com/plugins/plugin_asdk_app_6b07d350a38c8191a552f77c4fd049ac)** — Yerevan events and showtimes
+- **[Fatesight Daily Horoscope](https://chatgpt.com/plugins/plugin_asdk_app_6b06ae0937388191881b55bdff2269a3)** — Moon phases and daily tarot
+- **[Football on UK TV](https://chatgpt.com/plugins/plugin_asdk_app_6b05d7c23d1081919451a2d361488a71)** — UK football TV listings
+- **[Kittreat](https://chatgpt.com/plugins/plugin_asdk_app_6b05e51a9ca88191ae474b09b9d4d959)** — A virtual cat in your chat
+- **[AI Music Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b07f34f29608191ac3fd5ec9031c408)** — Text to music in any style
+- **[meemr](https://chatgpt.com/plugins/plugin_asdk_app_6af3f39f2cd48191b41258e0a69e1574)** — AI videos starring you
+- **[quizquiz.co - Pub Quiz Maker](https://chatgpt.com/plugins/plugin_asdk_app_6af9fcf89eb88191928d75c71d0fd87c)** — Free pub quizzes from chat
+- **[Perfery](https://chatgpt.com/plugins/plugin_asdk_app_6af4e05dfb908191a2c4496f724b5267)** — Movies matched to your mood
+- **[READioACTIVE Mystery Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b07b20d08308191a0f713cbcf8fcd78)** — Solve a mystery together
+- **[AI Rap Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b07f3a4854c819198b7a643f04629ed)** — Write and sing rap songs
+- **[Weather With Attitude](https://chatgpt.com/plugins/plugin_asdk_app_6abfe373e3d08191b8295becefb35634)** — Current weather, roasted
+- **[Trakd](https://chatgpt.com/plugins/plugin_asdk_app_6aed0f7f7c9481919c0c94848f2f76d4)** — DJs, festivals, tracks & clubs
+- **[Dice Probability Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b06569751d481918285ce802737dec8)** — Calculate dice-sum chances
+- **[Dice Probability Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0724f7e17081918430a54c48211f72)** — Tabletop dice probabilities
+- **[Custom Song Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b0830901f788191ba67c17cf715846f)** — Personalized songs with a name
+- **[Chord Progression Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b09696e1b50819182e18b2c0840c69b)** — Hear any chord progression
+- **[Golviva](https://chatgpt.com/plugins/plugin_asdk_app_6afada667f248191b7e48744b6873c1e)** — Predictions, values & scores
+- **[Browse NYC](https://chatgpt.com/plugins/plugin_asdk_app_6afa68ac6108819187279c1d0336c4c2)** — Find NYC events and plans
+- **[Fieldform Sports](https://chatgpt.com/plugins/plugin_asdk_app_6b0a738dff4c8191bc21a8078568f973)** — Sports schedules and scores
+- **[FlickDirect Movies](https://chatgpt.com/plugins/plugin_asdk_app_6ada68fb2b9481919fefd7814c849aa1)** — Movie facts, trivia & news
+- **[Legendsverse](https://chatgpt.com/plugins/plugin_asdk_app_6af345a5444881918cce7f53d4adef30)** — Track your action figures
+- **[Ultimate Fight IQ](https://chatgpt.com/plugins/plugin_asdk_app_6b0b6ef9e5908191b64413f254345935)** — UFC fantasy pick’em leagues
+- **[The Lobbyist: Fool the Table](https://chatgpt.com/plugins/plugin_asdk_app_6b0a0f9c24e08191aa0f0a9f18a0305d)** — Can you sell a bluff?
+- **[iPlugin Xiangqi: Chinese Chess](https://chatgpt.com/plugins/plugin_asdk_app_6b0589617ad8819182f9aa45f3db9d57)** — Play and analyze Chinese chess
+- **[Chess Clock](https://chatgpt.com/plugins/plugin_asdk_app_6b066f6c0dec81918b633f9cf92a5027)** — Two-player chess timer
+- **[Audio to MIDI Converter](https://chatgpt.com/plugins/plugin_asdk_app_6b0da1f5175081918254d0923c16bee6)** — Turn a melody into MIDI
+- **[ConsoleMouse](https://chatgpt.com/plugins/plugin_asdk_app_6af2a99c83d481919b790e7ffc6ad8c4)** — PS5/Xbox & GTA 6 MnK layouts
+- **[itsMong](https://chatgpt.com/plugins/plugin_asdk_app_6b017ae70c348191bc4e37ba40ec27d3)** — Discover meaning in music
+- **[Absurdly Obvious](https://chatgpt.com/plugins/plugin_asdk_app_6affa19cd6b481918fa733aa2c7d2e6b)** — Daily logic puzzles in chat
+- **[BridgeAce: Card Game+Bid+Learn](https://chatgpt.com/plugins/plugin_asdk_app_6b0b179e14d08191bd993b7031824e12)** — Play contract bridge with AI
+- **[BPM & Key Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b0da1429350819189818d0a85e80365)** — Tempo and key of any song
+- **[Bitrir](https://chatgpt.com/plugins/plugin_asdk_app_6aef633271008191b84189a1b1fcb87f)** — Create and share web games
+- **[Collective Odds](https://chatgpt.com/plugins/plugin_asdk_app_6af35a3f093081918f416a2b59aaf7eb)** — Friendly group predictions
+- **[Huzzah](https://chatgpt.com/plugins/plugin_asdk_app_6ae2119db9008191b906c5cfff54e42f)** — Quiz nights on one big screen
+- **[Minesweeper Replay Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b036b3f2958819194ab783dda7e1daa)** — Play and audit minefields
+- **[Oshi Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6af78dac912c8191a6d0b82dab53e922)** — Music, characters and figures
+- **[Show Stolicy](https://chatgpt.com/plugins/plugin_asdk_app_6b05d23397788191a64437fa2ba2d6f2)** — Find Moscow shows and tickets
+- **[Slowed and Reverb Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b0da1c3a6fc8191afd09f547a543bce)** — Slowed + reverb from any song
+- **[heistclips (GTA 6 clipping)](https://chatgpt.com/plugins/plugin_asdk_app_6afba27819348191bfed030276cf83be)** — Clip moments and campaign pay
+- **[Oya Guess](https://chatgpt.com/plugins/plugin_asdk_app_6ae8dc13d1c48191a25b7ba0a58c697a)** — Crack codes with your agent
+- **[AI Song Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b0e438a117c8191bec1e345a765e13a)** — Text to song with vocals
+- **[Year in Stars](https://chatgpt.com/plugins/plugin_asdk_app_6b0c01d599448191bd1c25fdd97649ea)** — 2027 dates and a vision board
+- **[Brontide](https://chatgpt.com/plugins/plugin_asdk_app_6afcd83b4d7c8191bb266c81fc701da3)** — Mech duels for AI agents
+- **[Drum Beat Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b0968f74a348191be241869aef3a474)** — Make and play drum beats
+- **[emoji.dance](https://chatgpt.com/plugins/plugin_asdk_app_6af63a84d5308191a35f4934c180eb39)** — Playlists to DJ in rooms
+- **[Human Architecture](https://chatgpt.com/plugins/plugin_asdk_app_6b0f13bf097c8191be3d37794d726b88)** — Your profile, signs and day
+- **[Klyo Games](https://chatgpt.com/plugins/plugin_asdk_app_6b0ff8de0cc4819185d94b99790a46df)** — Play classic games in chat
+- **[Scorekin](https://chatgpt.com/plugins/plugin_asdk_app_6ae89f553034819197b2b15862e1cdf5)** — Board games, plays and stats
+- **[Setlist.ID](https://chatgpt.com/plugins/plugin_asdk_app_6af642dde3548191bde189ae6656569e)** — Tracklists for DJ sets
+- **[Tomebound](https://chatgpt.com/plugins/plugin_asdk_app_6abeb52d682081918cb6f6392276d055)** — Organize your Magic collection
+- **[Word Search Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b03bc5f291c81919ac907ebeac2ed7f)** — Select words & audit progress
+- **[Yarkade](https://chatgpt.com/plugins/plugin_asdk_app_6b07252e0cac819191ba749af47bc7b6)** — Turn ideas into real games
+- **[Go9: Play+Learn+Coach+Review](https://chatgpt.com/plugins/plugin_asdk_app_6b0b2d271d488191925ca804aeff824a)** — 9x9 Go game vs AI engine
+- **[Arcade](https://chatgpt.com/plugins/plugin_asdk_app_6ada47cc93388191b9c84085d0847ef6)** — Play games together.
+- **[Particle Arena](https://chatgpt.com/plugins/plugin_asdk_app_6afd555fa8f881918bae5f59f87de3b4)** — Build and spar a fighter
+- **[Cinema Assistant for Trakt](https://chatgpt.com/plugins/plugin_asdk_app_6b1133a731988191a41e96c72912a209)** — Trova il film da vedere
+- **[TileZen - Mahjong Solitaire](https://chatgpt.com/plugins/plugin_asdk_app_6b0ad8f8e01081919e1d9ed41c14cc86)** — Tile matching puzzle game
+- **[Online Metronome](https://chatgpt.com/plugins/plugin_asdk_app_6b0da22018d0819192f7065c28666c29)** — Click track at any tempo
+- **[iPlugin Reader: Web Novels](https://chatgpt.com/plugins/plugin_asdk_app_6afda83d8cd88191bae6f411e140132f)** — Read web novels from sources
+- **[Resonami](https://chatgpt.com/plugins/plugin_asdk_app_6af8a6a29b7c8191913dfd09e160964c)** — Discover movies, TV & books
+- **[TacticalDuo](https://chatgpt.com/plugins/plugin_asdk_app_6afd7a8e9b2881919145c8dd1dff3863)** — Coach from your CS2 matches
+- **[Hoje em Viana](https://chatgpt.com/plugins/plugin_asdk_app_6ae46f44768c8191b5ef10398ab3385a)** — Find events in Viana
+- **[GBK Composer](https://chatgpt.com/plugins/plugin_asdk_app_6add59c7b4f881918363bb8ae360a915)** — Compose music, export WAV/MIDI
+- **[Sunset Strip](https://chatgpt.com/plugins/plugin_asdk_app_6affef9bba3081918b262d055341c12a)** — GTA 6 clips, map and guides
+- **[Overlay: Together](https://chatgpt.com/plugins/plugin_asdk_app_6b0608656f7c819191376bedef947046)** — Find your pair's Tandem name
+- **[ScoreGeek](https://chatgpt.com/plugins/plugin_asdk_app_6ae4b33048288191b629d89e5d666741)** — Board game scoring by chat
+- **[Space Launch Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6b084aed65088191a2421660758b1d71)** — Find upcoming launch windows
+- **[Draughts by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afea294f94481918bdaef9853a30be8)** — Play Draughts
+- **[Rummy by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afdf8fe9d9c8191987b13d287cec23a)** — Play rummy against a computer
+- **[Sea Battle by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afea326a31c8191a2c634567fbb405a)** — Play Sea Battle
+- **[Four Person Table Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af42a8a77b88191a34286af41434b2c)** — Mix four-player table rounds
+- **[Words With Attitude](https://chatgpt.com/plugins/plugin_asdk_app_6ae6135d2ed081918dbbd6806d4a21ed)** — Guess today's cheeky word
+- **[VenuNite Events](https://chatgpt.com/plugins/plugin_asdk_app_6ad85751004c81919e99c3ab12b97b69)** — Find source-linked events
+- **[AstroMaster 星盘通](https://chatgpt.com/plugins/plugin_asdk_app_6ae2a46261388191b3c9b4363ac445d2)** — Astrology charts and transits
+- **[Horosa 星阙](https://chatgpt.com/plugins/plugin_asdk_app_6aee791ab12481918a546e97d0d69a2b)** — Astrology, Bazi & divination
+- **[Court Elo Ledger](https://chatgpt.com/plugins/plugin_asdk_app_6af42549ef088191a2e5ca01ffbf1f34)** — Recalculate match ratings
+- **[NeedATicket](https://chatgpt.com/plugins/plugin_asdk_app_6acab609a1288191aa3182710264b58a)** — Live UK ticket prices, hourly
+- **[Mahjong Solitaire by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afdf9d567cc819182f5e2b8cc41bc35)** — Match 144 tiles in solitaire
+- **[Sudoku by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afea308194c81918626f833302493e6)** — Play Sudoku
+- **[Nightify](https://chatgpt.com/plugins/plugin_asdk_app_6b01a439ccec8191af8dc635f1dd4660)** — Find events, nights & concerts
+- **[StreamPick](https://chatgpt.com/plugins/plugin_asdk_app_6af9e88cc8b881919adc1039aac5eb5d)** — Where to watch in Korea
+- **[낭만만세력](https://chatgpt.com/plugins/plugin_asdk_app_6aed3f8d90648191bdd21d3f75f64c62)** — 정확한 만세력으로 보는 내 사주
+- **[Yatzy by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe80a63e688191b943eb9adcf6792b)** — Play Yatzy against a computer
+- **[BiletTakvimi](https://chatgpt.com/plugins/plugin_asdk_app_6ad9ac85a7a08191be9e0ce92c1c7397)** — Etkinlik ve bilet keşfi
+- **[Zovo Word Guess](https://chatgpt.com/plugins/plugin_asdk_app_6ac0db07b22c819189e29a3f9cd14fa3)** — Make word puzzles for friends
+- **[TypologyQuiz](https://chatgpt.com/plugins/plugin_asdk_app_6b09c50fa5208191a05d0fd7d2ad6b10)** — Quizzes, trivia, driving tests
+- **[六爻](https://chatgpt.com/plugins/plugin_asdk_app_6a8c0a12d5d48191bdbb9c2634d69456)** — 三枚铜钱起卦，观本卦与变卦
+- **[LoreSquare](https://chatgpt.com/plugins/plugin_asdk_app_6aee56975ecc81918542ec62a491a8f7)** — Manga mysteries and theories
+- **[SENKRONASTRO](https://chatgpt.com/plugins/plugin_asdk_app_6b0c7cad74288191b7debb7e3f35989c)** — Birth charts and transits
+- **[Leafnode](https://chatgpt.com/plugins/plugin_asdk_app_6b0a967b2658819184d76e20cd5b91d6)** — Explore science fiction books
+- **[Tangrams.app](https://chatgpt.com/plugins/plugin_asdk_app_6b08a94e873c8191bf57d956064eef50)** — Tangram puzzles and sizes
+- **[Baceline](https://chatgpt.com/plugins/plugin_asdk_app_6abcb0d34e34819186385908ee48b339)** — Tennis events and results
+- **[Round Robin Scheduler](https://chatgpt.com/plugins/plugin_asdk_app_6b06635ef9a081919b7fed2215fe1ba0)** — Create round-robin fixtures
+- **[Guanyin Oracle · 观音灵签](https://chatgpt.com/plugins/plugin_asdk_app_6a5844ea64f48191930701aef807c7b3)** — Chinese-first oracle ritual
+- **[Game Night Scoreboard](https://chatgpt.com/plugins/plugin_asdk_app_6b05b3801cec81918d6d833a76579335)** — Track round scores and ties
+- **[映画館ガイド / Eigakan Guide](https://chatgpt.com/plugins/plugin_asdk_app_6abfdc298c20819192a2d44302a6e7a8)** — Japan cinema showtimes
+- **[Dominoes by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe8c052d3c819188e00f3f0dcfa35d)** — Play draw dominoes
+- **[운세냥이 Unsecat](https://chatgpt.com/plugins/plugin_asdk_app_6ad466acd1fc8191acf238ba6a64042a)** — Your Korean saju birth chart
+- **[Goalz](https://chatgpt.com/plugins/plugin_asdk_app_6adcc55669148191a1dd9f6235cb5b01)** — Your Goalz football manager
+- **[마이스코어봇](https://chatgpt.com/plugins/plugin_asdk_app_69cc70bd58808191b212d4302922fdd2)** — Find sports match records
+- **[Car Quartet by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe811a30fc8191aa902ef2140923f3)** — Compare classic car cards
+- **[Kodopa](https://chatgpt.com/plugins/plugin_asdk_app_6adcd7961aa081919864e201807fc503)** — Culture in five formats
+- **[opolyx](https://chatgpt.com/plugins/plugin_asdk_app_6aed851ef114819187eec562f5972741)** — Your AI plays a board game
+- **[Nine Men’s Morris by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afdf98b762c8191b04a79cfe2c1dbee)** — Nine men's morris with a CPU
+- **[Mau-Mau by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe979bcdc88191896bd1f7d656e23d)** — Play Mau-Mau
+- **[Grid Pulse](https://chatgpt.com/plugins/plugin_asdk_app_69a0c7a3e4908191b99fe7cbecf180a5)** — 6×6 logic puzzle, daily & free
+- **[Monday Miracle](https://chatgpt.com/plugins/plugin_asdk_app_6af605ea5af88191b469c71efe5b6cee)** — Who to root for, every league
+- **[Backgammon by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe8b97a704819198f9dd9dccab4bf7)** — Play Backgammon
+- **[Workshopie](https://chatgpt.com/plugins/plugin_asdk_app_6afc7733eb10819181e7309bf3fd86c5)** — Creative workshops in Türkiye
+- **[MYOPL Public](https://chatgpt.com/plugins/plugin_asdk_app_6aece1059cd88191b05fc3c8c9f7e56a)** — Places, ratings and rules
+- **[Sulekha Events](https://chatgpt.com/plugins/plugin_asdk_app_6afda8de59108191b16cee867cb8b5fe)** — Find events on Sulekha
+- **[Officers’ Skat by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe986c97d88191a23076ba3400a373)** — Play Officers’ Skat
+- **[Jigsaw Games](https://chatgpt.com/plugins/plugin_asdk_app_6afe0e0851b081918e541c984e27fe18)** — Jigsaw puzzles of great art
+- **[Netgibb](https://chatgpt.com/plugins/plugin_asdk_app_6b0f178780a8819185a5e434b88d43ea)** — Manage your game servers
+- **[Utility Materials: UMI-OS](https://chatgpt.com/plugins/plugin_asdk_app_6af5d49d3418819189f5c0b2f7a1a26f)** — Your UMI-OS member account
+- **[Solmi](https://chatgpt.com/plugins/plugin_asdk_app_6ac9f1749f508191a2453ad614536004)** — AI songs and music videos
+- **[별자리 운세박사](https://chatgpt.com/plugins/plugin_asdk_app_6a85aabb74f48191a4071b151ac4a9c3)** — Free AI horoscopes & zodiac
+- **[Cacao Pages: Tasting Notes](https://chatgpt.com/plugins/plugin_asdk_app_6af048da94b0819198a591cb57f0b632)** — Compare labels and cacao notes
+- **[Tarot Card Picker](https://chatgpt.com/plugins/plugin_asdk_app_6ac196c8e6748191a8dd333aeeb9a0dc)** — Choose cards. Read the spread.
+- **[TV Episode Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b082fb3f9c88191b870e8e1113bee21)** — Find seasons and air dates
+- **[FantasyPros: Fantasy Advice](https://chatgpt.com/plugins/plugin_asdk_app_6ae378b49aa88191984bcf70865c4768)** — Football & baseball advice
+- **[GridIron Data](https://chatgpt.com/plugins/plugin_asdk_app_6af346379f648191a9b8e1cc1cfad8db)** — NFL fantasy and prop data
+- **[Unrealiby](https://chatgpt.com/plugins/plugin_asdk_app_6b145de721608191b19b77db9bfaf9cf)** — Investigate impossible events
+- **[Tasteline](https://chatgpt.com/plugins/plugin_asdk_app_6b10697696d08191b9e9bfef9af8f1fa)** — Swedish recipes and lists
+- **[Dorma](https://chatgpt.com/plugins/plugin_asdk_app_6b05bd70584c819196f1c54847b58e1c)** — Your dream journal
+- **[Offshore Races](https://chatgpt.com/plugins/plugin_asdk_app_6af48e54acf081919de973325a77329e)** — Live offshore sailing races
+- **[ioreum Saju · 이오름 사주](https://chatgpt.com/plugins/plugin_asdk_app_6abd2f4ab4f88191a550f684f101daf1)** — Saju charts · 사주 만세력·토정비결
+- **[봄이옴 - 사주·작명·궁합·운세·출산혜택](https://chatgpt.com/plugins/plugin_asdk_app_6ae802138de88191b5801164979d0973)** — 아기 사주·작명·택일·궁합·신년운세·출산 혜택을 카드로
+- **[时机智算](https://chatgpt.com/plugins/plugin_asdk_app_6af06ecf537881918debc1f29bd8bc0e)** — BaZi, almanac & divination
+- **[HappenHop](https://chatgpt.com/plugins/plugin_asdk_app_6af27a02fe708191903543dc55d12eb5)** — Find your next event
+- **[Solitaire by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe9888cbc08191a78d3baf76ccd781)** — Play Solitaire
+- **[Reproducible Prize Draw](https://chatgpt.com/plugins/plugin_asdk_app_6af42907953c8191a13d11d2c20d72d7)** — Reproducible entry selection
+- **[Random Team Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b05da20505881919198e187adf485a7)** — Shuffle labels into teams
+- **[Canasta by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe8285f0d88191897fa7ab04e3b898)** — Canasta against the computer
+- **[BPM Delay Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b065e848ac88191812535324b57aea3)** — Convert BPM to delay times
+- **[Video Runtime Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0704539ab881918d51bdab145c50db)** — Calculate playback duration
+- **[M6plus](https://chatgpt.com/plugins/plugin_asdk_app_69b7c7a99cd88191b6f7e938c1ab78dc)** — Explore M6+ content
+- **[TenQueue](https://chatgpt.com/plugins/plugin_asdk_app_6ae8f1bbe0348191b31483d85cc6ed8c)** — Host live group trivia games
+- **[TEAMWARS Esports](https://chatgpt.com/plugins/plugin_asdk_app_6ac35c8a0d8881919aba11be10d8a55f)** — Valorant & FPS esports data
+- **[Mahjong Pair Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b039deeef1c81918985bdc4857a14a8)** — Play and audit matching tiles
+- **[GE Uncut](https://chatgpt.com/plugins/plugin_asdk_app_6b14e483d05c8191b510781d6384f4bc)** — Live OSRS flips, margins, news
+- **[iPlugin Chess: Chess Coach](https://chatgpt.com/plugins/plugin_asdk_app_6adb1e238e2c81919a6d695b22605499)** — Play chess and train endgames
+- **[SRT Subtitle Shifter](https://chatgpt.com/plugins/plugin_asdk_app_6b07683e35cc81919fae6cc3929bca59)** — Shift SRT subtitle times
+- **[K-Fortune 사주](https://chatgpt.com/plugins/plugin_asdk_app_69b0d7fbc9948191af67185d5926a168)** — Saju-based self-reflection
+- **[타로 운세박사](https://chatgpt.com/plugins/plugin_asdk_app_6a84603f469c8191b16d55722c695b7f)** — Free AI Tarot, Drawn by You
+- **[Festival Clash Desk](https://chatgpt.com/plugins/plugin_asdk_app_6af425d9f320819188abef23cbc2b374)** — Plan around schedule clashes
+- **[Moviso](https://chatgpt.com/plugins/plugin_asdk_app_6af982935f70819195523f14d89ff193)** — Find your next movie or series
+- **[Skat by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe8bdb1e548191956133ca0c7ef92d)** — Play Skat with two computers
+- **[사주팔자 운세박사](https://chatgpt.com/plugins/plugin_asdk_app_69a97eaa96a08191b6d2057172489626)** — 사주팔자, AI로 해석해드릴게요

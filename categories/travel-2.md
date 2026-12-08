@@ -1,0 +1,132 @@
+# Travel plugins for ChatGPT (1001–1124)
+
+1,124 plugins in the **Travel** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category) · Pages: [1](travel.md) · **2**
+
+- **[תכנון טיולים: מסלול טיול מפורט](https://chatgpt.com/plugins/plugin_asdk_app_6af26f70b7c88191872b48562f568690)** — מתכנן טיולים של כמה ימים
+- **[FloodAtlas England Alerts](https://chatgpt.com/plugins/plugin_asdk_app_6b11af1146708191a3776b03da778697)** — Check flood alerts for trips
+- **[JP Day Tours](https://chatgpt.com/plugins/plugin_asdk_app_6b0bac2af06881919f6b5030547900d1)** — Fuji, Hakone, Osaka & Kyoto
+- **[See Sight Tours](https://chatgpt.com/plugins/plugin_asdk_app_6b01aea7d2508191b55047d46eabca9a)** — Tours and trips, booked online
+- **[Hong Kong MTR Train Times](https://chatgpt.com/plugins/plugin_asdk_app_6b11ce83133c81919aba2f85fa7eea28)** — Find next MTR train times
+- **[PackRat](https://chatgpt.com/plugins/plugin_asdk_app_6a777414cb308191b809fc1b296614fa)** — Plan trips and pack smarter
+- **[PK Spot](https://chatgpt.com/plugins/plugin_asdk_app_6abe206633dc819199afe6ea9ee188de)** — Parkour spots, events & more
+- **[drivoo](https://chatgpt.com/plugins/plugin_asdk_app_6ae1104fa1f88191aa497a3575682f20)** — UAE chauffeurs and transfers
+- **[Navélia Yacht Charters](https://chatgpt.com/plugins/plugin_asdk_app_6af6775d200c8191a5bedc085ae07fab)** — Find and price a yacht charter
+- **[Top Pitch](https://chatgpt.com/plugins/plugin_asdk_app_6af895daf4208191bf8278bc76fc6451)** — Campsites and trip plans
+- **[Norway Transit Departures](https://chatgpt.com/plugins/plugin_asdk_app_6b1186f99efc8191b33d8bc1e660d19d)** — Norway station departures
+- **[ParkIndex Singapore HDB](https://chatgpt.com/plugins/plugin_asdk_app_6b11b33114408191ba00d661b6123a17)** — Check HDB car park spaces
+- **[US Border Wait Times](https://chatgpt.com/plugins/plugin_asdk_app_6b0f95b691388191b14b14fa0c0d21a9)** — Compare US-bound port waits
+- **[FREN](https://chatgpt.com/plugins/plugin_asdk_app_6b0f1c485d54819185831a7976ce9d2c)** — Coverage, places and routes
+- **[Garden Hotels](https://chatgpt.com/plugins/plugin_asdk_app_6b0819f985588191be17609b5563a62d)** — Hotel info and bookings
+- **[TourBox Experiências](https://chatgpt.com/plugins/plugin_asdk_app_6afa74408c588191b1712057290a5aac)** — Tours and activities by locals
+- **[Cartagena Trip Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af7de3911a08191afb7f25db8d42643)** — Day plans, islands & cruises
+- **[Ishigaki Ferries & Islands](https://chatgpt.com/plugins/plugin_asdk_app_6af0138fc89c8191a08ee5c5e73a0f22)** — Island hopping day planner
+- **[Galapagos Trip Planner](https://chatgpt.com/plugins/plugin_asdk_app_6aeff6495d248191894304dbbcc44a4b)** — Trip cost, ferries & wildlife
+- **[Tokyo Charter Bus](https://chatgpt.com/plugins/plugin_asdk_app_6aec85d278f08191b9f323e6b14a323a)** — Private buses in Japan
+- **[주차장 정보 제공 (주만사)](https://chatgpt.com/plugins/plugin_asdk_app_6ad6f9ee1b78819189fb5c0271748ac6)** — 한국 주차장 정보를 제공합니다.
+- **[Lost in Australia](https://chatgpt.com/plugins/plugin_asdk_app_6adb0168e82c819185d435b73a3adf7a)** — Australian tours, live dates
+- **[Portugal Hotel Register](https://chatgpt.com/plugins/plugin_asdk_app_6b12135559188191aa99b4f29e8250dd)** — Find registered Portugal stays
+- **[Toronto Bus & Streetcar Times](https://chatgpt.com/plugins/plugin_asdk_app_6b11ed30a684819183870fe5d0ce0d5b)** — Find TTC bus arrivals
+- **[World Heritage Site Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b11e1b1ec0081919bedb6117b8b18ef)** — Find UNESCO heritage sites
+- **[StepMap NYC Elevator Outages](https://chatgpt.com/plugins/plugin_asdk_app_6b11a24809548191a6cfe1211a65db20)** — Check NYC subway lift outages
+- **[HogentX Booking](https://chatgpt.com/plugins/plugin_asdk_app_6b0fc8c535c0819192e113ed74c6b0db)** — Find available hotel rooms
+- **[Machu Picchu Tickets](https://chatgpt.com/plugins/plugin_asdk_app_6b0be8e69810819199ab818e6b22b8e0)** — Live seats for all 10 routes
+- **[Public Holiday Compare](https://chatgpt.com/plugins/plugin_asdk_app_6b0830c4197881919e6ffe056ceceec4)** — Compare public holiday dates
+- **[찌올림 Jjiolim](https://chatgpt.com/plugins/plugin_asdk_app_6afbbcea996c8191824ce2eeca99076b)** — 민물낚시터 정보·낚시 지수·조황
+- **[Maine](https://chatgpt.com/plugins/plugin_asdk_app_6af9534c9cf0819184ad8b7d0ad5833a)** — Places, Events & More
+- **[Sorted Travel](https://chatgpt.com/plugins/plugin_asdk_app_6aef58531f6c8191b25bcff2b2cf4c84)** — Get international travel info
+- **[ATA Travel](https://chatgpt.com/plugins/plugin_asdk_app_6ac1e6f423988191836034ba34164acf)** — Find stays in Puerto Vallarta
+- **[Rentfidence Stays](https://chatgpt.com/plugins/plugin_asdk_app_6afd2a0afb348191936c35dfc0da528d)** — Find stays in Toronto & GTA
+- **[France Hotel Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b0f9d1870b48191839fb73162bd9068)** — Find officially rated hotels
+- **[VakayMood](https://chatgpt.com/plugins/plugin_asdk_app_6affe839fce8819180aa53ce54432adf)** — Timeshare rental stays
+- **[مخطط رحلات سفر: برنامج سياحي](https://chatgpt.com/plugins/plugin_asdk_app_6af271c93fec8191bdb6d0e5096a7c2b)** — تخطيط رحلة لعدة أيام يوما بيوم
+- **[Waymark](https://chatgpt.com/plugins/plugin_asdk_app_6ad745f7d65081919b23d20fa6eea00f)** — Plan long-distance walks
+- **[Odyssia Dubai](https://chatgpt.com/plugins/plugin_asdk_app_6afd4548244881918844e4c225092232)** — Private yachts in Dubai
+- **[ConetPass](https://chatgpt.com/plugins/plugin_asdk_app_6b043959054c8191bcae9375138ffd1b)** — Compare city transport passes
+- **[NYC Ferry Live Departures](https://chatgpt.com/plugins/plugin_asdk_app_6b11d95106288191895735acac6b6513)** — Find NYC ferry departures
+- **[SimplyGuest](https://chatgpt.com/plugins/plugin_asdk_app_6af43cc811308191a02dbfec3cef6c91)** — Find parking with SimplyGuest
+- **[StayIndex France Hotel Stars](https://chatgpt.com/plugins/plugin_asdk_app_6b11b5fa7b2881919f942f954199dff4)** — Verify French hotel stars
+- **[Paris Bike Share Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b0c724ce7dc81919db3bc72ac85aa33)** — Bikes and docks in Paris
+- **[Khau Gully](https://chatgpt.com/plugins/plugin_asdk_app_6af43d4923c08191a77b682c8b88db33)** — Curated global food trails
+- **[LogBook Buddy](https://chatgpt.com/plugins/plugin_asdk_app_6b098d92217481919fda5d181594be33)** — Your pilot logbook, connected
+- **[bookotil](https://chatgpt.com/plugins/plugin_asdk_app_6ae0953465548191a90861ea57cb020d)** — Book hotels in Algeria
+- **[Road Trip Fuel Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b072b95e1fc81919a6192872bd7b323)** — Estimate fuel and trip cost
+- **[Go2Boat](https://chatgpt.com/plugins/plugin_asdk_app_6afb3df629588191bdc392f57d6fff68)** — Boat & yacht rental
+- **[Yachting Planet](https://chatgpt.com/plugins/plugin_asdk_app_6aec54f736e48191a5fdfcc2b30eea3c)** — Find yachts and destinations
+- **[Путешествия: план поездки](https://chatgpt.com/plugins/plugin_asdk_app_6ae11806bacc8191bf548006c9d59523)** — Маршруты на несколько дней
+- **[SaySay](https://chatgpt.com/plugins/plugin_asdk_app_6aca24c65ecc8191b50f2247956b3353)** — Your personal place memories
+- **[K-Style Trip](https://chatgpt.com/plugins/plugin_asdk_app_6ad75dd57b6c8191bebf93dbedd618b3)** — K-pop concert nights in Korea
+- **[GdeNaPlaninu smeštaj](https://chatgpt.com/plugins/plugin_asdk_app_6abe85151c708191a081622cf72ff880)** — Find mountain accommodation
+- **[Yatelo eSIM](https://chatgpt.com/plugins/plugin_asdk_app_6b0b363c3600819184ff7f47dc2ac0d8)** — Find travel eSIMs worldwide
+- **[London Tourist Map](https://chatgpt.com/plugins/plugin_asdk_app_6ae24da1476c819198c138be6f5516b6)** — Plan London trips, check hours
+- **[Sargassum Check](https://chatgpt.com/plugins/plugin_asdk_app_6af6cde887108191a1ffe9d7bc8cc0eb)** — Sargassum by beach and date
+- **[Mr BnB](https://chatgpt.com/plugins/plugin_asdk_app_6afb57abeeac8191ae59a22108f22194)** — Apartments in Santiago, Chile
+- **[SONKA](https://chatgpt.com/plugins/plugin_asdk_app_6b0e5522c0a08191a5eb756f1f2d21be)** — Book cargo drivers in Ghana
+- **[US National Park Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b0cb37e11748191af7d4da9de0c6fc1)** — Find NPS parks and sites
+- **[Seke](https://chatgpt.com/plugins/plugin_asdk_app_6b0c5b0699588191bbbee44db2b2ace1)** — Mauritius car hire & transfers
+- **[Swiss Transit Departures](https://chatgpt.com/plugins/plugin_asdk_app_6b0899be95448191ac4af81cf1ed54c7)** — Find Swiss station departures
+- **[Loggiata](https://chatgpt.com/plugins/plugin_asdk_app_6b12b338a1d48191806a1e82579cb98f)** — Find event venues by photo
+- **[GOES Health](https://chatgpt.com/plugins/plugin_asdk_app_6af8cbdee4e88191a8d42d090f00cf59)** — Outdoor conditions & safety
+- **[Iberá Experience](https://chatgpt.com/plugins/plugin_asdk_app_6b1024ebe5cc8191bfc690e2ca7ca732)** — Iberá Wetlands travel guide
+- **[World Heritage Search](https://chatgpt.com/plugins/plugin_asdk_app_6b0da3068a0c819189c6c73183f6dbc0)** — Find World Heritage sites
+- **[Audiala](https://chatgpt.com/plugins/plugin_asdk_app_6af43f1f47d08191a5186fbc8efbe6ad)** — Audio guides for landmarks
+- **[旅マネ](https://chatgpt.com/plugins/plugin_asdk_app_6aef0e39f2308191be6d103ab49fdefb)** — ChatGPTで相談した旅程を旅マネへ
+- **[Lyntel eSIM](https://chatgpt.com/plugins/plugin_asdk_app_6aedd1183314819180f7898be0f03de5)** — eSIM, lounges and attractions
+- **[Seyrio Flight Insights](https://chatgpt.com/plugins/plugin_asdk_app_6ae36a61b1b0819188dab96f6c7fd09a)** — Historical FRA–HND prices
+- **[Lion Travel 雄獅旅遊](https://chatgpt.com/plugins/plugin_asdk_app_6a5f0eb7d9ac8191b52250055d5b07a0)** — 搜尋團體旅遊、機票、住宿與票券
+- **[Taxi Wien App](https://chatgpt.com/plugins/plugin_asdk_app_6adcf8be573c8191a1032464329c9ff7)** — Vienna taxi & fare estimates
+- **[esim.tc eSIM Paketleri](https://chatgpt.com/plugins/plugin_asdk_app_6ac007ec35188191b84f9e61595f76a7)** — Yurt dışı eSIM paket bul
+- **[VIPbus Reiswijzer](https://chatgpt.com/plugins/plugin_asdk_app_6ad71989484081918892f1e77f3d30a0)** — Find your group travel bus
+- **[Table12](https://chatgpt.com/plugins/plugin_asdk_app_6ac3ff772430819195ae93d464dde162)** — Find and book a table
+- **[DlandTables](https://chatgpt.com/plugins/plugin_asdk_app_6ac3fdcccc548191a728a8a8741304d2)** — Theme park dining alerts
+- **[Otaless](https://chatgpt.com/plugins/plugin_asdk_app_6affb5977f54819189da7867dc480421)** — Search and book hotels
+- **[Packing List](https://chatgpt.com/plugins/plugin_asdk_app_6b0435b335188191806cd3f4dc4c0f56)** — Packing lists and trip prep
+- **[BuddySIM](https://chatgpt.com/plugins/plugin_asdk_app_6b0ec2b71e3c81919317fe2c8d9aeb7b)** — Travel eSIM data plans
+- **[FuelAtlas France Fuel Prices](https://chatgpt.com/plugins/plugin_asdk_app_6b11b49b9d7081919293e64045d10455)** — Compare fuel prices in France
+- **[Landmark Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b128d2d05548191b8fb857e9f083064)** — Identify landmarks in photos
+- **[GB Transport Stop Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b10be57133c8191a15c54821eabd948)** — Find stops and station points
+- **[카카오 T 공항가자](https://chatgpt.com/plugins/plugin_asdk_app_6a503d52cae08191b2f6e13084a94642)** — 내게 맞는 공항 이동 방법 찾기
+- **[Hitmap](https://chatgpt.com/plugins/plugin_asdk_app_6af653698d2881918dd34e1c35ba0ac6)** — Plan trips and saved places
+- **[Driverless Record](https://chatgpt.com/plugins/plugin_asdk_app_6b0ed5c88ae48191b25c3bd56f729844)** — Dated self-driving services
+- **[Smarthoster-bg stays](https://chatgpt.com/plugins/plugin_asdk_app_6b0dbce0dc3c8191a730ccb868985189)** — Book holiday rentals directly
+- **[Imprint Travel](https://chatgpt.com/plugins/plugin_asdk_app_6af1ccc0e0148191b200500d7accb88f)** — Save trip plans to Imprint
+- **[CitySignal](https://chatgpt.com/plugins/plugin_asdk_app_6ae3c725be548191991565433f1515a3)** — Live city alerts, your day
+- **[Halal Rihla](https://chatgpt.com/plugins/plugin_asdk_app_6ad7464ac5d88191a91309b9f36ee78f)** — Plan halal trips
+- **[TVFoodMaps](https://chatgpt.com/plugins/plugin_asdk_app_6ac014b3c0188191814246299209ac8e)** — Find TV-featured restaurants
+- **[OurTrip.Page](https://chatgpt.com/plugins/plugin_asdk_app_6ac0471338d08191aec28b5b0bd5e3f2)** — One private page per trip
+- **[One Taxi Plovdiv](https://chatgpt.com/plugins/plugin_asdk_app_6af5e42d89088191bb628973d6667bfd)** — Taxi in Plovdiv, 24/7
+- **[Visitare Roma](https://chatgpt.com/plugins/plugin_asdk_app_6afd9224610c8191ae4f4847a1395370)** — Rome tickets, slots and guides
+- **[Rutavel](https://chatgpt.com/plugins/plugin_asdk_app_6aff84ae3edc8191891379875ffbfe5f)** — Plan trips with your group
+- **[Squatch Connect](https://chatgpt.com/plugins/plugin_asdk_app_6ade604abe5c819188ae32f5c6326b15)** — Travel eSIM plans & prices
+- **[PASSO](https://chatgpt.com/plugins/plugin_asdk_app_6b0f1cd29d608191b5dbeef38d3fae31)** — Motorcycle passes, curvy roads
+- **[California Highway Closures](https://chatgpt.com/plugins/plugin_asdk_app_6b11e31dabd88191afb55825e4d2f528)** — Read Caltrans closure reports
+- **[France EV Charge Point Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b11fbb114048191859b203d5fe5dbf1)** — Find French EV charge points
+- **[GC Airport Transfers](https://chatgpt.com/plugins/plugin_asdk_app_6ae062e5f7208191985d9b68874bcfad)** — Gold Coast/Brisbane transfers
+- **[旅游攻略：旅行计划与行程](https://chatgpt.com/plugins/plugin_asdk_app_6ae118c874188191aae8710188eb516e)** — 多日旅行，行程按天排好
+- **[Wander](https://chatgpt.com/plugins/plugin_asdk_app_6af5c69d8d3481918791b49cab9f8fe4)** — Find vacation homes on Wander
+- **[Kaohsiung Flight Status](https://chatgpt.com/plugins/plugin_asdk_app_6b11d16d1560819185f5138e629fe787)** — Check KHH flights and gates
+- **[Events.lc](https://chatgpt.com/plugins/plugin_asdk_app_6ac550d346f08191bf7f5c90eafcf7cf)** — Find events in Malta
+- **[旅行計画：旅程と旅のしおり作成](https://chatgpt.com/plugins/plugin_asdk_app_6af272f61664819197edab003a1a7f2d)** — 数日間の旅行プランも、日ごとに整理
+- **[Gustu](https://chatgpt.com/plugins/plugin_asdk_app_6af1953f918881919da00e7d2c4405b4)** — Menus and table requests
+- **[millio](https://chatgpt.com/plugins/plugin_asdk_app_6ae76ccf473081919587712d85d45f76)** — Book Korea's local spots
+- **[Airport Weather Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0bdc48b5ac8191b6c248b5a1f1b153)** — See current airport METAR
+- **[Finland Train Departures](https://chatgpt.com/plugins/plugin_asdk_app_6b102913e4a881918acf923215f377ac)** — Timetables and live estimates
+- **[AAppoint](https://chatgpt.com/plugins/plugin_asdk_app_6b1280998668819188acb7400e8f8018)** — Book restaurants in Thailand
+- **[ClimbCast](https://chatgpt.com/plugins/plugin_asdk_app_6ab97fbceae0819184ba0ba4b1427c7a)** — PNW & BC weather and logistics
+- **[TrimCarbon](https://chatgpt.com/plugins/plugin_asdk_app_6ae8e7370de881919eca43265ffda1c4)** — Flight CO₂ estimates
+- **[True Drivers](https://chatgpt.com/plugins/plugin_asdk_app_6af5e2b6de188191b2c27c5c9b390a11)** — Fixed-price transfers in BG
+- **[Sailtix](https://chatgpt.com/plugins/plugin_asdk_app_6af879690be881919c18ac51320377a1)** — Indonesia ferry & boat search
+- **[Səyahət planı: səfər marşrutu](https://chatgpt.com/plugins/plugin_asdk_app_6af274f1188c8191b3b96b0215c6cd70)** — Çoxgünlük səyahət planlayıcısı
+- **[Wandery](https://chatgpt.com/plugins/plugin_asdk_app_6b00c51e12248191bb9f28659fcb7d5f)** — Search hotels and see prices
+- **[Carry-On Size Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b07c354a27c8191832ec8d64591cd87)** — Check carry-on bag limits
+- **[하나투어](https://chatgpt.com/plugins/plugin_asdk_app_694345da1de08191b7b3e749526986fc)** — Korea’s Premier Travel Partner
+- **[Melbourne Parking Zone Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11ff8519608191a6401daa86ce254f)** — Check Melbourne parking zones
+- **[Canada Park Camping Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b11db7c27d081919539ecffc306b926)** — Find Canadian park campsites
+- **[Travel Packing Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b05b11cbc4881918a61c14a601e2f61)** — Build a trip packing list
+- **[Travel Advisory Watch](https://chatgpt.com/plugins/plugin_asdk_app_6b00987908f4819184ede3651c967887)** — State Dept travel advisories
+- **[Gozatu! San Sebastián](https://chatgpt.com/plugins/plugin_asdk_app_6afd71e96b00819198ad6e82b8a2230b)** — Pintxos, bars & buses
+- **[Tripeaz](https://chatgpt.com/plugins/plugin_asdk_app_6aebcd6e380081918f04a6d7de5d32b6)** — Plan trips in one shared place
+- **[BEEP Car Rental Poland](https://chatgpt.com/plugins/plugin_asdk_app_6adf6582df6c8191bda4d4eccb43ef79)** — Rent a car in Poland
+
+Pages: [1](travel.md) · **2**

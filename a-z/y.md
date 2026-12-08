@@ -1,0 +1,110 @@
+# ChatGPT plugins: Y
+
+104 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[Yabuni](https://chatgpt.com/plugins/plugin_asdk_app_6afe5a7b7db48191980ee08f31c1efdb)** — Manage research studies
+- **[Yachting Planet](https://chatgpt.com/plugins/plugin_asdk_app_6aec54f736e48191a5fdfcc2b30eea3c)** — Find yachts and destinations
+- **[YachtWorld](https://chatgpt.com/plugins/plugin_asdk_app_69dd680fdb748191ad028d499c2328a9)** — Search & Find Yachts
+- **[Yadulink](https://chatgpt.com/plugins/plugin_asdk_app_6a99bf59c76081919cbfbfb71d6c5a34)** — Manage LinkedIn outreach
+- **[YAID Certification Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ac58918c89881918dac425af27f864c)** — Claude certification practice
+- **[Yamdu](https://chatgpt.com/plugins/plugin_asdk_app_6aa10a9b1e348191b29dbdfc7d9b8901)** — Film Production, AI-Powered
+- **[YAMM](https://chatgpt.com/plugins/plugin_asdk_app_6b09b5a82f8c819192b3eb7ab2d2165e)** — Mail merge for Gmail & Sheets
+- **[Yango](https://chatgpt.com/plugins/plugin_asdk_app_694d544b38b88191b47f75df30430d8a)** — Get ride price & details
+- **[Yapay Zeka'nın Boyner'i](https://chatgpt.com/plugins/plugin_asdk_app_69c64c016c3c8191a380e1b1d4a3cffe)** — Online Alışverişin Adresi
+- **[Yard](https://chatgpt.com/plugins/plugin_asdk_app_6ae54df182b88191aa61a28d5cd6f0bf)** — Manage software on Yard
+- **[Yardi Virtuoso](https://chatgpt.com/plugins/plugin_asdk_app_6ad62fc9c0208191b0683a6b5829d0a8)** — Access Yardi data and tools
+- **[Yarkade](https://chatgpt.com/plugins/plugin_asdk_app_6b07252e0cac819191ba749af47bc7b6)** — Turn ideas into real games
+- **[Yarkr](https://chatgpt.com/plugins/plugin_asdk_app_6af439e2444881918952934a77e39c5f)** — Skills for your AI workflows
+- **[Yarn](https://chatgpt.com/plugins/plugin_asdk_app_6aec87be4064819180eb0ad831ae5553)** — Save crochet patterns to Yarn
+- **[yarnnn](https://chatgpt.com/plugins/plugin_asdk_app_6ac5a1a5265081919410870df799553d)** — Save, find and share your work
+- **[Yatelo eSIM](https://chatgpt.com/plugins/plugin_asdk_app_6b0b363c3600819184ff7f47dc2ac0d8)** — Find travel eSIMs worldwide
+- **[Yatırım Getirisi Hesaplama](https://chatgpt.com/plugins/plugin_asdk_app_6ad08bb581808191a607fad9342f4555)** — Altın, dolar, borsa, enflasyon
+- **[Yatra](https://chatgpt.com/plugins/plugin_asdk_app_6a267785dec88191beaa991df099c13b)** — Find flights and hotels
+- **[Yatzy by Tavolu](https://chatgpt.com/plugins/plugin_asdk_app_6afe80a63e688191b943eb9adcf6792b)** — Play Yatzy against a computer
+- **[yavendió!](https://chatgpt.com/plugins/plugin_asdk_app_6af1ffffe44081918d3eb408ee9479ff)** — Your store and AI seller
+- **[Yay! Forms](https://chatgpt.com/plugins/plugin_asdk_app_6af1f66687d48191afccd48cccae65fa)** — Create forms & review answers
+- **[Yazio](https://chatgpt.com/plugins/plugin_asdk_app_6b09429feffc81919d8ecb293291a876)** — Track calories and nutrition
+- **[Ybug](https://chatgpt.com/plugins/plugin_asdk_app_6ac48c78078081919b61201fd8132eb8)** — Triage website bug reports
+- **[YCH Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ac13b35ac088191aa60a15212bd6a6d)** — YCH coaching and GE guidance
+- **[YCharts](https://chatgpt.com/plugins/plugin_asdk_app_6b00636ceee48191b4df89f4d192705b)** — Market, fund & economic data
+- **[Yeahbase Jobs](https://chatgpt.com/plugins/plugin_asdk_app_6acb1d0818d48191a8f0579b8c2bc9ce)** — Sales jobs in DE, AT and CH
+- **[Year in Stars](https://chatgpt.com/plugins/plugin_asdk_app_6b0c01d599448191bd1c25fdd97649ea)** — 2027 dates and a vision board
+- **[Yearbook Maker for Reunions](https://chatgpt.com/plugins/plugin_asdk_app_6ad685b40e1081918c6266427a0eccfe)** — Classes, teams & superlatives
+- **[Yearo](https://chatgpt.com/plugins/plugin_asdk_app_6acd22031c248191b8a6c7a11776423b)** — Årshjul med dina aktiviteter
+- **[YedaBase](https://chatgpt.com/plugins/plugin_asdk_app_6ad62f38f67c8191be027ff97d09ffb5)** — Family office & investor data
+- **[Yedno](https://chatgpt.com/plugins/plugin_asdk_app_6a90871176b88191852351fdf8f3d38e)** — Plan tasks for now
+- **[YensBaby Shop](https://chatgpt.com/plugins/plugin_asdk_app_6acce3ec398081918ac0f14138640efc)** — Find your baby's essentials
+- **[YepCode](https://chatgpt.com/plugins/plugin_asdk_app_69a720e1c9608191b2f10597547b6710)** — Build and run custom AI tools
+- **[Yes, I Do](https://chatgpt.com/plugins/plugin_asdk_app_6ac20eabe68881919821c728fdfd58fa)** — Wedding budgets and timelines
+- **[Yes2SDK](https://chatgpt.com/plugins/plugin_asdk_app_6abcd43bd3f48191857b19f011870399)** — Integrate and verify web games
+- **[YESbusiness](https://chatgpt.com/plugins/plugin_asdk_app_6aef48989d308191b3d690a2eaeb7e34)** — Swiss accounting, VAT, banking
+- **[Yescapa](https://chatgpt.com/plugins/plugin_asdk_app_6a97b208b47481919b75744f5d18da2f)** — Hire a campervan anywhere
+- **[YeshBe](https://chatgpt.com/plugins/plugin_asdk_app_6b0d6e0cbdfc8191bc5829af8441ec1c)** — Build AI websites and apps
+- **[YesIQ](https://chatgpt.com/plugins/plugin_asdk_app_6a70545f5ac481919feb4bb158511df3)** — Website opportunity preview
+- **[Yeti Remote Shell](https://chatgpt.com/plugins/plugin_asdk_app_6af30bcff78081918b647a0693bbd902)** — Connect ChatGPT to computers
+- **[Yeww Live Lessons](https://chatgpt.com/plugins/plugin_asdk_app_6af5fe46fed88191869d148c7ce15e5c)** — Live mountain lessons
+- **[Yext](https://chatgpt.com/plugins/plugin_asdk_app_6b04dd673a0481919479f85defecf3ee)** — Manage your business with Yext
+- **[YGO](https://chatgpt.com/plugins/plugin_asdk_app_6b040d63fde48191bd8996daef3512bb)** — Your YGO hotels and feedback
+- **[YI Cases](https://chatgpt.com/plugins/plugin_asdk_app_6af5aba41cfc819180800d8232b684c3)** — Discuss your cases
+- **[Yield Clarity](https://chatgpt.com/plugins/plugin_asdk_app_6acf724813b48191b030c0363c9ff4a6)** — Your financial plan in chat
+- **[Yigri](https://chatgpt.com/plugins/plugin_asdk_app_6ad69da9d01c8191b076b546c92b9912)** — Read your running insights
+- **[Yipai](https://chatgpt.com/plugins/plugin_asdk_app_6a9269df64e08191a7c4d7633db4d953)** — Wechat article formatter
+- **[YipYap (Language)](https://chatgpt.com/plugins/plugin_asdk_app_6ac794601db88191935e5573df973821)** — Language practice in chat
+- **[Yirla](https://chatgpt.com/plugins/plugin_asdk_app_6af7ebc971648191aaa98bfacfee9954)** — AI paid media analyst
+- **[YKRA ESG Rating](https://chatgpt.com/plugins/plugin_asdk_app_6af84e128e048191be9f216ee0400af2)** — African insurance ESG ratings
+- **[Yodeck](https://chatgpt.com/plugins/plugin_asdk_app_6abd2fc5d6848191bffb0394276a6f1e)** — Manage digital signage
+- **[Yoffre](https://chatgpt.com/plugins/plugin_asdk_app_6ad0fcf422e88191b3193a2a6c03d937)** — Votre offre d'achat immobilier
+- **[Yohn Wallet Card](https://chatgpt.com/plugins/plugin_asdk_app_6a72f7de38488191ba54c92ee184029d)** — Create a digital wallet card
+- **[Yokitup](https://chatgpt.com/plugins/plugin_asdk_app_6a7a3b898ee8819191bb9dd28d7cec94)** — Manage restaurant stock
+- **[Yolanda: WhatsApp Bot & CRM](https://chatgpt.com/plugins/plugin_asdk_app_6ac714ee92c08191add0b508444427b2)** — Google reviews & social posts
+- **[Yolando](https://chatgpt.com/plugins/plugin_asdk_app_6a4fd30f370c8191b16dde784049a1f3)** — Track your AI visibility
+- **[Yom Kippur Greeting Images](https://chatgpt.com/plugins/plugin_asdk_app_6af639be4ffc8191b622527e54e31d2a)** — Quiet images for Yom Kippur
+- **[yomitoka](https://chatgpt.com/plugins/plugin_asdk_app_6b0545a24f2c81918afadb5a27498575)** — Research Japanese companies
+- **[Yomoyomo Diary](https://chatgpt.com/plugins/plugin_asdk_app_6b0baa66b9dc8191ba92b78a587fc37e)** — Write and look back on a diary
+- **[YooService](https://chatgpt.com/plugins/plugin_asdk_app_6aa84aca8008819185ef856b972c86d8)** — Book service appointments
+- **[YoPeak](https://chatgpt.com/plugins/plugin_asdk_app_6ad257c413c4819187e53171f5911795)** — Ask about your wearable data
+- **[YoPrint](https://chatgpt.com/plugins/plugin_asdk_app_6af7b5dc0ac48191bd46f8ba2fcdda5d)** — Print shop orders and jobs
+- **[YorkerAPI](https://chatgpt.com/plugins/plugin_asdk_app_6afe251eab9881919cb5c99551f1623a)** — Cricket data and stats
+- **[YoRo](https://chatgpt.com/plugins/plugin_asdk_app_6a6c0ceb2e908191838512c65cee37b0)** — Run your business with ChatGPT
+- **[Yoro](https://chatgpt.com/plugins/plugin_asdk_app_6ac4540894f88191bdec66a8656dd6c5)** — Production tracking for makers
+- **[Yoroll](https://chatgpt.com/plugins/plugin_asdk_app_6a5487c2b55081918b82f6422aab5d33)** — Create your AI video game
+- **[Yoshi](https://chatgpt.com/plugins/plugin_asdk_app_69b99bd669a481919598a5495d38a0f7)** — Your finances in ChatGPT
+- **[Yoteiko](https://chatgpt.com/plugins/plugin_asdk_app_6a6624ba17c881919b9fbc280773bb8f)** — Plan smarter trips with AI
+- **[You Ask: Legal & Contracts](https://chatgpt.com/plugins/plugin_asdk_app_6afcc3d3f1dc8191912e18cd66cce4fe)** — Legal answers,not legal advice
+- **[Youanai](https://chatgpt.com/plugins/plugin_asdk_app_6a0578dc37b481919548cc6813b87d33)** — Social workspace
+- **[YouArt](https://chatgpt.com/plugins/plugin_asdk_app_6ac26e6326108191b3dc95ed9119fa50)** — Create AI media workflows
+- **[YouCal - AI Calorie Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6adf4ce3fe7081919827b578e9ace968)** — Track calories by chatting
+- **[YouCam](https://chatgpt.com/plugins/plugin_asdk_app_6ac5debde8508191a8a376e3b6f3d0a0)** — Beauty advice & photo editing
+- **[YouCaps PT](https://chatgpt.com/plugins/plugin_asdk_app_6ac3f4d71da081918e667c0d123fe5fe)** — Train smarter. Live stronger.
+- **[YouEx.ai](https://chatgpt.com/plugins/plugin_asdk_app_69e14f539b588191867451cd665419d9)** — Convert leads into revenue
+- **[Youform](https://chatgpt.com/plugins/plugin_asdk_app_6acf31f9ed148191b71359032a5c7182)** — Forms, surveys & quizzes
+- **[YouLista](https://chatgpt.com/plugins/plugin_asdk_app_6ac5a392d05081919429f24cab6e8b3e)** — Homes, sold prices, city data
+- **[Youmake](https://chatgpt.com/plugins/plugin_asdk_app_6ac76212d7a48191ab4d22aca0782004)** — Build websites, apps & slides
+- **[Younical.io](https://chatgpt.com/plugins/plugin_asdk_app_6af214adbd0c8191b57c8258fa101a12)** — Schedule meetings with AI
+- **[Your AI Kitchen](https://chatgpt.com/plugins/plugin_asdk_app_6ae7f862a0f481918aaf9eb1db9ec821)** — Files your recipes for you
+- **[Your Color Palette](https://chatgpt.com/plugins/plugin_asdk_app_6ad8d44743b88191bab4d7bad885abe6)** — Color season from a selfie
+- **[Your Language Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ac94680354481918a5d5b72e6753912)** — Run your language centre
+- **[Your Next Tours](https://chatgpt.com/plugins/plugin_asdk_app_6abefa939f3c81918e46287a4eaded7c)** — Run your tour business by chat
+- **[Your Rides](https://chatgpt.com/plugins/plugin_asdk_app_6af5e322cb048191a874c0f99e671a9d)** — Plan motorbike rides on a map
+- **[Your Secretary](https://chatgpt.com/plugins/plugin_asdk_app_6b0afede1b408191802edc37890340fc)** — Find funding calls and boards
+- **[Your Social Hub](https://chatgpt.com/plugins/plugin_asdk_app_6a8450226ab0819184d8875d99865249)** — Plan social content safely
+- **[Yourfirm Jobsuche](https://chatgpt.com/plugins/plugin_asdk_app_6acf5b83a27481918f4f9e8a1f320920)** — Jobs bei Yourfirm
+- **[Yournotify](https://chatgpt.com/plugins/plugin_asdk_app_6a4bfd5913248191ab065cb634c148bc)** — Manage campaigns and contacts
+- **[YouTrack](https://chatgpt.com/plugins/plugin_templated_apps_6a79a15442ac8191893c3593a38dadff)** — Plan and track work
+- **[Youtrust](https://chatgpt.com/plugins/plugin_asdk_app_6a1d59e6cb5c8191b74e77c5de224837)** — Send and track your signatures
+- **[YouTube Banner by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14e16813708191a110f0234ae0f1a5)** — 16:9 safe-zone channel banners
+- **[YouTube by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6a79709a196881918ce4f9a03a9dac1f)** — Analyze and manage YouTube
+- **[YouTube Public by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6afc604bd4d48191bb95e3ee1215081c)** — Analyze public YouTube data
+- **[YouTube Summarizer -ProClipper](https://chatgpt.com/plugins/plugin_asdk_app_6af04f903390819196c8cf52ff2b1b20)** — YouTube transcripts and data
+- **[YouTube Video Summarizer](https://chatgpt.com/plugins/plugin_asdk_app_6b04d074ee2881919ce6258526056a71)** — Search & summarize YouTube
+- **[YouWorkForThem](https://chatgpt.com/plugins/plugin_asdk_app_6abf197abfa48191a414d551ba5935c2)** — Find fonts, graphics & photos
+- **[Yoya](https://chatgpt.com/plugins/plugin_asdk_app_6afc2a19acf081919bce580e54de34c1)** — Run your scheduling by chat
+- **[YPulse Insights](https://chatgpt.com/plugins/plugin_asdk_app_6a6107b1f2208191b28f565a6d7ea40c)** — Youth Insights, On Demand
+- **[YSRCP Connect Post Writer](https://chatgpt.com/plugins/plugin_asdk_app_6ae2d642350081918434e23111bc8d34)** — తెలుగు పోస్ట్ కంటెంట్ రైటర్
+- **[YTPuller](https://chatgpt.com/plugins/plugin_asdk_app_6abe57bdd3b88191aaf160103ce781ea)** — Read any public YouTube video
+- **[YukkuriGen](https://chatgpt.com/plugins/plugin_asdk_app_6afe968680b88191a5c089b0619e5a9b)** — Make yukkuri & Zundamon videos
+- **[Yumo Eats](https://chatgpt.com/plugins/plugin_asdk_app_6acc8383f5488191a6d8486c12d6c9ba)** — Find food and draft carts
+- **[Yuno](https://chatgpt.com/plugins/plugin_asdk_app_6a3eabbf663c819186dda21300243f8e)** — Yuno integrations & analytics
+- **[Yuqi 视频看房 Video Home Tour](https://chatgpt.com/plugins/plugin_asdk_app_6a47003a496881918cfafaca080ae108)** — Real video tours of CA homes

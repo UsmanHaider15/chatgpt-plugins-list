@@ -1,0 +1,196 @@
+# ChatGPT plugins: J
+
+190 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[J-Express](https://chatgpt.com/plugins/plugin_asdk_app_6aef1c8897b48191893f7c472368124f)** — Analyze research data with AI
+- **[Jacana Scam Check](https://chatgpt.com/plugins/plugin_asdk_app_69862663ae0081919c2db759f75c14d4)** — Check if it's a scam
+- **[JaCars](https://chatgpt.com/plugins/plugin_asdk_app_6b06e932a0088191b5c6f0abff2abe0a)** — Vehicle classifieds in Jamaica
+- **[Jack](https://chatgpt.com/plugins/plugin_asdk_app_6ac4d65126f081918cc7ab0d128bcbb1)** — Your job search specialist
+- **[JackHamr](https://chatgpt.com/plugins/plugin_asdk_app_6ac03ed6390c8191b8e45ea34975d00a)** — Hand work to your AI agents
+- **[Jackpot](https://chatgpt.com/plugins/plugin_asdk_app_6a737a96b5f081918d4fd1b5ecd75b16)** — Brand asset library access
+- **[Jade Beach Hotel](https://chatgpt.com/plugins/plugin_asdk_app_6ad279395408819198ed494fc3229974)** — Book rooms & experiences
+- **[Jade Note](https://chatgpt.com/plugins/plugin_asdk_app_6a2a7f2cbb948191a603f3b9dea8e0f0)** — Notes, tasks, kanban & memory
+- **[Jaggle](https://chatgpt.com/plugins/plugin_asdk_app_6a7173079374819184004e5ed24787f9)** — Jaggle workspace tools
+- **[JaloPermit](https://chatgpt.com/plugins/plugin_asdk_app_6b0b29ac0f4481918a556b5260bacf1f)** — Decode oversize permit PDFs
+- **[Jam](https://chatgpt.com/plugins/plugin_connector_6923e677f37c8191845e4e0b658dd718)** — Debug and test from Jam links
+- **[JamBase](https://chatgpt.com/plugins/plugin_asdk_app_69a796ba76c88191a29721828b392ae0)** — Go See Live Music!
+- **[James Villas](https://chatgpt.com/plugins/plugin_asdk_app_6a74803b0b6481919519f774a55c231f)** — Handpicked Holiday Villas
+- **[JamesEdition](https://chatgpt.com/plugins/plugin_asdk_app_6ac4e03e426881918591f530582bf4ac)** — Search luxury homes worldwide
+- **[JamFrame](https://chatgpt.com/plugins/plugin_asdk_app_6afad6458b888191b04f61c42cc58854)** — Render your design templates
+- **[Jamie](https://chatgpt.com/plugins/plugin_asdk_app_69ddf81a30c48191945646e849ccfe6c)** — Access your meeting history
+- **[JamStation](https://chatgpt.com/plugins/plugin_asdk_app_6ac6a19d85c08191b677da0e276764e4)** — Manage store music and ads
+- **[JANCTION Render](https://chatgpt.com/plugins/plugin_asdk_app_6abd560972048191aa42f2cbb1980bd9)** — Render Blender on cloud GPUs
+- **[Janmashtami Greeting Images](https://chatgpt.com/plugins/plugin_asdk_app_6af638b91918819194f916ab400fdca2)** — Happy Janmashtami images
+- **[Japan Company & Invoice Check](https://chatgpt.com/plugins/plugin_asdk_app_6ad88b300a4c819195c181cb6cd456e2)** — Verify companies & invoice IDs
+- **[JapanBox.kz](https://chatgpt.com/plugins/plugin_asdk_app_6a0d71910b9081919f151a4dfc4619a3)** — Shop Japan via chat
+- **[Japanese Skills · 言の葉](https://chatgpt.com/plugins/plugin_asdk_app_6ae06eac37fc8191a575068eccd27a31)** — Japanese words, kanji, grammar
+- **[japanlaw.org](https://chatgpt.com/plugins/plugin_asdk_app_6ae9f1d9e69c81918c338ad1385bf889)** — Japanese law, from the text
+- **[Japka](https://chatgpt.com/plugins/plugin_asdk_app_6afc64634c1481918d6177bd3db858ec)** — Ask about your spending
+- **[JARS LT](https://chatgpt.com/plugins/plugin_asdk_app_6970929b31588191b077d96fcfbc6fba)** — Lithuanian business data
+- **[Javis](https://chatgpt.com/plugins/plugin_asdk_app_6ac331a3d7f48191a366125f1707d05c)** — Your voice notes and wiki
+- **[JAWD](https://chatgpt.com/plugins/plugin_asdk_app_6abfa2479ffc8191a03cde92a1b27538)** — Shop JAWD jaw trainers
+- **[Jawz](https://chatgpt.com/plugins/plugin_asdk_app_6a750a14f2d08191944bf8cd02ce7c9d)** — Read markets, check portfolio
+- **[Jaz Accounting](https://chatgpt.com/plugins/plugin_asdk_app_6a28b9cc16948191a008db1db0a56533)** — Fastest ledger for agents
+- **[JAZ Hotel Group](https://chatgpt.com/plugins/plugin_asdk_app_6ac245e351888191837cdd8a15c2535f)** — Find and book JAZ stays
+- **[JCI South Key Portal](https://chatgpt.com/plugins/plugin_asdk_app_6adabbd61c1081919b8984d6f5ab4063)** — Browse & search JCI SK docs
+- **[Jeep](https://chatgpt.com/plugins/plugin_asdk_app_6a98207a9a948191ba15725862d2141d)** — Explore e escolha seu Jeep
+- **[Jefit](https://chatgpt.com/plugins/plugin_asdk_app_6af264f43aac8191ba21ec912853191f)** — Workout plans & history
+- **[Jelli](https://chatgpt.com/plugins/plugin_asdk_app_6aceee29bb248191bbf0e02d453d9285)** — Your budget, jar by jar
+- **[Jellypod](https://chatgpt.com/plugins/plugin_asdk_app_6ae9186575b481918451eef95257e881)** — Create videos & AI podcasts
+- **[Jepto](https://chatgpt.com/plugins/plugin_asdk_app_69f2c16423b081919ad4d1358924bb2f)** — Digital Marketing Intelligence
+- **[Jerome Handy Wash](https://chatgpt.com/plugins/plugin_asdk_app_6aefb2b85bb88191943503b21f9e235d)** — Plan a Jerome laundry visit
+- **[Jersey Design by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14fa1d06d48191a5d7ed3716a2b7aa)** — Design custom sports jerseys
+- **[Jessie Script Director](https://chatgpt.com/plugins/plugin_asdk_app_6a989832312c81918e790d7a5dbcfa64)** — Guided product-video scripts
+- **[Jet Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6aa442da68e08191a8f4a1c30bf40860)** — Find Brazilian aircraft owners
+- **[JETNET](https://chatgpt.com/plugins/plugin_asdk_app_6ada78c8baf08191bdcb64314bcedefe)** — Explore JETNET aviation data
+- **[Jetopia: Jeju Driver Tours](https://chatgpt.com/plugins/plugin_asdk_app_6acf4fc401cc819191081d4a256d1713)** — Private driver tours in Jeju
+- **[Jetpost](https://chatgpt.com/plugins/plugin_asdk_app_6aca3b8b134c81919545822872efb524)** — Share notes with team & agents
+- **[Jettly](https://chatgpt.com/plugins/plugin_asdk_app_6a72198961e88191a0de3d2b130b34bd)** — Find Private Jet Flights
+- **[Jewelry Design](https://chatgpt.com/plugins/plugin_asdk_app_6b0f28667c94819195887b56d22babdf)** — Design and wear jewelry
+- **[Jex](https://chatgpt.com/plugins/plugin_asdk_app_6aecbe8977088191a560477aa2ef6fc4)** — Responses, contracts, payments
+- **[Jibble](https://chatgpt.com/plugins/plugin_asdk_app_6a95b4984de08191aa2aea2a3aef1dce)** — Track time, attendance & more
+- **[Jicoo](https://chatgpt.com/plugins/plugin_asdk_app_6a3020fd4b8881919d47b26f5eadf8eb)** — Manage scheduling
+- **[Jigsaw Games](https://chatgpt.com/plugins/plugin_asdk_app_6afe0e0851b081918e541c984e27fe18)** — Jigsaw puzzles of great art
+- **[Jiminny](https://chatgpt.com/plugins/plugin_asdk_app_6a6096b051c081919a0cc023674f86a0)** — Search calls, deals, customers
+- **[Jiminy Stitch Studio Agent](https://chatgpt.com/plugins/plugin_asdk_app_6ad3e0c836148191a72269bf84ec890f)** — Embroidery guides via MCP
+- **[Jinko](https://chatgpt.com/plugins/plugin_asdk_app_6acbf78d17888191aa287f1e835ca35d)** — Book Flight, Hotel, Car rental
+- **[Jithox](https://chatgpt.com/plugins/plugin_asdk_app_6acbde679cd88191b2f5e764829ba84f)** — Invoice and IBAN checks
+- **[JLPT Mock](https://chatgpt.com/plugins/plugin_asdk_app_6af40c58d5c88191b179839ed2e2b776)** — JLPT N5–N1 practice & facts
+- **[Job Description Generator](https://chatgpt.com/plugins/plugin_asdk_app_6afc34c7d4f881919dc2059aeb34153c)** — Clear, inclusive job postings
+- **[Job Listings](https://chatgpt.com/plugins/plugin_asdk_app_6ac61a1c0b74819185650b3ef64f16fa)** — Find jobs by role and location
+- **[Job Match](https://chatgpt.com/plugins/plugin_asdk_app_6ac12f3a41a0819191a51e23b430889d)** — Match a resume to a job
+- **[Job Search by ApplyBolt](https://chatgpt.com/plugins/plugin_asdk_app_6ab55e2092ac8191bf9cb84489bc6b0e)** — Search open jobs & internships
+- **[Job Search by iHire](https://chatgpt.com/plugins/plugin_asdk_app_6aabf12c2e8c8191b0df89c4ead6e4da)** — Find top jobs in your industry
+- **[Job Search Capacity Plan](https://chatgpt.com/plugins/plugin_asdk_app_6ad20fd9c328819199e4f34a1c48216e)** — Fit job search into your week
+- **[Job Status Checker](https://chatgpt.com/plugins/plugin_asdk_app_6abef7dab2208191b88f5a657eca8bbd)** — Compare job status snapshots
+- **[Job Toast](https://chatgpt.com/plugins/plugin_asdk_app_6ab3878b5ff8819193d01742aa508dcb)** — Track job applications
+- **[JobAtOnce](https://chatgpt.com/plugins/plugin_asdk_app_6ad41c7008e0819193b62fcc5f04977d)** — Build a CV for your next job
+- **[JobAutoÉcole](https://chatgpt.com/plugins/plugin_asdk_app_6ae23677b1548191b78f9db6f7f36a04)** — Offres de conduite
+- **[Jobber](https://chatgpt.com/plugins/plugin_asdk_app_6a7a4428a3b08191a880934cf874b88f)** — Answers to action in Jobber
+- **[JobDataLake](https://chatgpt.com/plugins/plugin_asdk_app_6b14c563d5b4819186125a469b54b801)** — Search enriched job listings
+- **[JobFinder](https://chatgpt.com/plugins/plugin_asdk_app_6abd484112708191823f6187692d94f2)** — Your job matches and outreach
+- **[Jobiba](https://chatgpt.com/plugins/plugin_asdk_app_6aeb942b20e88191ab6a68e5ae5d1ce1)** — Find jobs and ace interviews
+- **[Jobicy](https://chatgpt.com/plugins/plugin_asdk_app_6a2f6c66e6348191abac0a9c9716cb89)** — Search remote jobs and careers
+- **[JobIQ Jobsuche](https://chatgpt.com/plugins/plugin_asdk_app_6a99592a78708191998a04c9dbace9ff)** — Find jobs in Switzerland
+- **[joblet.ai - AI Job Search](https://chatgpt.com/plugins/plugin_asdk_app_6a674503929481918bbe6d0953e53f8e)** — Let AI find you the right job.
+- **[Jobmaps](https://chatgpt.com/plugins/plugin_asdk_app_6b0559a6891c8191b2d85fa1885e446e)** — Search Swiss jobs & employers
+- **[JobMentis](https://chatgpt.com/plugins/plugin_asdk_app_6af8708615348191849a1311bbe7b7a0)** — Your job search workspace
+- **[JobMojito](https://chatgpt.com/plugins/plugin_asdk_app_6a4252bf056c81919562cc36731afd2d)** — AI interviews and role-play
+- **[Joboostr](https://chatgpt.com/plugins/plugin_asdk_app_6abd00abb1ac81919a8d82b346b958f1)** — Find jobs with Joboostr
+- **[JobPhoning](https://chatgpt.com/plugins/plugin_asdk_app_6a14183a803c8191be1e856c6d568894)** — Vos chiffres clés JobPhoning
+- **[Jobs by FoundRole](https://chatgpt.com/plugins/plugin_asdk_app_6a21bbefe8bc81919d395e1b9e90b91d)** — Remote jobs & resume tailoring
+- **[Jobs by Workable](https://chatgpt.com/plugins/plugin_asdk_app_6a82dc4589f881919a31bd8d7c8b15eb)** — Search and manage your jobs
+- **[Jobs in Sports Tech](https://chatgpt.com/plugins/plugin_asdk_app_6af5b854725481919e4a6257db53e667)** — Find sports tech jobs
+- **[JobsDXB.com](https://chatgpt.com/plugins/plugin_asdk_app_6aa68325106c8191800dcefdb1090b0d)** — Find UAE jobs
+- **[JobSearch by Develop21](https://chatgpt.com/plugins/plugin_asdk_app_6b022676d2708191916d43a2c5f97c70)** — Your career intelligence agent
+- **[Jobseeker](https://chatgpt.com/plugins/plugin_asdk_app_6aec84a414a8819189eba668f7bbb20b)** — Build your resume in the chat
+- **[Jobsite Safety Reference](https://chatgpt.com/plugins/plugin_asdk_app_6aebfce2b44881919da22cb1d4abc0e6)** — OSHA rules & safety talks
+- **[JobSpidey](https://chatgpt.com/plugins/plugin_asdk_app_6ace9179705081919a277d9c721e88a7)** — Prepare and track applications
+- **[JobSprout](https://chatgpt.com/plugins/plugin_asdk_app_6a957ec9fba88191a853b12e2553d093)** — Score and build your resume
+- **[JobTread](https://chatgpt.com/plugins/plugin_asdk_app_6a6a5d2ec54c81918f1d2f585a9f2f4b)** — Manage construction projects
+- **[Joby by joblet](https://chatgpt.com/plugins/plugin_asdk_app_6a89604b9be88191a06b778b7fb1b34f)** — Your AI job search assistant
+- **[Jockey by TwelveLabs](https://chatgpt.com/plugins/plugin_asdk_app_6a8f3222a57c8191acc02060058765d9)** — Agentic video understanding
+- **[Joe Speaking](https://chatgpt.com/plugins/plugin_asdk_app_6a963568e9808191a88aec0cbeaf13a6)** — IELTS & CELPIP speaking review
+- **[Johns Hopkins Careers](https://chatgpt.com/plugins/plugin_asdk_app_69aab5c615308191bdbd99fd75732775)** — Find jobs with Johns Hopkins
+- **[Join](https://chatgpt.com/plugins/plugin_asdk_app_6adbd969c3dc81918792decb9e4faed1)** — Manage preconstruction data
+- **[Joined](https://chatgpt.com/plugins/plugin_asdk_app_6ae272304d008191b89e2852d04059e5)** — People, events and community
+- **[JOING](https://chatgpt.com/plugins/plugin_asdk_app_6ae5c5eae26481919338938fee542a96)** — Consulta el ERP de tu empresa
+- **[JoinLayer](https://chatgpt.com/plugins/plugin_asdk_app_6a991b83501081919222f57ef395adef)** — Build and run data pipelines
+- **[Joinways](https://chatgpt.com/plugins/plugin_asdk_app_6a03408fb03c8191a640fa3e87276e5f)** — The software for event venues
+- **[Jooble](https://chatgpt.com/plugins/plugin_asdk_app_694a7a6bdf1881918a8f015f21f376ce)** — Discover job opportunities
+- **[JoomPulse](https://chatgpt.com/plugins/plugin_asdk_app_6a4d2371565481918bcf2890f2f29226)** — Brazil E-Commerce Data
+- **[Jotform](https://chatgpt.com/plugins/plugin_asdk_app_6940945609248191a4986e5d23cb2529)** — Create forms, surveys, quizzes
+- **[Jotform App Builder](https://chatgpt.com/plugins/plugin_asdk_app_6a3a752557d08191aa6d2aa4442db6ad)** — Build no-code apps with AI
+- **[Jotform Sign](https://chatgpt.com/plugins/plugin_asdk_app_6a3d24829b348191a5008f051aff66a4)** — Create e-signature documents
+- **[Joti](https://chatgpt.com/plugins/plugin_asdk_app_6a97be305050819192a4130e3e3acedc)** — AI workout planning & tracking
+- **[JotScout](https://chatgpt.com/plugins/plugin_asdk_app_6abefee4cff8819190affdb473af8285)** — Notes, ideas & things to do
+- **[Jotter](https://chatgpt.com/plugins/plugin_asdk_app_6a659686fea081918d13823ff0e869ec)** — Carry context between AI chats
+- **[Jotterful](https://chatgpt.com/plugins/plugin_asdk_app_6ab1b0e35d3c8191ab579f1b3e40c768)** — Capture and organize notes
+- **[Joules](https://chatgpt.com/plugins/plugin_asdk_app_6a1f143cbbec81918a4a819eb9c40c7e)** — Cycling plans and debriefs
+- **[Journal Readiness Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6afa12cf31488191b4143fe7ed51130b)** — Journal pre-assessment
+- **[Journaling with Medome](https://chatgpt.com/plugins/plugin_asdk_app_6a3316f2001881919b8525d622428229)** — Build Your Daily Journal
+- **[Journey Ready](https://chatgpt.com/plugins/plugin_asdk_app_6ac9313bd96c8191a2af00c46143ac2e)** — Trips in chat and on iPhone
+- **[JourneyBay](https://chatgpt.com/plugins/plugin_asdk_app_69cf72ca79288191be4f0ae99359ff67)** — AI travel planner
+- **[Journeyed LA hotel facts](https://chatgpt.com/plugins/plugin_asdk_app_6acdbcf4c1f08191851807b5832049fc)** — Sourced LA hotel facts
+- **[Jourvanta](https://chatgpt.com/plugins/plugin_asdk_app_6ac15b3c4b58819185b28719368be713)** — Plan trips and travel ideas
+- **[JoVE](https://chatgpt.com/plugins/plugin_asdk_app_6b00377f3aa08191805fb7ba8d5465c2)** — Find and Watch JoVE videos
+- **[Joxo](https://chatgpt.com/plugins/plugin_asdk_app_6ad22fe2233081918fa77a48e02bd3f0)** — Your team's coding projects
+- **[Joy](https://chatgpt.com/plugins/plugin_asdk_app_6a8e14119cf48191a13e59079a2194d4)** — Plan weddings, events and more
+- **[JOY Automart](https://chatgpt.com/plugins/plugin_asdk_app_6ae7d6f8224c81918e730f8187095208)** — Search BD parts and used cars
+- **[Joy2Move Home Exercise Library](https://chatgpt.com/plugins/plugin_asdk_app_6acd0ffd58fc8191b921e6153d235992)** — Find and watch exercise demos
+- **[Joyful Exhale Breathing Guide](https://chatgpt.com/plugins/plugin_asdk_app_6b0a89292eb881919f694d8dfacb9856)** — Breathe for calm and sleep
+- **[JP Day Tours](https://chatgpt.com/plugins/plugin_asdk_app_6b0bac2af06881919f6b5030547900d1)** — Fuji, Hakone, Osaka & Kyoto
+- **[JPEG Chroma Sampling Audit](https://chatgpt.com/plugins/plugin_asdk_app_6b0430525850819196474e53d6c4a3c3)** — Check JPEG chroma sampling
+- **[JPS — Award Search & Watch](https://chatgpt.com/plugins/plugin_asdk_app_6a9069b5f02881919f5cdcd44ab053ac)** — Search & watch award flights
+- **[JRcmo Brain](https://chatgpt.com/plugins/plugin_asdk_app_6ad61f9b277c819185474d04b51161a6)** — Joshua Ramsey's marketing laws
+- **[JSON Diff](https://chatgpt.com/plugins/plugin_asdk_app_6b07cf9a132c8191baba611a9353bf4e)** — Compare JSON by field
+- **[JSON Diff Viewer](https://chatgpt.com/plugins/plugin_asdk_app_6b05a194a8608191bc621bb97079e027)** — Compare two JSON documents
+- **[JSON Workbench](https://chatgpt.com/plugins/plugin_asdk_app_6afe8f9397188191994848605c05744c)** — Lossless JSON tools
+- **[JSON2Video](https://chatgpt.com/plugins/plugin_asdk_app_6ae1c25968748191ad9a8beaaef27cf4)** — Create videos from chat
+- **[JsonCut](https://chatgpt.com/plugins/plugin_asdk_app_6acd3bc3577481918fe9ec9b54866f20)** — Create and edit images & video
+- **[Jsonify](https://chatgpt.com/plugins/plugin_asdk_app_6abfe9dfc5348191982ae0f71ce97e5e)** — Reliable web data, on repeat
+- **[JSONSYSTEM](https://chatgpt.com/plugins/plugin_asdk_app_6afd91a057b0819186b0de6a017cee44)** — Web and software quotes
+- **[Judd](https://chatgpt.com/plugins/plugin_asdk_app_6ad46490c1988191abbc76794a44b145)** — Your buyer's advocate
+- **[Juicebox](https://chatgpt.com/plugins/plugin_asdk_app_6a7686afe360819196fa3d81dd681aa9)** — Source with agents & insights
+- **[Juicy Profit Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6a5f43058c0081918bcb6f6c4aeaaaec)** — Shopify profit & ad analytics
+- **[Julius: AI Homework Helper](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cd6e1ec08191bdfbeb9204035cbf)** — Tutoring and Study Helper
+- **[Julius: Excel & Data Analysis](https://chatgpt.com/plugins/plugin_asdk_app_6ac840146dd88191a1fc2d8867adbba1)** — Analyze data and build reports
+- **[Julius: Math Solver & Stats](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cdf25bd081919b47010f72208164)** — Math Solver & Statistics help
+- **[Julius: PowerPoint & Slides](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cbda4b1c81918413a835814d9abd)** — AI presentation & slide maker
+- **[Julius: Sports Stats & Fantasy](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cf281fe8819192f8436ccb839683)** — Sports data and player stats
+- **[Jump](https://chatgpt.com/plugins/plugin_asdk_app_6ad69df308e881918b6ecd8e8796e141)** — AI for financial professionals
+- **[Jumpseat](https://chatgpt.com/plugins/plugin_asdk_app_69d6b47031808191927687c981a80340)** — Track flights
+- **[Jumpstart® Copilot](https://chatgpt.com/plugins/plugin_asdk_app_6ae9538f768481918d71ab0a95d4857c)** — Lead clients as the expert
+- **[JUNE](https://chatgpt.com/plugins/plugin_asdk_app_6a6759afdd20819185b27e68d2eccbad)** — Manage legal casework
+- **[Jungle Kids Activities](https://chatgpt.com/plugins/plugin_asdk_app_6ae46a3aaa9c8191a0bf1905acf0997f)** — Kids' activities in Singapore
+- **[Junocal](https://chatgpt.com/plugins/plugin_asdk_app_6ad231243ed881919c7ba8a03d5670f0)** — Bookings for your business
+- **[Jupiter Invoice](https://chatgpt.com/plugins/plugin_asdk_app_6ac409aad1ac8191a31045f1c7a97a70)** — Create and send invoices
+- **[Jupiter Signup](https://chatgpt.com/plugins/plugin_asdk_app_6ac2fd4ea2a081918390c1ca67224078)** — Sign-up forms with payments
+- **[JupiterFetch](https://chatgpt.com/plugins/plugin_asdk_app_6ad34fcbc6988191a378a5ad1ed57d9b)** — Brand profiles from a domain
+- **[JuridAI](https://chatgpt.com/plugins/plugin_asdk_app_6b05102b2c38819188173c46e1b42a70)** — Colombian law, verified
+- **[Juridata](https://chatgpt.com/plugins/plugin_asdk_app_6a3ba5ef1c448191a4c89868b2688b7e)** — Search Moroccan law & rulings
+- **[JurisAI-ICIDA](https://chatgpt.com/plugins/plugin_asdk_app_6aabdfbd5ff08191b8a5402c627c0af1)** — Cyprus legal research
+- **[Juriset](https://chatgpt.com/plugins/plugin_asdk_app_6afe1e75643081918c5396a62b71d7fc)** — Employment rules with sources
+- **[Jurispeed](https://chatgpt.com/plugins/plugin_asdk_app_6ad64dcbc3188191abf1092dc2952346)** — Chilean legal research
+- **[Jurisprudencia.io](https://chatgpt.com/plugins/plugin_asdk_app_6ad3713c409c81919ff23c7beb03a4c1)** — Jurisprudencia de España
+- **[Jurisprudências.ai](https://chatgpt.com/plugins/plugin_asdk_app_6abfcf48f41c819196babadb6fd50deb)** — Brazilian case law research
+- **[JURISPRUDENCIATOR](https://chatgpt.com/plugins/plugin_asdk_app_6a4797e3bcf08191b42708357864a7ea)** — Derecho español verificable
+- **[Juriv'IA](https://chatgpt.com/plugins/plugin_asdk_app_6ab904ea253c8191a7a2e1849a2bf1c2)** — Droit français vérifié
+- **[Jurly](https://chatgpt.com/plugins/plugin_asdk_app_6adaf78b5f188191a6f3e1b57a2fcbc6)** — LSAT prep inside ChatGPT
+- **[Jurnie](https://chatgpt.com/plugins/plugin_asdk_app_6ad9bd30e1e481919fb02072d69ee050)** — Turn goals into next actions
+- **[Jurnie](https://chatgpt.com/plugins/plugin_asdk_app_6ae3005293a08191b2862eb8ad87f593)** — Ask across all your meetings
+- **[Jurnool](https://chatgpt.com/plugins/plugin_asdk_app_6ad8fb75cfec8191b86477daf5919afa)** — Log money by chatting
+- **[Jus AI by Jus Mundi](https://chatgpt.com/plugins/plugin_asdk_app_6ace4f84b2a8819195f5210245c58eab)** — AI-powered legal research
+- **[Juscribe](https://chatgpt.com/plugins/plugin_asdk_app_6ac438d753188191b22c34d46f4d8039)** — Plan and track work in chat
+- **[Jusnote](https://chatgpt.com/plugins/plugin_asdk_app_6ae3484b240c8191876cfb5cf149babc)** — Your legal practice in chat
+- **[Juspay Genius](https://chatgpt.com/plugins/plugin_asdk_app_69cfabcbfe288191a30ae2015ab31ef3)** — Query payments and orders
+- **[Jusratio](https://chatgpt.com/plugins/plugin_asdk_app_6a694dbe3be481918c07b45c1452a1cc)** — Brazilian legal research
+- **[Just Domain](https://chatgpt.com/plugins/plugin_asdk_app_6a26ac048ee08191b990cc290964f851)** — Search and buy domain name
+- **[Just Eat](https://chatgpt.com/plugins/plugin_asdk_app_6a61fb81fd208191a30835fa66df9eee)** — Discover restaurants near you
+- **[Just Flow It](https://chatgpt.com/plugins/plugin_asdk_app_6ae32401d6f0819181dd7438755f2cab)** — Draw and edit BPMN diagrams
+- **[Just List](https://chatgpt.com/plugins/plugin_asdk_app_6afca360a5748191b9dc81100454df20)** — Shared lists, written by Justy
+- **[Just Publish](https://chatgpt.com/plugins/plugin_asdk_app_6a4d12457eb88191aa5972bec49b8081)** — Publish websites to a live URL
+- **[Just Travel](https://chatgpt.com/plugins/plugin_asdk_app_6ad71c993ad88191bea8e0f5644e4e55)** — Plan trips, flights and hotels
+- **[Just.](https://chatgpt.com/plugins/plugin_asdk_app_6afc325b963481918fbaa1a040e7d550)** — Your domain and your website
+- **[JustBlogged](https://chatgpt.com/plugins/plugin_asdk_app_6adf32894ffc819193aeb0575df21440)** — Start or manage your blog
+- **[JustDocs](https://chatgpt.com/plugins/plugin_asdk_app_6aee90800cc88191bc90ac4fa661452b)** — Documents and e-signatures
+- **[Justement](https://chatgpt.com/plugins/plugin_asdk_app_6aec64c163c48191b1256e83c373fd2a)** — Swiss legal research
+- **[JustGains](https://chatgpt.com/plugins/plugin_asdk_app_6ad7be3d12fc8191b1bc89a9fb501d08)** — Workouts, progress and meals
+- **[JusticeLibre](https://chatgpt.com/plugins/plugin_asdk_app_6ae27d4e69c08191a2fb16e235755c5c)** — French case law and codes
+- **[JusticeNow Library](https://chatgpt.com/plugins/plugin_asdk_app_6ab2afe4d07881918c7271435c777ad4)** — Chilean case law and statutes
+- **[JustitIA Lite](https://chatgpt.com/plugins/plugin_asdk_app_6aadf2524dfc8191838f353f1a1fa336)** — Review legal documents
+- **[justjoin.it](https://chatgpt.com/plugins/plugin_asdk_app_6ad76e8bda7c81918019be7ea6ee4a9d)** — Find IT jobs in Poland
+- **[Justlife](https://chatgpt.com/plugins/plugin_asdk_app_69940f7bc6548191bd21b75a722df9dd)** — Find and book home services
+- **[JustQRs](https://chatgpt.com/plugins/plugin_asdk_app_6ae9eda1d13881919913cb6fab9a8a08)** — QR codes you can edit & track
+- **[JustTranscribe](https://chatgpt.com/plugins/plugin_asdk_app_6acffa45954081919121d4d0797782ba)** — Video and audio to text
+- **[Justworks](https://chatgpt.com/plugins/plugin_asdk_app_6a63cb7da5008191af5de951c65dd536)** — Get PEO information
+- **[JusType](https://chatgpt.com/plugins/plugin_asdk_app_6afec84258388191ab664ca13a6090a2)** — Citation-backed legal research
+- **[juudd](https://chatgpt.com/plugins/plugin_asdk_app_6a993221cf8081919fd7194def9803f4)** — Put your AI project online
+- **[Juulio](https://chatgpt.com/plugins/plugin_asdk_app_6aad7da8bcb88191ad3f6970af48b509)** — AI for auto, collision & glass
+- **[JuzPost](https://chatgpt.com/plugins/plugin_asdk_app_6ac35f5e673c8191837b3d97fe84c761)** — Schedule posts to social media
+- **[JV Copilot](https://chatgpt.com/plugins/plugin_asdk_app_6adcfbaf1b3c8191bf79c99141562bf3)** — Organize JV marketing launches
+- **[jwatte.com Website Tools](https://chatgpt.com/plugins/plugin_asdk_app_6aefb343ae1c8191a3316270b7f6bd91)** — Find tools and site articles
+- **[JWT Claim Clock](https://chatgpt.com/plugins/plugin_asdk_app_6af76ecea91081919b6dff6b6200b559)** — JWT Claim Clock
+- **[Jymmo](https://chatgpt.com/plugins/plugin_asdk_app_6ad3a6ad63a08191984155cd670735e0)** — Fichas e histórico de treino

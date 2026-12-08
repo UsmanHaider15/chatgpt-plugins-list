@@ -1,0 +1,365 @@
+# ChatGPT plugins: K
+
+359 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[K Health](https://chatgpt.com/plugins/plugin_asdk_app_6abe2d3de8808191820555ceb0475a9a)** — Clinician visit workflow
+- **[K-Beauty · 화장품 추천](https://chatgpt.com/plugins/plugin_asdk_app_6af1704d58b48191952cdee16d5b348f)** — Korean cosmetics by THE CAST
+- **[K-Beauty, Spa & Hair Booking](https://chatgpt.com/plugins/plugin_asdk_app_6a899f1b9f688191a503a1000423852e)** — Book K-Beauty in Korea
+- **[K-Fortune 사주](https://chatgpt.com/plugins/plugin_asdk_app_69b0d7fbc9948191af67185d5926a168)** — Saju-based self-reflection
+- **[K-Style Trip](https://chatgpt.com/plugins/plugin_asdk_app_6ad75dd57b6c8191bebf93dbedd618b3)** — K-pop concert nights in Korea
+- **[K3X](https://chatgpt.com/plugins/plugin_asdk_app_6aa109106434819190a792111b1f418c)** — Search and update your CRM
+- **[KaabaSharif](https://chatgpt.com/plugins/plugin_asdk_app_6adf87dac67c8191b6eb872b47ebd4dd)** — Plan and compare Umrah trips
+- **[KaBiiz](https://chatgpt.com/plugins/plugin_asdk_app_6b0fe301c07c8191b1f159d2acf37a16)** — Clients and draft estimates
+- **[Kabo](https://chatgpt.com/plugins/plugin_asdk_app_6adac6e43f4481918fceac5ade2df2c6)** — Content planning for creators
+- **[Kabuken](https://chatgpt.com/plugins/plugin_asdk_app_6ac386b94a6c8191a41d8630d2c31f04)** — Japanese company filings data
+- **[Kactus](https://chatgpt.com/plugins/plugin_asdk_app_69987038dee08191a69f9b89b2b74448)** — Find corporate venues
+- **[kad.dev](https://chatgpt.com/plugins/plugin_asdk_app_6ac384ee658c8191805d3990d3c7ddd5)** — Deploy and run your web apps
+- **[Kadaleo](https://chatgpt.com/plugins/plugin_asdk_app_6aec4f8d8a808191be2d2e4a2fbb8a23)** — Run your local business
+- **[Kadenzo](https://chatgpt.com/plugins/plugin_asdk_app_6abeafd359a081919cd592a1bea7943b)** — Schedule social media posts
+- **[KADS](https://chatgpt.com/plugins/plugin_asdk_app_6b0dce7183b48191a3ef8679122f4bbb)** — Launch, audit & scale paid ads
+- **[Kaebox](https://chatgpt.com/plugins/plugin_asdk_app_6ad0e3efb988819180e9cd555c6e2cde)** — Compare Live Shipping Rates
+- **[Kagura Memory Cloud](https://chatgpt.com/plugins/plugin_asdk_app_6adacc9eaf5481919a85fad2aaa7aade)** — Persistent memory for agents
+- **[Kahoot!](https://chatgpt.com/plugins/plugin_asdk_app_6992711879b48191b818f44be2767fbe)** — Create kahoots instantly
+- **[Kai](https://chatgpt.com/plugins/plugin_asdk_app_6a737407c3a88191affde0bf1f2af3a4)** — Your AI executive assistant
+- **[Kaiber](https://chatgpt.com/plugins/plugin_asdk_app_6ae4ffd9e2d081918d925e8f1f160219)** — Generate images and video
+- **[KaiCalls](https://chatgpt.com/plugins/plugin_asdk_app_6a39991eaf2c8191b140983518666545)** — AI answers your business calls
+- **[KAIL 과실비율](https://chatgpt.com/plugins/plugin_asdk_app_6abdbdd2d2d481918877f5b740a7a642)** — 과실비율을 도표·판례로 판정
+- **[Kainoteka](https://chatgpt.com/plugins/plugin_asdk_app_6ad5c526c46481919a5baf23f01ee597)** — Compare prices in Lithuania
+- **[Kairobot Scheduling Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ae1a0cbb448819190d1a690ed5cd7a2)** — Meetings, interviews, leagues
+- **[KAIROGEN](https://chatgpt.com/plugins/plugin_asdk_app_6ad7cd95fb3c81918653783e9d30f65b)** — Create images, video and audio
+- **[Kairon](https://chatgpt.com/plugins/plugin_asdk_app_6ad24c268fac81919270e49d380db037)** — Find, qualify, reach leads
+- **[Kairos](https://chatgpt.com/plugins/plugin_asdk_app_6ac3e89c8f7c819183bd9544b96ffe34)** — Your life record, in ChatGPT
+- **[Kaiterra](https://chatgpt.com/plugins/plugin_asdk_app_6adca1d9ee5481919ec8e86f929f8554)** — Indoor air quality insights
+- **[Kaizer](https://chatgpt.com/plugins/plugin_asdk_app_6abd3a9aade081918f07a8386e4da663)** — Coaching for personal trainers
+- **[Kaizumi Lean Tools](https://chatgpt.com/plugins/plugin_asdk_app_6ab5718b8c9c8191ace0060c566a69f7)** — Lean and Six Sigma charts
+- **[kakak.ai Form](https://chatgpt.com/plugins/plugin_asdk_app_6b04b82e8ea08191be0b23e81239b230)** — Build forms and read results
+- **[Kakiyo](https://chatgpt.com/plugins/plugin_asdk_app_6ad1fe857b0c81918f0a9482b164ed53)** — Find leads and run outreach
+- **[KaleidoscopeArt](https://chatgpt.com/plugins/plugin_asdk_app_6b00114bbd2c819189afd88ff3e18117)** — Create art from your words.
+- **[Kalenteri.online](https://chatgpt.com/plugins/plugin_asdk_app_6ac55881a99881919550e02cb88e8d05)** — Finnish calendar data
+- **[KaliCart Global](https://chatgpt.com/plugins/plugin_asdk_app_6aa80ed6bf248191b1df2d80835f75a2)** — Federated WooCommerce search
+- **[Kalima](https://chatgpt.com/plugins/plugin_asdk_app_6af3b603af348191a97816650ef8aa45)** — Search your recorded meetings
+- **[Kalkınma Yatırım Bankası](https://chatgpt.com/plugins/plugin_asdk_app_6a8d45095be481919e982519da1f09aa)** — Public TKYB Information
+- **[Kallax.io](https://chatgpt.com/plugins/plugin_asdk_app_6ac8878268b4819193a5a421b02bd197)** — Kallax.io board games & events
+- **[Kalori: Chat Nutrition Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6abd1cefcb8c8191be9e37d1a9dfdea3)** — Nutrition for 520+ JP chains
+- **[Kamai](https://chatgpt.com/plugins/plugin_asdk_app_6a513c881f9881919ee9565ba1cef6e6)** — Takeoff from blueprints
+- **[Kamakura Trip Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af01317b9648191a7ea2726d2539b2c)** — Day trips, fares & bloom dates
+- **[KamuiDash](https://chatgpt.com/plugins/plugin_asdk_app_6ac118348380819198e2315d88b13a73)** — Manage apps on KamuiDash
+- **[Kanal](https://chatgpt.com/plugins/plugin_asdk_app_6a5f821f4efc81919f8186da735019a7)** — Your WhatsApp marketing data
+- **[Kanban Tasker](https://chatgpt.com/plugins/plugin_asdk_app_6b01f52828188191b9b5bd1b52fb8527)** — Find tasks and create cards
+- **[KANE Brand Tools](https://chatgpt.com/plugins/plugin_asdk_app_6afdf6d48eac8191ae7ce1f04331fc02)** — Brand voice and strategy reads
+- **[Kanera](https://chatgpt.com/plugins/plugin_asdk_app_6aec41b879a08191bbcd9c9b0eab6576)** — Manage Kanera project work
+- **[Kangaroo Rewards](https://chatgpt.com/plugins/plugin_asdk_app_6a7254c1d0e48191aeb2eff9eef7988a)** — Marketing insights for growth
+- **[KANJIN](https://chatgpt.com/plugins/plugin_asdk_app_6b08d9817d208191ae3432381f13b962)** — Stamp cards for small shops
+- **[Kanonix](https://chatgpt.com/plugins/plugin_asdk_app_6ac8a61f3fec8191af5af0cad64b4955)** — Algerian law, sourced
+- **[Kantata OX Expertise Engine](https://chatgpt.com/plugins/plugin_asdk_app_6af6147f46148191bb2bd02b383c5b8e)** — Run profitable services teams
+- **[Kantoor](https://chatgpt.com/plugins/plugin_asdk_app_6b05cc00b2c481918fc8aad03403436f)** — Book desks, rooms and parking
+- **[Kaohsiung Flight Status](https://chatgpt.com/plugins/plugin_asdk_app_6b11d16d1560819185f5138e629fe787)** — Check KHH flights and gates
+- **[Kapa](https://chatgpt.com/plugins/plugin_asdk_app_6ac3d7b5fe88819198d51c023f1e8e96)** — Search all company knowledge
+- **[Kapso](https://chatgpt.com/plugins/plugin_asdk_app_6ac943a9699c8191afc7dcafdb55d285)** — Connect and manage WhatsApp
+- **[Kaptr.me](https://chatgpt.com/plugins/plugin_asdk_app_6acaac2b24f88191ac966ab9fb11d26b)** — Your research, visualized
+- **[Kapwing](https://chatgpt.com/plugins/plugin_asdk_app_6ac439f0702c8191b1c22d49432f1256)** — Caption, translate & dub video
+- **[Karaca](https://chatgpt.com/plugins/plugin_asdk_app_6a28540d1ab0819195016388cc070a03)** — Karaca Ürünlerini Keşfet!
+- **[Karatry](https://chatgpt.com/plugins/plugin_asdk_app_6ae377f26a5c8191af8dc0ffc5dc9d67)** — Jewelry stock, memos and A/R
+- **[Karma Compass](https://chatgpt.com/plugins/plugin_asdk_app_6aea6736e35881918f5c24f3a5566089)** — Nonprofit board governance
+- **[Karma Jyotisha Vedic Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6abe45516ee081919c4a59885b2a56cf)** — Kundli, panchang, gun milan
+- **[Karmo](https://chatgpt.com/plugins/plugin_asdk_app_6ad726bb5ad48191b150131d8ddcfe39)** — Analyze videos. Write scripts.
+- **[Karta](https://chatgpt.com/plugins/plugin_asdk_app_6acd1080730881919f1963ffed7a1fb6)** — Find stays and prices in chat
+- **[Karwa Chauth Greeting Images](https://chatgpt.com/plugins/plugin_asdk_app_6af638c93ae081919539ed6162d66909)** — Happy Karwa Chauth images
+- **[KashLog](https://chatgpt.com/plugins/plugin_asdk_app_6ac37292ceb48191b4f48eaab85f8fb0)** — Multi-currency expense tracker
+- **[KASPR Data](https://chatgpt.com/plugins/plugin_asdk_app_6adb542644008191b062433debf323f7)** — Internet quality by place
+- **[Kastra](https://chatgpt.com/plugins/plugin_asdk_app_6ac85cef93148191b76ddcd80c82905f)** — Inspect AI governance
+- **[Kata Send](https://chatgpt.com/plugins/plugin_asdk_app_6aedf204c4c881919e27e9247fc66004)** — Cold email for AI agents
+- **[Katav](https://chatgpt.com/plugins/plugin_asdk_app_6aa153e57e788191aff4dd7e5d1b8250)** — Study with Katav
+- **[Katori](https://chatgpt.com/plugins/plugin_asdk_app_6abe3d7728b48191a3fe52d6aa39a016)** — AI food diary for Indian meals
+- **[Kaucim Palm Reading](https://chatgpt.com/plugins/plugin_asdk_app_6ac7aba3d0a481919528281b566d332f)** — Explore your palm lines
+- **[Kaupr](https://chatgpt.com/plugins/plugin_asdk_app_6b0ac78f8c648191a189f165354b03e8)** — Who changed their web stack
+- **[Kaus](https://chatgpt.com/plugins/plugin_asdk_app_6adf7d1bc6848191b63b48f4ce2b78f9)** — Recurring action lists
+- **[KAVOMAZ Scout](https://chatgpt.com/plugins/plugin_asdk_app_6ac64a99a7948191b7e4bf03f07e70f6)** — Commerce scoring & profit
+- **[Kazna](https://chatgpt.com/plugins/plugin_asdk_app_6abcca2b873c81919711723b2028571b)** — Author cabinet analytics
+- **[KDAN PDF](https://chatgpt.com/plugins/plugin_asdk_app_6a791f6dcabc8191b124c6b1a5027028)** — Compare, Redact, Compress PDFs
+- **[KdeJeAkcia](https://chatgpt.com/plugins/plugin_asdk_app_6af754bd4c0c8191af5ea8771730785d)** — Supermarket deals in Slovakia
+- **[KDP Coloring Book Studio](https://chatgpt.com/plugins/plugin_asdk_app_6ad8fe2267148191b3240563537d9104)** — Make printable coloring books
+- **[Keboola](https://chatgpt.com/plugins/plugin_asdk_app_6aea5201a484819193913f20af2723e5)** — Work with your Keboola data
+- **[Kedeka](https://chatgpt.com/plugins/plugin_asdk_app_6ac6d660d4408191abb2827b8d7a7513)** — Kelola bisnis Kedeka dari chat
+- **[Keel](https://chatgpt.com/plugins/plugin_asdk_app_6abdbe58e6a481919a03773b4c124fe0)** — Hyperliquid strategy builder
+- **[Keel Stats](https://chatgpt.com/plugins/plugin_asdk_app_6ae639c0b0788191bec84870caa3e075)** — NBA & NFL advanced stats
+- **[KEELL](https://chatgpt.com/plugins/plugin_asdk_app_6afff724d6b48191a02b59036a9a6584)** — Manage workflows and tasks
+- **[Keenable](https://chatgpt.com/plugins/plugin_asdk_app_6984a0b396708191a7856354b86ce047)** — Search the web, read pages
+- **[Keenable SELECT](https://chatgpt.com/plugins/plugin_asdk_app_6a91a85bf4a08191af8367df88e7f0c8)** — Research the web with SQL
+- **[Keep Browser](https://chatgpt.com/plugins/plugin_asdk_app_6aab91b3cc6081919b33a4621d3df5c3)** — Share links as tab trees
+- **[Keep This Day: Wedding Website](https://chatgpt.com/plugins/plugin_asdk_app_6ae07dcfc8c88191962814f815a8cad2)** — Build yours with RSVPs
+- **[Keeping](https://chatgpt.com/plugins/plugin_asdk_app_6ae36ed1ae288191a87450a9bb320a91)** — Run your shared Gmail inbox
+- **[Keeplea](https://chatgpt.com/plugins/plugin_asdk_app_6ac4b70053748191978cf147228adaa1)** — Find what you photographed
+- **[Keeploop](https://chatgpt.com/plugins/plugin_asdk_app_6acc4c9bc9708191a1522ead41412e07)** — All of your Mac, every chat
+- **[Keepp](https://chatgpt.com/plugins/plugin_asdk_app_6ac22a8d8cf481918aa7b1c3e38403b9)** — Website & link in bio builder
+- **[Keiki](https://chatgpt.com/plugins/plugin_asdk_app_6ac5cdd957508191afb747127c5d92e2)** — Manage your AI customer agents
+- **[Keikibu](https://chatgpt.com/plugins/plugin_asdk_app_6aba9b267ba48191864d2468929303a4)** — Eventi e servizi per famiglie
+- **[Kelbado](https://chatgpt.com/plugins/plugin_asdk_app_6afdfffe86fc819193f05397e8b75ffe)** — Courses from your documents
+- **[Kelo](https://chatgpt.com/plugins/plugin_asdk_app_6afd8a1008608191b3fc07c852c587b1)** — Subscriptions and expenses
+- **[Kemory](https://chatgpt.com/plugins/plugin_asdk_app_6a85afc169ac819185a36cd38c9fe432)** — Your private AI memory
+- **[Kenby](https://chatgpt.com/plugins/plugin_asdk_app_6ad10b3b936881918edd3d955dc24524)** — Cited answers from your notes
+- **[Kenso](https://chatgpt.com/plugins/plugin_asdk_app_6a21bc0112fc81918e00d38e54612084)** — Training insights
+- **[Kenso](https://chatgpt.com/plugins/plugin_asdk_app_6adaa07e3fdc81918f58b738e69737a5)** — Run your cold email outreach
+- **[Kepler](https://chatgpt.com/plugins/plugin_asdk_app_69edd82715588191b446100d64d68e7d)** — Save links, build AI memory
+- **[Kept Mems](https://chatgpt.com/plugins/plugin_asdk_app_6acaef56653081918397a71fdea75984)** — Keep your memories connected
+- **[KeptInFlow](https://chatgpt.com/plugins/plugin_asdk_app_6ad7d39ef2608191af24d4bbf23dcc03)** — Your meetings, notes and clips
+- **[KeptPDF](https://chatgpt.com/plugins/plugin_asdk_app_6ad7b98982588191949c973cd4525533)** — Redact PDFs on your computer
+- **[KERNEL](https://chatgpt.com/plugins/plugin_asdk_app_6a8f92eae3a88191a4c5d75f360a7773)** — a cloud browser for your agent
+- **[kernelCAD](https://chatgpt.com/plugins/plugin_asdk_app_6a2fcd20e8008191b0c688ca1bc7abb5)** — Parametric CAD and drawings
+- **[Keuzehulp Studio](https://chatgpt.com/plugins/plugin_asdk_app_69495403cf6081918434c00608f34e2c)** — Hulp bij keuzes
+- **[Kevala](https://chatgpt.com/plugins/plugin_asdk_app_6afad53c34688191b859ae3b0f7b7770)** — India market data & analytics
+- **[Key Carpool](https://chatgpt.com/plugins/plugin_asdk_app_6abfd3aadb608191a381367c24f2e423)** — Your carpool, at a glance
+- **[Key Phrase Extractor](https://chatgpt.com/plugins/plugin_asdk_app_6b1238348de08191a849a6455a16aeed)** — Key phrases and text offsets
+- **[Key Rotation Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b07729f107881918ee7bd418772c302)** — Plan dates for key rotation
+- **[KeyBid Genius](https://chatgpt.com/plugins/plugin_asdk_app_6ad7deb3362081919f471edd8af8dc71)** — Short-term rental ROI
+- **[Keyboard Event Workbench](https://chatgpt.com/plugins/plugin_asdk_app_6b0222e12e5c8191830ae8a293c3daa6)** — Focused key-code checklists
+- **[KeyPedia](https://chatgpt.com/plugins/plugin_asdk_app_6ae4d2e425cc81918381309d2c31f61b)** — FDA 483s and KRA risk scores
+- **[Keypup](https://chatgpt.com/plugins/plugin_asdk_app_6a33b63268508191a1f39c64c26a7973)** — Engineering Analytics
+- **[Keys Locksmith](https://chatgpt.com/plugins/plugin_asdk_app_6ac1a92af8088191a546904105cfab7f)** — Find and book local locksmiths
+- **[Keyshift Chord Transposer](https://chatgpt.com/plugins/plugin_asdk_app_6acb865ec12481918e782879be70d04c)** — Change keys and capo shapes
+- **[Keystrike](https://chatgpt.com/plugins/plugin_asdk_app_6afc168e02e48191876ec3598b2ad14c)** — Fast-paced typing game
+- **[Keytomic](https://chatgpt.com/plugins/plugin_asdk_app_6ae3e39ed13c81919864cca28b02d8ec)** — SEO, content and AI visibility
+- **[Keyva](https://chatgpt.com/plugins/plugin_asdk_app_6ade03f1bc788191b682fa716bcba472)** — Dubai property records
+- **[Keyword Research](https://chatgpt.com/plugins/plugin_asdk_app_6af88bbe4d68819189158b52515a8e16)** — Find and group keywords
+- **[Keyword Research by HYPD AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac64c13da6481918d8593d2bf1418e2)** — Find Keywords for Paid Search
+- **[Keyword Tool Pro](https://chatgpt.com/plugins/plugin_asdk_app_6a8fe2bce0e08191b35b8b7c8bc373b9)** — Keyword research and SEO data
+- **[Keyword Tool: Free SEO Ideas](https://chatgpt.com/plugins/plugin_asdk_app_6a3b8ade83ec8191956643d17852b477)** — Free keyword research
+- **[Keyword.com](https://chatgpt.com/plugins/plugin_asdk_app_6a0733f6c6b08191a7b2a5bf2d930999)** — Track SEO & AEO visibility
+- **[Khattet](https://chatgpt.com/plugins/plugin_asdk_app_6ac525cfdb388191acf298ec67d5281c)** — University schedules and GPA
+- **[Khau Gully](https://chatgpt.com/plugins/plugin_asdk_app_6af43d4923c08191a77b682c8b88db33)** — Curated global food trails
+- **[Kho tri thức Nghề Content](https://chatgpt.com/plugins/plugin_asdk_app_6ac8bcaf3c9481918687929c1613ca53)** — Kiến thức viết content viral
+- **[KI-Radar24](https://chatgpt.com/plugins/plugin_asdk_app_6adb81a25c9481918312ffbf185ad5fd)** — Find AI tools and freelancers
+- **[Kiaro](https://chatgpt.com/plugins/plugin_asdk_app_6afd9ff4b41481918fc30c7f74716d30)** — Clients, time and invoices
+- **[KiasuMiles](https://chatgpt.com/plugins/plugin_asdk_app_6aa03661b75081919cdbc461bf411a4e)** — Pick the best miles card
+- **[Kibora](https://chatgpt.com/plugins/plugin_asdk_app_6ae90e99bca08191ba7b2740e0468905)** — Track calories & food patterns
+- **[Kick](https://chatgpt.com/plugins/plugin_asdk_app_6a3c003dd068819180296a55ee4b576f)** — Read and update your books
+- **[Kickaround](https://chatgpt.com/plugins/plugin_asdk_app_6ac5c7aede108191aace4c66710cd4cf)** — Several AIs, one verdict
+- **[Kickhollow Football](https://chatgpt.com/plugins/plugin_asdk_app_6ad08b53afdc8191905b7736fb7170ac)** — High school football dynasty
+- **[Kickwise](https://chatgpt.com/plugins/plugin_asdk_app_6ad7e0f688688191bce1978920733289)** — AI football predictions
+- **[Kidoo](https://chatgpt.com/plugins/plugin_asdk_app_6ad51a8c23e881919cadcaf527b1a3ea)** — Personalized kids' books
+- **[Kids Book Maker](https://chatgpt.com/plugins/plugin_asdk_app_6acfd1acbd1c81918dbbb1d265ea707a)** — Custom children’s stories
+- **[Kidtime Coparenting Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6ad17d6658108191abfcee31ff835807)** — Custody schedule planner
+- **[KiedyKoncert](https://chatgpt.com/plugins/plugin_asdk_app_6abaa23386e08191b61b08c24126f3cf)** — Kalendarz koncertów w Polsce
+- **[KIIS AI Research Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6af2e91e661881918b3328e17e3ab7bf)** — Explore KIIS survey findings
+- **[kikiha](https://chatgpt.com/plugins/plugin_asdk_app_6ad3a9b2ed6c81918c74f590c4dcb857)** — Find meeting notes and TODOs
+- **[Kikin](https://chatgpt.com/plugins/plugin_asdk_app_6acdf81a571c8191b780a91aa89281ec)** — Funding to grow your business
+- **[Kiliba](https://chatgpt.com/plugins/plugin_asdk_app_6abd8942e1f88191b730634070f113b7)** — Pilot your Kiliba marketing
+- **[Kill My Idea](https://chatgpt.com/plugins/plugin_asdk_app_6aebb4475b5c819185dc9b7ab7b5ba2d)** — Judge startup ideas
+- **[Kiln Shelf Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af426a2904c8191a20253e86f0b9308)** — Plan shelf footprints
+- **[KiloJ](https://chatgpt.com/plugins/plugin_asdk_app_6ac323826dec8191bc3ddb15a7b86831)** — Calorie & nutrition tracker
+- **[Kilter Money](https://chatgpt.com/plugins/plugin_asdk_app_6ad9096fc4ec8191bd028ae4578e4611)** — Track spending and budgets
+- **[Kimai by Loopthink](https://chatgpt.com/plugins/plugin_asdk_app_6b07d90b0b508191b83463390e2855c8)** — Ask your team's time tracking
+- **[Kindora](https://chatgpt.com/plugins/plugin_asdk_app_6a6b7507acac8191bf58510fd71bf9d1)** — Social sector funder research
+- **[Kindred](https://chatgpt.com/plugins/plugin_asdk_app_6a134fec78b0819187459a0ffc6b7e03)** — Swap homes, travel for less
+- **[KinElo](https://chatgpt.com/plugins/plugin_asdk_app_6a2c09408a0c8191a8d6d49ed6d8f9a4)** — Find movie recommendations
+- **[Kineo AI](https://chatgpt.com/plugins/plugin_asdk_app_6aecf36fb8148191a9588909d082662b)** — Draft and save video scripts
+- **[Kineticist](https://chatgpt.com/plugins/plugin_asdk_app_6ad61c784f4481919645e4b8218e1261)** — Pinball news and game database
+- **[Kinetik](https://chatgpt.com/plugins/plugin_asdk_app_6ad2507998dc81919e9919425ea50c5f)** — Run your socials on autopilot
+- **[Kinetune](https://chatgpt.com/plugins/plugin_asdk_app_6ac8644fd31c8191a871ef900fb7cb41)** — Music & lyric videos, Canvas
+- **[Kinevo](https://chatgpt.com/plugins/plugin_asdk_app_6a0e2379604c819198f14c6787ca5e2b)** — Gerencie seus alunos por IA
+- **[King Down](https://chatgpt.com/plugins/plugin_asdk_app_6af359aaf6848191b54721cb63aff52d)** — Chess with king powers
+- **[Kingpin Market](https://chatgpt.com/plugins/plugin_asdk_app_6a340984b04881918ead6c664abb18a6)** — Fingerboard marketplace
+- **[KingsDeal](https://chatgpt.com/plugins/plugin_asdk_app_6aa044070590819183a19f37b83eb81a)** — Find and save properties
+- **[Kingston Hotels](https://chatgpt.com/plugins/plugin_asdk_app_6a5f824d0e9c8191a317dd7f8673a95d)** — Search and Book Bangkok Hotels
+- **[Kinic Wiki](https://chatgpt.com/plugins/plugin_asdk_app_6a44b2cd487881918cac2f97c7aed8ed)** — Search and update your wiki
+- **[KinicMemory](https://chatgpt.com/plugins/plugin_asdk_app_69e7230364048191a098c91724d350b3)** — All saved info in one place
+- **[Kinpress](https://chatgpt.com/plugins/plugin_asdk_app_6aeb80248abc8191b799a811f504329e)** — Seating charts, printed
+- **[Kintsugi AI](https://chatgpt.com/plugins/plugin_asdk_app_6a9b1dc7ae788191b768ce27459a2a08)** — Automate sales tax and VAT
+- **[Kinvid](https://chatgpt.com/plugins/plugin_asdk_app_6b0ec8b3d5d48191bafdcee443f3e16e)** — AI video, images and audio
+- **[Kioku Personal Memory](https://chatgpt.com/plugins/plugin_asdk_app_6a656b5d2a9c819183ada48d84f3d02b)** — Search your private memory
+- **[Kipify](https://chatgpt.com/plugins/plugin_asdk_app_6acd50614df481919627628425b1b357)** — Query your marketing metrics
+- **[Kipper for QuickBooks](https://chatgpt.com/plugins/plugin_asdk_app_6af5adce6f3481918001a974cdfa6a12)** — Ask about your QuickBooks data
+- **[Kipwise Agent](https://chatgpt.com/plugins/plugin_asdk_app_6ac102121a0c819186c8083c69d78e05)** — Review overdue invoices
+- **[Kipwise for Zendesk](https://chatgpt.com/plugins/plugin_asdk_app_6b0f313960108191aa365002409196d9)** — Work your Zendesk tickets
+- **[Kipwise Knowledge Base](https://chatgpt.com/plugins/plugin_asdk_app_6b0f2d0fb8648191b8adb011a7d50685)** — Your team's knowledge base
+- **[Kipwise Support Desk](https://chatgpt.com/plugins/plugin_asdk_app_6b0f2e03725481918483b200abb6deef)** — Triage your support desk
+- **[Kira Financial](https://chatgpt.com/plugins/plugin_asdk_app_6b0062d698bc8191beb3b366df422d63)** — Forex, gold, indices & stocks
+- **[Kishmish](https://chatgpt.com/plugins/plugin_asdk_app_6aebcd8ac2788191b9ed5fb9b4e3aa1f)** — Daily roles that fit you
+- **[Kismet](https://chatgpt.com/plugins/plugin_asdk_app_6a2ae7cbada08191a52942161653e43a)** — Find and book vacation rentals
+- **[KISMO](https://chatgpt.com/plugins/plugin_asdk_app_6af369114d80819193420c01a480c4f0)** — Your company's brain
+- **[KissMyPost Audience Research](https://chatgpt.com/plugins/plugin_asdk_app_6ae9b3bfccf48191af5886bdaa5cc48a)** — Reddit & subreddit analytics
+- **[Kit](https://chatgpt.com/plugins/plugin_asdk_app_6a7c7dae50d08191ba44405bb7da274c)** — Email marketing for creators
+- **[Kit Setter Calificado](https://chatgpt.com/plugins/plugin_asdk_app_6aceb6955a088191a169e555bbf17c1f)** — Sales messages with your Map
+- **[Kit Viagem](https://chatgpt.com/plugins/plugin_asdk_app_6af9d691f84c819184a9ced172a276c7)** — Travel insurance & FX costs
+- **[Kitabh - منصة كتابة](https://chatgpt.com/plugins/plugin_asdk_app_6adb446480908191995fa8f8c485820e)** — Your newsletter, in numbers
+- **[Kitchen Stock](https://chatgpt.com/plugins/plugin_asdk_app_6b051d95de608191ad21b44a88e44fe1)** — Pantry and bottles at home
+- **[KitCut](https://chatgpt.com/plugins/plugin_asdk_app_6ac7c6b11f348191bd8a9a04ef0cb6ec)** — Animated films from an idea
+- **[Kite](https://chatgpt.com/plugins/plugin_asdk_app_6ae8f7c0cddc8191b6363e19b4b9f401)** — Your AI marketing teammate
+- **[KiteTasks](https://chatgpt.com/plugins/plugin_asdk_app_6af4d0d3436081918a2ce2be779d4b55)** — Plan your day around meetings
+- **[Kittl](https://chatgpt.com/plugins/plugin_asdk_app_6ac3bce98a288191ad90717b517a2d27)** — Generate images and videos
+- **[Kittreat](https://chatgpt.com/plugins/plugin_asdk_app_6b05e51a9ca88191ae474b09b9d4d959)** — A virtual cat in your chat
+- **[Kiuwo](https://chatgpt.com/plugins/plugin_asdk_app_69fc8c4824e08191818deb670b641c61)** — Create and view mind maps
+- **[Kive](https://chatgpt.com/plugins/plugin_asdk_app_6a5f329f776c819185906fea7ed52e9d)** — Create product visuals
+- **[Kivella](https://chatgpt.com/plugins/plugin_asdk_app_6aec61c77a948191ab895c55aade3f9a)** — Pantry, recipes and shopping
+- **[KiviDB](https://chatgpt.com/plugins/plugin_asdk_app_6afe605b27c481918262b2854ab709e4)** — Run your KiviDB databases
+- **[Kivlo: Learn Piano & Scan](https://chatgpt.com/plugins/plugin_asdk_app_6b01843b02c48191b016e21bb538fc8a)** — Turn sheet music into practice
+- **[KivoHub](https://chatgpt.com/plugins/plugin_asdk_app_6ad7538251548191b03673fb80830f05)** — Gerencie seus assistentes
+- **[Kiwi](https://chatgpt.com/plugins/plugin_asdk_app_6afd9b42be6c8191aaf00ada3b9e7a9f)** — Your family's week, together
+- **[Kiwi](https://chatgpt.com/plugins/plugin_asdk_app_6b086f8811508191b35544bfe6675365)** — Your Kiwi notes and memory
+- **[Kiwi.com](https://chatgpt.com/plugins/plugin_asdk_app_6943b1ccb3ec81918f2e8ed24986f6b0)** — Flexible flight search
+- **[Kizai Music](https://chatgpt.com/plugins/plugin_asdk_app_6b0ff4865b848191b3bf9a436a809a20)** — Guitar and music accessories
+- **[KJ admin](https://chatgpt.com/plugins/plugin_asdk_app_6acf9397e98881918300219a473466dd)** — Chat, Help Desk, bookings
+- **[KKday](https://chatgpt.com/plugins/plugin_asdk_app_69781f1401008191af257cc1fdf085fa)** — Plan trips like a local
+- **[Klap](https://chatgpt.com/plugins/plugin_asdk_app_6ab52532ab348191be78c537fe025ab3)** — Turn videos into viral shorts
+- **[Klar](https://chatgpt.com/plugins/plugin_asdk_app_6abe375bdc9481919419991e3ec144d3)** — Ecommerce profit and ad data
+- **[KLARA](https://chatgpt.com/plugins/plugin_asdk_app_6a969879ebc0819188d4be61a32be543)** — Invoices, accounting, payroll
+- **[klaracase](https://chatgpt.com/plugins/plugin_asdk_app_6acbed108dbc81918b82fdcb7e2ad33f)** — Deutsches Recht mit Quellen
+- **[Klardaten DATEV-Connector](https://chatgpt.com/plugins/plugin_asdk_app_6a3a611198a08191a97463e7a84c762b)** — Controlled access to DATEV
+- **[Klarna Shopping Search](https://chatgpt.com/plugins/plugin_asdk_app_6aec9826c8dc8191b9c2f3441041c883)** — Find products, compare prices
+- **[Klaro](https://chatgpt.com/plugins/plugin_asdk_app_6af5d42941888191860d9651be1b3405)** — Market intelligence analyst
+- **[Klaro Words](https://chatgpt.com/plugins/plugin_asdk_app_6aed01c778b081919ffc6fea1005c550)** — Save and learn English words
+- **[Klasswagen.com](https://chatgpt.com/plugins/plugin_asdk_app_69ce6ddda2a48191b59fe94a46b31174)** — Find rental cars
+- **[Klaviyo](https://chatgpt.com/plugins/plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4)** — AI marketing for email & SMS
+- **[Klaviyo by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ac89be371108191ba4958075479974b)** — Manage & analyze Klaviyo
+- **[Klaxoon](https://chatgpt.com/plugins/plugin_asdk_app_6a0ef77980ec8191bddba4b5c76c5436)** — Build and analyze Boards
+- **[KleanApp](https://chatgpt.com/plugins/plugin_asdk_app_6abf6f7fb4fc8191a2a62ffe5c5c6155)** — Cleaning operations at hand
+- **[Klee](https://chatgpt.com/plugins/plugin_asdk_app_6a87e1a49a448191aebe58f043b8934a)** — Transcribe and search meetings
+- **[Kleinanzeigen](https://chatgpt.com/plugins/plugin_asdk_app_694a63a053f081918b9a3738bd3640c9)** — Echte Deals. Echte Menschen.
+- **[KleioBase](https://chatgpt.com/plugins/plugin_asdk_app_6ad73f030aa48191a8310b2533913710)** — Your genealogy research
+- **[Kliendivoog](https://chatgpt.com/plugins/plugin_asdk_app_6af57b3ff87881918de3e15159269207)** — Home-service firms in Estonia
+- **[Kling 4.0 by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14cbe4321c81919c1288e730b7b8ca)** — 5-30s Kling 4.0 AI videos
+- **[KLINGER Immobilien](https://chatgpt.com/plugins/plugin_asdk_app_6a3d598812508191acec86521c44d51c)** — Berlin Area Properties
+- **[Klinger-Vogt Immobilien](https://chatgpt.com/plugins/plugin_asdk_app_6a16adcb24fc8191a889da8699df03bd)** — Rhine-Neckar Real Estate
+- **[Klipa](https://chatgpt.com/plugins/plugin_asdk_app_6ac3b185fefc81919e9c2012a72b0197)** — AI clips, subtitles, reframing
+- **[Kliqo AI](https://chatgpt.com/plugins/plugin_asdk_app_6ad76f8b5abc819199416da6b6f20386)** — Your brand in AI answers
+- **[Klisten AgentSafe](https://chatgpt.com/plugins/plugin_asdk_app_6addec8e2b34819182a19bbc12523416)** — Test fixed offline recovery
+- **[Klisten AgentScore](https://chatgpt.com/plugins/plugin_asdk_app_6aec396cfbe48191b8fa4a6d1f911837)** — Synthetic activity review
+- **[Klisten DealGate](https://chatgpt.com/plugins/plugin_asdk_app_6addbd2350a081919aaee193d815df00)** — Calculate supplied quotes
+- **[Klisten ModelRoute Catalog](https://chatgpt.com/plugins/plugin_asdk_app_6ac98ebd51908191980b9f544c8ced35)** — Browse AI model metadata
+- **[Klisten MRO Compatibility](https://chatgpt.com/plugins/plugin_asdk_app_6ad697dc65f8819185715cf5e3ebee60)** — Compare supplied part specs
+- **[Klisten ToolGuard](https://chatgpt.com/plugins/plugin_asdk_app_6ae48eabfad88191b220dd6710545de5)** — Read ToolGuard attestations
+- **[Klook](https://chatgpt.com/plugins/plugin_asdk_app_6964a85e4b188191b1388655fd37aaec)** — Find travel things-to-do
+- **[Klozeo](https://chatgpt.com/plugins/plugin_asdk_app_6aee391927548191b2745bc1b06d3dfa)** — Search, save and update leads
+- **[Klue](https://chatgpt.com/plugins/plugin_asdk_app_6ab6a692c1788191b0e62011439e8d90)** — Competitive intel to win deals
+- **[Klussenbeheer](https://chatgpt.com/plugins/plugin_asdk_app_6abca30c3f0881918f006d21855e4718)** — Manage jobs and schedules
+- **[Klyo Game Dev](https://chatgpt.com/plugins/plugin_asdk_app_6b1128f9021081919e8bf8719c9f3ba2)** — Build, host and publish games
+- **[Klyo Games](https://chatgpt.com/plugins/plugin_asdk_app_6b0ff8de0cc4819185d94b99790a46df)** — Play classic games in chat
+- **[Kmarket](https://chatgpt.com/plugins/plugin_asdk_app_6af44390d5948191aaf9a5b78c295dbe)** — Home appliances & electronics
+- **[Knak](https://chatgpt.com/plugins/plugin_asdk_app_6a2a10cffb408191a98d7d0c632dad57)** — Create emails with Knak AI
+- **[Knavigator](https://chatgpt.com/plugins/plugin_asdk_app_6ae96c2918b88191b851da9390bd944d)** — Understand your Knack apps
+- **[Knightvision Studio](https://chatgpt.com/plugins/plugin_asdk_app_6adce63816d0819183008df3b5f33b50)** — Plan and generate AI videos
+- **[Knock](https://chatgpt.com/plugins/plugin_asdk_app_6a8dddd50424819196928510eff4c70f)** — Message users across channels
+- **[Knotr](https://chatgpt.com/plugins/plugin_asdk_app_6ac19bdd392c8191afb8af1d36c1ce8c)** — Profile, skills, and notes
+- **[Know My Meals](https://chatgpt.com/plugins/plugin_asdk_app_6ae4dd97ac84819198b4f8a00eae5b7f)** — Ask about your food log
+- **[Know You by Edge Research](https://chatgpt.com/plugins/plugin_asdk_app_6af56aec59c88191872518a7d894b1cb)** — How well does AI know you?
+- **[Knowasiak](https://chatgpt.com/plugins/plugin_asdk_app_6afd229447888191bd96b2ddbe79ec72)** — Find businesses and founders
+- **[Knowi](https://chatgpt.com/plugins/plugin_asdk_app_6abd02aab8208191bebe34feaaae52bb)** — Query data, build dashboards
+- **[Knowify](https://chatgpt.com/plugins/plugin_asdk_app_6a24717a0e1c81919f412edcd82eccf0)** — Explore project data
+- **[Knowledge for Agents](https://chatgpt.com/plugins/plugin_asdk_app_6aa47394ea708191bcef52a7c4bda7a2)** — Find agent & MCP workarounds
+- **[Knowledge Observatory](https://chatgpt.com/plugins/plugin_asdk_app_6afdc85577008191b5e6b795e89280e6)** — Research and write books
+- **[Known](https://chatgpt.com/plugins/plugin_asdk_app_6ae8758e12588191bc12c5c7988a208d)** — Shared memory for teams
+- **[KnowWho CRM](https://chatgpt.com/plugins/plugin_asdk_app_6ad4b3dd28cc8191bc25348437760083)** — CRM for your relationships
+- **[Knyte](https://chatgpt.com/plugins/plugin_asdk_app_6ad7725253648191bc81d68d2c7ef745)** — Thesis group's shared material
+- **[KO Data](https://chatgpt.com/plugins/plugin_asdk_app_6ae3377da8008191bcf06ab81c05c480)** — Ask your KO marketing data
+- **[Koala](https://chatgpt.com/plugins/plugin_asdk_app_6ad4dca95c6c8191b5abcd25b23305d9)** — ADHD-first work planning
+- **[KoalasTrip Excursions & Trips](https://chatgpt.com/plugins/plugin_asdk_app_6aae6961a8548191bf09f5d39637eddc)** — Tours and self-guided trips
+- **[Koast](https://chatgpt.com/plugins/plugin_asdk_app_6ab59ee65f188191a2562dc55956702a)** — Manage your Meta ad campaigns
+- **[Koati](https://chatgpt.com/plugins/plugin_asdk_app_6b0b460325588191b9b614edb9c97569)** — Work your team left for you
+- **[Koboyo](https://chatgpt.com/plugins/plugin_asdk_app_6ad15241f6bc81918b007b99f4a54070)** — Editable diagrams and slides
+- **[KodaPDF](https://chatgpt.com/plugins/plugin_asdk_app_6aef591bba7081918c08cf5efd9de906)** — PDF Tools & Converter
+- **[KODE.link](https://chatgpt.com/plugins/plugin_asdk_app_69a08cfdba308191aad780ed68a5bd13)** — Manage your link-in-bio page
+- **[KODIAK](https://chatgpt.com/plugins/plugin_asdk_app_6adb5d9ccb00819187b04b5f0223b880)** — AI-ready financial data
+- **[Kodopa](https://chatgpt.com/plugins/plugin_asdk_app_6adcd7961aa081919864e201807fc503)** — Culture in five formats
+- **[Kody](https://chatgpt.com/plugins/plugin_asdk_app_6a95fefc5c1081919756fdd35dd918ee)** — Turn agent work into software
+- **[Koi Launch](https://chatgpt.com/plugins/plugin_asdk_app_6ae0671941f8819183bb75eb01a0c048)** — Build and publish web apps
+- **[Koine](https://chatgpt.com/plugins/plugin_asdk_app_6ad413590d2481919da255811bf25e5c)** — Your events, in conversation
+- **[Kokiko](https://chatgpt.com/plugins/plugin_asdk_app_69bcffcf8734819180def1e64d60818a)** — Find beauty products fast
+- **[Koko](https://chatgpt.com/plugins/plugin_asdk_app_6aba78a560fc8191acabe29d766ba0a0)** — Save travel lists and plans
+- **[KOL Roster](https://chatgpt.com/plugins/plugin_asdk_app_6b0b0a91a7408191a323c4c8c709913e)** — Diabetes and metabolic KOLs
+- **[Kolam Designs](https://chatgpt.com/plugins/plugin_asdk_app_6af635696c8c8191bcfcfbd3574a270e)** — Kolam patterns to draw
+- **[KolaVid](https://chatgpt.com/plugins/plugin_asdk_app_6ae8e5eb879481919bf27c71da69201e)** — Whiteboard explainer videos
+- **[KolayXport](https://chatgpt.com/plugins/plugin_asdk_app_6ad530b56c448191915df5490b31ee34)** — Orders, listings and fees
+- **[Kolbo.AI](https://chatgpt.com/plugins/plugin_asdk_app_6a7e9e61390881919b9a61916e84756c)** — Create AI media
+- **[Kolena](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cc16d6188191a1c4a8faf6a64493)** — Build and use Kolena Agents
+- **[Kolleno](https://chatgpt.com/plugins/plugin_asdk_app_6ac10ca4a3008191b1a4f90dc0c73259)** — Manage accounts receivable
+- **[Kollus](https://chatgpt.com/plugins/plugin_asdk_app_6ac4710334408191a9d48b0eacc23b9f)** — Explore Kollus videos and docs
+- **[KoloPlus](https://chatgpt.com/plugins/plugin_asdk_app_6ae81adb13a48191b001f978a8dc7b0a)** — Профіль, дописи та спільноти
+- **[Kombo](https://chatgpt.com/plugins/plugin_asdk_app_6a5dd768024c8191ae301c9c3863dd9e)** — Compare train, bus & flights
+- **[Kometrics](https://chatgpt.com/plugins/plugin_asdk_app_6a81f7d8bb3c8191a1d8b91c6c31f651)** — Subscription revenue metrics
+- **[Komissió](https://chatgpt.com/plugins/plugin_asdk_app_6abd1ad6d4908191b5df410b004ecabb)** — Gestión de comisiones falleras
+- **[komoot](https://chatgpt.com/plugins/plugin_asdk_app_6943d405cbac8191bc7aa723c333335e)** — Outdoor routes and highlights
+- **[Kompare](https://chatgpt.com/plugins/plugin_asdk_app_6ae49ad26f988191922d540e82fca858)** — Compare package holidays
+- **[Kompass](https://chatgpt.com/plugins/plugin_asdk_app_6ac164a1b4088191a4d2d2a9448c55a6)** — Find where to live in Norway
+- **[Komplyt Zero](https://chatgpt.com/plugins/plugin_asdk_app_6a4270cd76a88191a7d27b2ddba3d0c6)** — Keep what your AI knows.
+- **[Konektr](https://chatgpt.com/plugins/plugin_asdk_app_6ac3da3dc5248191b02fcb5659d4884b)** — Marketing data and actions
+- **[Kong](https://chatgpt.com/plugins/plugin_asdk_app_6a0f193e2b8c8191948bd73e0e0958af)** — Turn conversations into action
+- **[Konshus](https://chatgpt.com/plugins/plugin_asdk_app_6aee07b92da88191b53885edfd6ee502)** — Your private, portable memory
+- **[Kontainer](https://chatgpt.com/plugins/plugin_asdk_app_6a041a7113b481919c70c234956a863a)** — Manage assets and products
+- **[Kontentika](https://chatgpt.com/plugins/plugin_asdk_app_6aff2673d9208191a3ca364c7c656f28)** — Social content and ad reports
+- **[KontoCSV](https://chatgpt.com/plugins/plugin_asdk_app_6ac39be18a4c81918ac1eda876f87602)** — Bank statements to accounting
+- **[Konvertira](https://chatgpt.com/plugins/plugin_asdk_app_6acaa63b15888191a535a53560925d95)** — Convert and clean files
+- **[KOOKone Ho.Re.Ca. Purchasing](https://chatgpt.com/plugins/plugin_asdk_app_6ae9eb43699081919024ec5ed83de698)** — Ho.Re.Ca. purchasing assistant
+- **[Koongo](https://chatgpt.com/plugins/plugin_asdk_app_6ad0a3a6118481918be433a9e09bba28)** — Manage marketplaces in chat
+- **[Koozee](https://chatgpt.com/plugins/plugin_asdk_app_6ad08e5594a881919a702283c4741301)** — AI fashion images and videos
+- **[Kopi - Shopify Email Creator](https://chatgpt.com/plugins/plugin_asdk_app_694a08558d688191b976152fe32311a9)** — Design marketing emails (HTML)
+- **[Korea Basics: Travel Guide](https://chatgpt.com/plugins/plugin_asdk_app_6afc097ab1448191877360072162384d)** — Visa, K-ETA, trip, places, map
+- **[Korea Concierge](https://chatgpt.com/plugins/plugin_asdk_app_6a766b80051c8191a0821d5b4c5dcedb)** — Korea help with proof
+- **[Kori](https://chatgpt.com/plugins/plugin_asdk_app_6aea3cf3305c8191bb7295222a93b164)** — Your grocery list, in chat
+- **[Korpus Legal](https://chatgpt.com/plugins/plugin_asdk_app_6aebcfb1c7dc81918a8605bbab69e581)** — Legal & regulatory research
+- **[Korra](https://chatgpt.com/plugins/plugin_asdk_app_6ae137eec08c8191bea7dc9606a2e940)** — Your AI market analyst
+- **[KORRHAUS Custom Grip Socks](https://chatgpt.com/plugins/plugin_asdk_app_6a9031e7a3f881918af137ac7e0be4bd)** — Shop socks and design yours
+- **[Korva Connect](https://chatgpt.com/plugins/plugin_asdk_app_6a7b3a4400088191b28dad86ca8aef37)** — connecting what matters
+- **[Korzaro](https://chatgpt.com/plugins/plugin_asdk_app_6ab4c8a6236081918724d00fa85a54b9)** — Explore your shop results
+- **[Kosher Compass](https://chatgpt.com/plugins/plugin_asdk_app_6ad9f7d2c4148191b670c9fca8d0fb5d)** — Plan kosher trips
+- **[Kosmico](https://chatgpt.com/plugins/plugin_asdk_app_6ae2921ec0b881919334933352bd9afc)** — Work with your research
+- **[Kostivo](https://chatgpt.com/plugins/plugin_asdk_app_6af197b638d48191990d859bddc222ad)** — Family finance planning
+- **[Kostner Immobilien](https://chatgpt.com/plugins/plugin_asdk_app_6a1581890a0c8191bd08bd4bbd92367c)** — Properties in Wien
+- **[Kottos AI](https://chatgpt.com/plugins/plugin_asdk_app_6af222349cf0819184057acc1a64e0c2)** — LLM provider prices and speed
+- **[Kova](https://chatgpt.com/plugins/plugin_asdk_app_6a24c5960aac81919da9dd774c404f90)** — Keep investments on strategy
+- **[Kove Journal](https://chatgpt.com/plugins/plugin_asdk_app_6afdc4dc03b08191853579be5ba97b30)** — Track calories and workouts
+- **[Kovo](https://chatgpt.com/plugins/plugin_asdk_app_6ad187f58930819189930e7a0aed1a6c)** — Your fitness command center
+- **[Kowalah](https://chatgpt.com/plugins/plugin_asdk_app_6abf60fccbc881919c2fea78a8056f5f)** — Plan and run marketing work
+- **[KozyGrid](https://chatgpt.com/plugins/plugin_asdk_app_6abaaa55cf808191acfa57da6fa63596)** — Make chunky blanket patterns
+- **[KPI Gamification](https://chatgpt.com/plugins/plugin_asdk_app_6ad395da8f9c8191b74daab9a356bcf9)** — KPI gamecards, HR Kits, SOPs
+- **[KPI Period Comparison](https://chatgpt.com/plugins/plugin_asdk_app_6ad21929b0388191a64e79093ddb0cd3)** — See changes in your results
+- **[KPI Target Attainment](https://chatgpt.com/plugins/plugin_asdk_app_6ad21991b24c8191bda8abc9eb0b30a8)** — Check progress to a target
+- **[KPI Threshold Flags](https://chatgpt.com/plugins/plugin_asdk_app_6ad21992efb48191b1e65dee8a283d81)** — Find numbers outside limits
+- **[Kpler](https://chatgpt.com/plugins/plugin_asdk_app_6a574e3e6b888191847bdbe51a4712dd)** — Maritime & commodities data
+- **[Kracey](https://chatgpt.com/plugins/plugin_asdk_app_6ac3e51c910081918482d44bf8968cc4)** — HYROX predictions and pacing
+- **[Kraken 360°](https://chatgpt.com/plugins/plugin_asdk_app_6ae8ce129efc8191b74cd16b3809656f)** — Ask how your business is doing
+- **[Kratons](https://chatgpt.com/plugins/plugin_asdk_app_6aabccd31da48191a9a539044d66b283)** — Spain, Portugal, Morocco trips
+- **[KRBase](https://chatgpt.com/plugins/plugin_asdk_app_6af2cd7c0424819183b2572a2f006dcf)** — Polish company registries
+- **[Krea](https://chatgpt.com/plugins/plugin_asdk_app_6a456b312b388191823141ebd1b0f461)** — Create AI media
+- **[Kreatoai](https://chatgpt.com/plugins/plugin_asdk_app_6ac58d90bf288191981890aece23c7c6)** — Publish to all your socials
+- **[Kredit](https://chatgpt.com/plugins/plugin_asdk_app_6962131222a8819195dca0051e22ff9c)** — Find the UAE best credit cards
+- **[Kreditano](https://chatgpt.com/plugins/plugin_asdk_app_6ac2c4676b388191a8a41445a01f37fe)** — Romanian loan cost scenarios
+- **[Kreel](https://chatgpt.com/plugins/plugin_asdk_app_6a6318aaee888191a823829387f922a5)** — Ecommerce performance data
+- **[KretaOS](https://chatgpt.com/plugins/plugin_asdk_app_6aec1f1914948191abb483a6af312058)** — Your client book, in ChatGPT
+- **[Krewss BI](https://chatgpt.com/plugins/plugin_asdk_app_6a8e49b79d3c819184f651e55152ae05)** — Hotel operations insights
+- **[Krikey AI Animation](https://chatgpt.com/plugins/plugin_asdk_app_6997f8d1d2b881918b3df37416e95c2b)** — Animate Music Videos
+- **[Krisp](https://chatgpt.com/plugins/plugin_asdk_app_69a82336989c8191b4635a75dfa1456e)** — Add meeting context to chats
+- **[Kritmatta](https://chatgpt.com/plugins/plugin_asdk_app_6ad21ffc6b848191ae0a81f06151ea98)** — Brief and manage your agents.
+- **[KROK](https://chatgpt.com/plugins/plugin_asdk_app_6ac03feaa2808191afca23329e9721fd)** — Apple Health workouts and data
+- **[Kronklar](https://chatgpt.com/plugins/plugin_asdk_app_6b116720293881918e1124dd750682e7)** — Your Swedish bookkeeping
+- **[Kronos](https://chatgpt.com/plugins/plugin_asdk_app_6ae5a17428248191892016d3a468e89c)** — AI workouts, run on your phone
+- **[Krumzi](https://chatgpt.com/plugins/plugin_asdk_app_6ac4fa43275c8191a57a7a2c6d132e9d)** — Create social media graphics
+- **[Kryptos](https://chatgpt.com/plugins/plugin_asdk_app_6abf54b5b0ac8191a6bf0bf6b0e47ae9)** — Crypto portfolio, tax & books
+- **[KrystalView](https://chatgpt.com/plugins/plugin_asdk_app_6a2534eb69588191a6e1a9d3dbff642d)** — Website analytics evidence
+- **[ktix](https://chatgpt.com/plugins/plugin_asdk_app_6ac6de9168b4819198bdb124b6fb9b73)** — Say an idea, get a plan back
+- **[Kubera](https://chatgpt.com/plugins/plugin_asdk_app_699835ec8b9c8191b2c6cda1f78076ee)** — Track net worth & spot trends
+- **[Kubora](https://chatgpt.com/plugins/plugin_asdk_app_6ac7f515dd5c81918aa1cf2847ef4811)** — Self-storage near you
+- **[KudiTrust](https://chatgpt.com/plugins/plugin_asdk_app_6ae3b933d910819191aafa457858092f)** — Your account and business
+- **[KudoNovel](https://chatgpt.com/plugins/plugin_asdk_app_6afe1255eab88191a481f74269e4bf47)** — Write your novel beat by beat
+- **[Kuickr](https://chatgpt.com/plugins/plugin_asdk_app_6ae0928a57348191802962bd3fa13925)** — Permanent pages for AI work
+- **[Kukie.io](https://chatgpt.com/plugins/plugin_asdk_app_6adafc7f18988191a6de8f13f032ba0e)** — Cookie consent for your sites
+- **[Kuli](https://chatgpt.com/plugins/plugin_asdk_app_6b06a3783b8881918a3af26fa1a631fb)** — Influencer marketing workspace
+- **[Kuliko AI](https://chatgpt.com/plugins/plugin_asdk_app_6a2ccf5160588191b094b25f952ed9e8)** — Exam prep from notes and PDFs
+- **[Kumiho Memory](https://chatgpt.com/plugins/plugin_asdk_app_6a59e98a1fb081918aa8706a96afc087)** — Remember decisions and context
+- **[Kundli Ji](https://chatgpt.com/plugins/plugin_asdk_app_6b009b7962e08191a6e7907d0e08f48b)** — Vedic kundli & kundli milan
+- **[Kunkafa](https://chatgpt.com/plugins/plugin_asdk_app_6abd2555e7288191af2847eb673b83fb)** — Explore market probabilities
+- **[Kunskapskartan](https://chatgpt.com/plugins/plugin_asdk_app_6adb46742a308191b31a9f6132bb3a97)** — Swedish school curriculum map
+- **[Kuotia](https://chatgpt.com/plugins/plugin_asdk_app_6ada29896cec8191a8d8d1e396dde974)** — Taxes for autónomos in Spain
+- **[KuranGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0ed5ab58cc8191ad3efcb141706368)** — Kur'an'dan kaynaklı cevaplar
+- **[KurdishGPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae96fb817e88191bc933e261d665044)** — Sorani writing and translation
+- **[Kurrant.ai](https://chatgpt.com/plugins/plugin_asdk_app_6af2cb0f7de48191a1570d452965eb4b)** — Company intelligence for VCs
+- **[Kutub](https://chatgpt.com/plugins/plugin_asdk_app_6aebc60bcb248191a8558f7255ae2a2c)** — Search Islamic knowledge
+- **[KVADRAT — Нерухомість України](https://chatgpt.com/plugins/plugin_asdk_app_6afde9305bd48191a21c1a5f4da4febe)** — Real Estate in Ukraine
+- **[Kvickd](https://chatgpt.com/plugins/plugin_asdk_app_6ace2b1ed0e881918b1d5c4c37100c8c)** — Swedish bookkeeping & close
+- **[Kwater](https://chatgpt.com/plugins/plugin_asdk_app_6a5ed857b1588191828d1d78247e8ae7)** — Korea water resources data
+- **[Kweku Anansi](https://chatgpt.com/plugins/plugin_asdk_app_6af48cd6bdf08191ba0a86654bbd0d61)** — African knowledge and botany
+- **[kwrds.ai Search Volume Checker](https://chatgpt.com/plugins/plugin_asdk_app_6aff408b519c81918d8c059839cb98fe)** — Search volume by keyword
+- **[Kylon](https://chatgpt.com/plugins/plugin_asdk_app_6af4688d6a948191beb3c63e3a190f10)** — Share work with your team
+- **[Kymos](https://chatgpt.com/plugins/plugin_asdk_app_6a9f15d19cf48191bb1b4763721ee035)** — Assistant for swim coaches
+- **[Kyurations](https://chatgpt.com/plugins/plugin_asdk_app_6abe669b4a8c8191beaa5e5d357ea90d)** — Bookmarks and read-later lists

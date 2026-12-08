@@ -1,0 +1,1008 @@
+# Education & Research plugins for ChatGPT (1–1000)
+
+1,256 plugins in the **Education & Research** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category) · Pages: **1** · [2](education-and-research-2.md)
+
+- **[Consensus](https://chatgpt.com/plugins/plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4)** — Search peer-reviewed research
+- **[SciSpace](https://chatgpt.com/plugins/plugin_asdk_app_69439d715a7c8191aed9e2f6649e105f)** — For science and research
+- **[Scite](https://chatgpt.com/plugins/plugin_asdk_app_6952b3a3f1e881918951582d59483c78)** — Search scientific literature
+- **[Sider Scholar](https://chatgpt.com/plugins/plugin_asdk_app_6948b485f5bc8191adb4df13f369cec7)** — Search Papers & Research
+- **[Legal Data Hunter](https://chatgpt.com/plugins/plugin_asdk_app_6a09fca2104c8191b160df27196228dd)** — Find laws and cases worldwide
+- **[Wolfram](https://chatgpt.com/plugins/plugin_asdk_app_69fe0bf66c8481919c513d799406436e)** — Add computation & knowledge
+- **[Explain Video Generator](https://chatgpt.com/plugins/plugin_asdk_app_69c50381a40081919232f5027201beef)** — Create AI explainer videos
+- **[Elicit](https://chatgpt.com/plugins/plugin_asdk_app_69fcf53d4d8481919b65501a96bbed02)** — Search scientific literature
+- **[Kahoot!](https://chatgpt.com/plugins/plugin_asdk_app_6992711879b48191b818f44be2767fbe)** — Create kahoots instantly
+- **[Padlet](https://chatgpt.com/plugins/plugin_asdk_app_6a55555b70508191b3453ca8ec9212ef)** — Create and manage padlets
+- **[quran.ai](https://chatgpt.com/plugins/plugin_asdk_app_69aca72176f4819197186bc55da38fe0)** — Interactive tools by quran.com
+- **[AhaMotion](https://chatgpt.com/plugins/plugin_asdk_app_6944ee6b0e388191874b78d9b0548944)** — Create animated lesson videos
+- **[Tarteel](https://chatgpt.com/plugins/plugin_asdk_app_694ede64ff608191b4ae858c9f75f100)** — Explore Quranic resources
+- **[Academic Writing Toolkit](https://chatgpt.com/plugins/plugin_asdk_app_6a04f88a5fbc8191b8679c1ae31f2779)** — Review academic drafts
+- **[alphaXiv](https://chatgpt.com/plugins/plugin_asdk_app_6a69834b831c8191a0281d6aca1722f0)** — Research papers and library
+- **[Audioscrape](https://chatgpt.com/plugins/plugin_asdk_app_6a59f09745e481918959f434e0d6bee8)** — Transcribe & search audio
+- **[Scholar Sidekick](https://chatgpt.com/plugins/plugin_asdk_app_6a1cfe08d3a081919ed00f619418c457)** — Audit, verify, cite papers
+- **[CourtListener](https://chatgpt.com/plugins/plugin_asdk_app_6a393898430881918250b54d31c8799b)** — Legal research for everyone
+- **[Wiley Scholar Gateway](https://chatgpt.com/plugins/plugin_asdk_app_697376c845f08191a7a95a5f26924060)** — Find trusted scholarly content
+- **[Transkriptor](https://chatgpt.com/plugins/plugin_asdk_app_695bd6eb834881918b4f94586de7e913)** — Transcribe Audio to Text
+- **[Midpage Legal Research: US Law](https://chatgpt.com/plugins/plugin_asdk_app_699cc1a043688191a3ee44e6a2c2ebc1)** — Case law, statutes, regulation
+- **[Keenable](https://chatgpt.com/plugins/plugin_asdk_app_6984a0b396708191a7856354b86ce047)** — Search the web, read pages
+- **[Strive PDF Generator](https://chatgpt.com/plugins/plugin_asdk_app_6943659c75288191aaff11209f4e4fdd)** — Latex to PDF & Math-Worksheet
+- **[Udemy](https://chatgpt.com/plugins/plugin_asdk_app_695fe602c18c8191ba4db9079e660925)** — Turn your questions into skill
+- **[Wayground](https://chatgpt.com/plugins/plugin_asdk_app_6992e030d5dc81919d25d4d355253749)** — Create Quizzes & Flashcards
+- **[Coursera Learning](https://chatgpt.com/plugins/plugin_asdk_app_68e01e8c1c2081918b4567a0b959d3ff)** — Learn and practice skills
+- **[Music Block](https://chatgpt.com/plugins/plugin_asdk_app_6a63dd1f7c448191a9e50bc2a5956a86)** — Create sheet music & TAB
+- **[IAJUS](https://chatgpt.com/plugins/plugin_asdk_app_6a876536e4bc81918b012c71f6887315)** — Brazilian legal research
+- **[StudyMe.ai](https://chatgpt.com/plugins/plugin_asdk_app_695d7f8242a08191969581aab77d3c44)** — Education: Teach with 1 link
+- **[Sketchy Medical](https://chatgpt.com/plugins/plugin_asdk_app_6a8f56567d0c8191bdd5a68509c7465d)** — Search Sketchy's library
+- **[HadithDB](https://chatgpt.com/plugins/plugin_asdk_app_6a9c4704427881919f175ee34d26bdf4)** — Search Quran, tafsir, hadith
+- **[MetaMetrics® Lexile Analyzer](https://chatgpt.com/plugins/plugin_asdk_app_6a329b03b7fc8191bc8aa14d5d3354d6)** — Generate Lexile Text Measures
+- **[AnyLessonPlan for Teachers](https://chatgpt.com/plugins/plugin_asdk_app_69de37c2a3d48191bd7a046bd9dd7ee8)** — Generate, educate school+class
+- **[Amass](https://chatgpt.com/plugins/plugin_asdk_app_69fdb4eb74f08191a3deeac63eb3a0f6)** — Life sciences intelligence
+- **[LibreJustice](https://chatgpt.com/plugins/plugin_asdk_app_6a053194fe5c81918e1a3b98ab1f4d63)** — Legal research: cases and laws
+- **[Linked Word](https://chatgpt.com/plugins/plugin_asdk_app_6a83b9972a208191af33dfc98d091c78)** — Bible & Strong's Scripture MCP
+- **[Patent Connector](https://chatgpt.com/plugins/plugin_asdk_app_69b3aaf82bb0819188b2fc5a2b69280e)** — Search patents & trademarks
+- **[Descrybe Legal Engine](https://chatgpt.com/plugins/plugin_asdk_app_6a3899f86a748191b0c9b26f4b258c70)** — Primary law research toolkit
+- **[Fiveable for AP Students](https://chatgpt.com/plugins/plugin_asdk_app_6a98be9cb08c819184453651a6e0188e)** — Study for every AP class
+- **[edX](https://chatgpt.com/plugins/plugin_asdk_app_6984b93c082c8191bf63f5f8773fbc7a)** — Learn new skills online
+- **[Language Coach: English](https://chatgpt.com/plugins/plugin_asdk_app_69c523ee8a408191a783745e132400fe)** — Test and improve your English
+- **[SPIEGEL’s Nazi Database](https://chatgpt.com/plugins/plugin_asdk_app_6a9d17485b7c8191b557119c20e4c9bd)** — Search for NSDAP party members
+- **[PaperDock](https://chatgpt.com/plugins/plugin_asdk_app_6a6209a216b48191b731c56b2b0e772e)** — Use your ChatGPT for LaTeX
+- **[DataCamp](https://chatgpt.com/plugins/plugin_asdk_app_694554ff18b881919f022f6dc96dc038)** — Learn AI and data skills
+- **[OpenAI Certified](https://chatgpt.com/plugins/plugin_asdk_app_693022c8c0088191a7c7572aee832a0c)** — Learn practical AI skills inside ChatGPT and earn OpenAI Certified credentials.
+- **[Precise Special Functions](https://chatgpt.com/plugins/plugin_asdk_app_6a4ba3bfbb2c8191b11030adf9bcefbe)** — High-precision math functions
+- **[Ace Quiz Maker](https://chatgpt.com/plugins/plugin_asdk_app_6948b604f2388191b8c2b99c44f583a1)** — Turn PDFs & Notes to Quizzes
+- **[Studocu](https://chatgpt.com/plugins/plugin_asdk_app_69b2c6b3ad4c8191abf6712a33280379)** — Find notes and study tools
+- **[Brisk Teaching](https://chatgpt.com/plugins/plugin_asdk_app_6a3d73a6ddc08191890755103dbfd572)** — Create classroom activities
+- **[Ace Knowledge Graph](https://chatgpt.com/plugins/plugin_asdk_app_6944f7c806d0819195abf0177e5ff78a)** — Turn Docs & Topics to Graphs
+- **[SkinKnowledgeBase](https://chatgpt.com/plugins/plugin_asdk_app_6a236f34c44481918d60669a230ba895)** — Answer Skincare Questions
+- **[italki language learning](https://chatgpt.com/plugins/plugin_asdk_app_6948af96247c81919904f9478c34334f)** — Find tutors, classes & tests
+- **[TestMaker](https://chatgpt.com/plugins/plugin_asdk_app_6a73cc2bd5a48191a3fe9f22373fd52a)** — Create workbooks and questions
+- **[1 Billion Brain Cells](https://chatgpt.com/plugins/plugin_asdk_app_69cd086370708191905606fa0641d238)** — Train your brain with ChatGPT
+- **[getMindmap](https://chatgpt.com/plugins/plugin_asdk_app_699d94f12000819184b98ad62c60f52d)** — Create mindmaps from chats
+- **[Kuliko AI](https://chatgpt.com/plugins/plugin_asdk_app_6a2ccf5160588191b094b25f952ed9e8)** — Exam prep from notes and PDFs
+- **[Parenting Hub](https://chatgpt.com/plugins/plugin_asdk_app_69efb4c23a1881918ff3fb17c09eaf24)** — Baby food and care answers
+- **[Inflearn](https://chatgpt.com/plugins/plugin_asdk_app_6a60947c82c8819191097ba682d36c68)** — Your lecture knowledge vault
+- **[Recall](https://chatgpt.com/plugins/plugin_asdk_app_6a5f7686ac2881918a220d4597494eb3)** — Create flashcards
+- **[Spanish Law Research](https://chatgpt.com/plugins/plugin_asdk_app_6a28575efda081919399a61690f483dd)** — Researching Spanish laws
+- **[ApplyBoard](https://chatgpt.com/plugins/plugin_asdk_app_698a66e4227c8191b75dd67742387dcf)** — Find educational programs
+- **[Lune](https://chatgpt.com/plugins/plugin_asdk_app_69fb5c66e6608191a93f72d190c7bb86)** — Research knowledge and tools
+- **[Paperpal](https://chatgpt.com/plugins/plugin_asdk_app_6ac4c56d24308191961391ab45285a06)** — For publication-ready research
+- **[QuizFlight](https://chatgpt.com/plugins/plugin_asdk_app_69b479dd28188191b60241d6a4a534f2)** — Create and run live quizzes
+- **[Chessvia Openings](https://chatgpt.com/plugins/plugin_asdk_app_694f251e7cf081918d5c87bc784f943e)** — Learn common chess openings
+- **[Tailo Lens](https://chatgpt.com/plugins/plugin_asdk_app_69d50acf13ac819181dd55f69f1bd7ba)** — Support your research journey
+- **[A-Z Dictionary](https://chatgpt.com/plugins/plugin_asdk_app_6960e92ebfa481918f4ccff0c8b219db)** — What do words mean?
+- **[Chymia](https://chatgpt.com/plugins/plugin_asdk_app_69c1fea9df4c8191bac927f2c3f7d884)** — Simulate & Learn Chemistry
+- **[Kiuwo](https://chatgpt.com/plugins/plugin_asdk_app_69fc8c4824e08191818deb670b641c61)** — Create and view mind maps
+- **[Mynawoo AI Language Tutor](https://chatgpt.com/plugins/plugin_asdk_app_6a3096222fc88191a198ee631f044fe5)** — Personal language coach
+- **[Learning Commons](https://chatgpt.com/plugins/plugin_asdk_app_6a5eae3b83f88191b32c2a0ce89992a3)** — K-12 standards and skills maps
+- **[Lurna](https://chatgpt.com/plugins/plugin_asdk_app_6a282d986ad08191be4c6e6b8ccf81b9)** — Study flashcards and notes
+- **[TriviaQuiz](https://chatgpt.com/plugins/plugin_asdk_app_6a3d831799548191b741018490f151e0)** — Run live quiz games
+- **[AI4F Japanese Study](https://chatgpt.com/plugins/plugin_asdk_app_6a51029e110081919e69d0f4200e9b49)** — Japanese study tools
+- **[Edvoy](https://chatgpt.com/plugins/plugin_asdk_app_6a070b4634bc81918ff5c8b6b7522644)** — Find study abroad options
+- **[SFT Brain](https://chatgpt.com/plugins/plugin_asdk_app_6950fd31603881918fcfba3464b1ebf0)** — Create and review flashcards
+- **[Flashcards by Flash](https://chatgpt.com/plugins/plugin_asdk_app_6a90b5d7def08191a3088f81597d3576)** — Spaced-repetition flashcards
+- **[How To Student](https://chatgpt.com/plugins/plugin_asdk_app_6948a6ade0148191a5da87f9e4b6c3dd)** — Next Gen AI ACT Prep
+- **[Preply Language Tutor Finder](https://chatgpt.com/plugins/plugin_asdk_app_69443c60fa6481919e4ecf30e6b382f0)** — Find language tutors
+- **[Quiz My Notes by Trivana](https://chatgpt.com/plugins/plugin_asdk_app_6a616525e168819184dcc838cdc44f54)** — Practice tests for any exam
+- **[Emona](https://chatgpt.com/plugins/plugin_asdk_app_69e15c91dd4c8191bfd99becfa4ddf5e)** — Create social stories for kids
+- **[Self Plagiarism Checker](https://chatgpt.com/plugins/plugin_asdk_app_6a043aa4adcc81919cdeeb4f9c02244a)** — Compare pasted text
+- **[A-Z Daily Word](https://chatgpt.com/plugins/plugin_asdk_app_69bd3c483c008191beb1e4cc0ce87b24)** — Learn a new word every day!
+- **[Cody Reading](https://chatgpt.com/plugins/plugin_asdk_app_6a3d5296dac08191940324e1c0a68767)** — Decodable story tools
+- **[EduInsights](https://chatgpt.com/plugins/plugin_asdk_app_6a8647b15d3c81919aad77ef5a08855a)** — Research colleges and careers
+- **[Omphalis](https://chatgpt.com/plugins/plugin_asdk_app_6a4e76d149ac8191ac16e25e21319c73)** — Read, save, and add notes
+- **[Vitark](https://chatgpt.com/plugins/plugin_asdk_app_6aa6b41727648191a996159da3af5e9e)** — Search Indian law with sources
+- **[ScholarshipOwl](https://chatgpt.com/plugins/plugin_asdk_app_6967b2a6062c819198a9020e96e78281)** — Find and apply to scholarships
+- **[Agora](https://chatgpt.com/plugins/plugin_asdk_app_69cc8b7ce1c881919fdfef350241dd91)** — Verify claims from AI debates
+- **[Particl Market Research](https://chatgpt.com/plugins/plugin_asdk_app_69a0ebc137fc8191a31ea04dadda2208)** — Ecommerce market intelligence
+- **[TeX64](https://chatgpt.com/plugins/plugin_asdk_app_6a8abcc3f22c819196d21cf6e44e3a3b)** — Create Japanese study PDFs
+- **[Course Studio](https://chatgpt.com/plugins/plugin_asdk_app_695e8966b1c88191b4c12531e765e476)** — Generate Course Outlines
+- **[Studyportals](https://chatgpt.com/plugins/plugin_asdk_app_6a27a4ba98d48191862bca74909004fe)** — Find study programmes
+- **[The Economist - Graphs](https://chatgpt.com/plugins/plugin_asdk_app_69e83a987e188191841250d8b1e3cd0b)** — Polls, charts & insights
+- **[Metronome: Music tempo+beat](https://chatgpt.com/plugins/plugin_asdk_app_69986d8a54148191b61b53c4dc12e32d)** — Timer tool: practice audio
+- **[Article Galaxy](https://chatgpt.com/plugins/plugin_asdk_app_6a5009fb05248191bccf5611822d08f7)** — Order scientific articles
+- **[LeapScholar](https://chatgpt.com/plugins/plugin_asdk_app_6992cdddc1088191a47f65e9c68e099e)** — Search Uni programs abroad
+- **[Wayroc Career Coach](https://chatgpt.com/plugins/plugin_asdk_app_6a8bb34e5f5c81918949f4d68b6778e4)** — Browse and match Wayroc jobs
+- **[Assessment Generator](https://chatgpt.com/plugins/plugin_asdk_app_69625c96e1f08191a60ff1ac06800a31)** — Create quizzes and assessments
+- **[AçıkSilivri Havadis](https://chatgpt.com/plugins/plugin_asdk_app_6a236c381540819182bacc9779a31b97)** — Track IBB trial hearings
+- **[PokeBot.ai Career Coach](https://chatgpt.com/plugins/plugin_asdk_app_6a55920ce320819182ee40634e3a169d)** — Mock interviews, resumes, jobs
+- **[Nylon](https://chatgpt.com/plugins/plugin_asdk_app_6a5eaf04e9e08191b1890908b62f01e8)** — Conduct tax and legal research
+- **[ETT](https://chatgpt.com/plugins/plugin_asdk_app_694459b99d7c8191bc6f34723f01d0c3)** — Practice SAT questions
+- **[Dhamma Data](https://chatgpt.com/plugins/plugin_asdk_app_6a85f04f25f0819193884cc42c022b12)** — Research Buddhist texts
+- **[Promova](https://chatgpt.com/plugins/plugin_asdk_app_6a0c85864e54819184e0e45f036bccb5)** — Learn languages with Promova
+- **[CAIRO Medicines](https://chatgpt.com/plugins/plugin_asdk_app_6a7b22d4be108191a7061610bc259841)** — Explore official drug labels
+- **[Examen Civique](https://chatgpt.com/plugins/plugin_asdk_app_6a58af0930e48191a46d4a082bbcc845)** — Practice the French civic exam
+- **[Ace Flashcard Maker](https://chatgpt.com/plugins/plugin_asdk_app_6944fba8fe988191b930017fbb118364)** — Create and review flash cards
+- **[Glossarize](https://chatgpt.com/plugins/plugin_asdk_app_69a6d6057f70819194f507ebf4f7c0ca)** — What do words mean?
+- **[TapWaterMap](https://chatgpt.com/plugins/plugin_asdk_app_6a3b06c861bc8191ab6c15bbf83dae60)** — US tap water quality by city
+- **[Any Fact Widget](https://chatgpt.com/plugins/plugin_asdk_app_69986f3853a88191b04485ad9d95ddd1)** — Clear and simple facts
+- **[Bee Spelling](https://chatgpt.com/plugins/plugin_asdk_app_69d642b6515c81918a1d61bf2467a088)** — Test your spelling
+- **[Drill](https://chatgpt.com/plugins/plugin_asdk_app_69f4c33dd3508191b3d226bbb2a489ac)** — Create and manage study cards.
+- **[Chegg Study](https://chatgpt.com/plugins/plugin_asdk_app_69ddd0bf3e408191b3c2372e20d6458c)** — Learn with Chegg
+- **[Dow Jones Factiva](https://chatgpt.com/plugins/plugin_asdk_app_69a843c0928081918d0c8ecadf4b5274)** — Access global business news.
+- **[fastwrite](https://chatgpt.com/plugins/plugin_asdk_app_6a86c408ad3c8191a8f2aca38f3f1018)** — Chat with academic literature
+- **[Flashcards Space](https://chatgpt.com/plugins/plugin_asdk_app_698b6e07fd108191a836f403efe16b7a)** — Create and review flashcards
+- **[Joe Speaking](https://chatgpt.com/plugins/plugin_asdk_app_6a963568e9808191a88aec0cbeaf13a6)** — IELTS & CELPIP speaking review
+- **[MolChart](https://chatgpt.com/plugins/plugin_asdk_app_695ad726c0d08191ae5105f454a9c470)** — Draw molecular structures
+- **[BestColleges.com](https://chatgpt.com/plugins/plugin_asdk_app_6970e5fa955c819195ad047fb9430ddd)** — Find schools and programs
+- **[EbooksDepository](https://chatgpt.com/plugins/plugin_asdk_app_6a96b4a1dfa881918fefec36f091c64c)** — Books, ebooks & audiobooks
+- **[API Lessons](https://chatgpt.com/plugins/plugin_asdk_app_69b0872f174481918af53845782b80f4)** — Find API and MCP training
+- **[Boluda](https://chatgpt.com/plugins/plugin_asdk_app_6a7da84b7d6481918bada583c31ecbab)** — Find courses and podcasts
+- **[Lingard](https://chatgpt.com/plugins/plugin_asdk_app_6a33f7756a80819197fdf7782d69f8b8)** — Learn words you care about
+- **[monPIF](https://chatgpt.com/plugins/plugin_asdk_app_6a3474d16cc88191ad49d2b12b06c1bc)** — Support for Home Education
+- **[College Vidya](https://chatgpt.com/plugins/plugin_asdk_app_6a215e2f7fa481918c335bd517e4ca01)** — Everything Online Education!
+- **[GenealogyDirect](https://chatgpt.com/plugins/plugin_asdk_app_6a9b7612a1f48191b2b072d51f323a7a)** — Get or offer genealogy help
+- **[PhysioKeys](https://chatgpt.com/plugins/plugin_asdk_app_6a48e26850fc8191bbf8a086a61601cb)** — Search physiotherapy evidence
+- **[Pencil Spaces](https://chatgpt.com/plugins/plugin_asdk_app_69882957c72881918be2ef40215b14a2)** — Intelligent Virtual Classroom
+- **[SAMRUM](https://chatgpt.com/plugins/plugin_asdk_app_69dd0fdc40c8819194a357f4cecb440d)** — Talk about your family reports
+- **[MentorCruise](https://chatgpt.com/plugins/plugin_asdk_app_6a28f1ae232c819195f8a8faec6c255c)** — Find and apply to mentors
+- **[HiTCF](https://chatgpt.com/plugins/plugin_asdk_app_6a8b745aaf808191a6fcee7f38e1df73)** — TCF Canada speaking practice
+- **[MSDS Chain](https://chatgpt.com/plugins/plugin_asdk_app_6a1a6612e2b08191abe0fc3316f4e636)** — Chemical safety for lab work
+- **[TTMNG Public](https://chatgpt.com/plugins/plugin_asdk_app_6a7b71a411a081918b4f0919fcef3019)** — TTMNG knowledge for everyone
+- **[Trendkia News](https://chatgpt.com/plugins/plugin_asdk_app_6aa0a76daae48191a9eac1df482b806a)** — Find latest global news
+- **[Beast Academy - All Ten](https://chatgpt.com/plugins/plugin_asdk_app_69a66c553c248191b2b2bc556373335b)** — Play today's number puzzle
+- **[SRS (Spaced Repitation System)](https://chatgpt.com/plugins/plugin_asdk_app_6a3ceda06a048191be7b3044f9b30d1b)** — Learn • Review • Master
+- **[Bodhaka Virtual Labs](https://chatgpt.com/plugins/plugin_asdk_app_6a2179fe7c4081918732886bdebb8a15)** — Interactive Learning App
+- **[edifyedu.in](https://chatgpt.com/plugins/plugin_asdk_app_6a33e7892fe08191a146887cab534973)** — Everything online education!
+- **[WordByWord – Learn Languages](https://chatgpt.com/plugins/plugin_asdk_app_6a79b7fc48c881919850190697b92543)** — Build and practice vocabulary
+- **[Skarim!](https://chatgpt.com/plugins/plugin_asdk_app_69de57269b6c81919108bad7fb511772)** — Israel polls & trends
+- **[Admit Coach University Finder](https://chatgpt.com/plugins/plugin_asdk_app_6a87ca840518819182839113624f3059)** — Find U.S. universities
+- **[Digital Compass](https://chatgpt.com/plugins/plugin_asdk_app_6a5a0b646b808191924d068d79d7c082)** — Digital emergency playbooks
+- **[PE Prep Pro Engineering](https://chatgpt.com/plugins/plugin_asdk_app_6a6b84df837c8191b56200a7f478eacc)** — Verified PE exam practice
+- **[AL WAKEELO](https://chatgpt.com/plugins/plugin_asdk_app_6a5599c512688191b3d5ac9900069b26)** — Pakistani Legal Assistant
+- **[CoreStepPrep](https://chatgpt.com/plugins/plugin_asdk_app_6a1501c985a08191b98745ae356e2db4)** — Personalized medical exam prep
+- **[NoBrainner](https://chatgpt.com/plugins/plugin_asdk_app_6a51c02688508191b35ee24ee59922cc)** — Smarter Flashcards
+- **[OpenRegs: Regulatory Research](https://chatgpt.com/plugins/plugin_asdk_app_6a6cf8d9a6888191aca749044c9f2807)** — Up-to-date laws, not the web
+- **[TeacherGPT](https://chatgpt.com/plugins/plugin_asdk_app_694b0e3dedd481918e809c589dd8f10c)** — Turn videos into lessons
+- **[Powers Index](https://chatgpt.com/plugins/plugin_asdk_app_6976d78ed2888191beaaf2524e0046fb)** — Understand college performance
+- **[SimpleFeed News & Video MCP](https://chatgpt.com/plugins/plugin_asdk_app_6a42a8b1e4a0819199cdca5d881c423e)** — Rights Cleared Content
+- **[UX Jobs](https://chatgpt.com/plugins/plugin_asdk_app_6aa5ca929378819185ba1742c7e93030)** — Find live UX & design jobs
+- **[Dewey Data](https://chatgpt.com/plugins/plugin_asdk_app_69d0077cd1348191bb7c07e36d522160)** — Find research datasets
+- **[Noteflix](https://chatgpt.com/plugins/plugin_asdk_app_6a93020715548191b7d0ce88272ec572)** — Save private study notes
+- **[AI Voor Leerlingen](https://chatgpt.com/plugins/plugin_asdk_app_6a8899de32e881918f2ebdabb55c98c2)** — Uitleg op jouw schoolniveau
+- **[PlyMove](https://chatgpt.com/plugins/plugin_asdk_app_6a995bfd98a881919af8b6ad0f098612)** — Elo-aware chess storyboards
+- **[Protplex](https://chatgpt.com/plugins/plugin_asdk_app_6a05de7314dc819181be899b114e2a48)** — Find protein structures
+- **[Suplla](https://chatgpt.com/plugins/plugin_asdk_app_6a693ba99aa88191b8ca2764e6ebb9cd)** — Personalized English study
+- **[Skillsail](https://chatgpt.com/plugins/plugin_asdk_app_6a5e473f608c81918cec408e518b340b)** — Create and preview training
+- **[StudyArena](https://chatgpt.com/plugins/plugin_asdk_app_6a8fd323aa6c8191ba835d7f6a76a770)** — Compare AI answers for study
+- **[Vocabden](https://chatgpt.com/plugins/plugin_asdk_app_6a77304b6f9c819180a1c70a6e6b5875)** — Remembers what you're learning
+- **[AliXAi](https://chatgpt.com/plugins/plugin_asdk_app_6a686d5a59cc819187cf336a68e8ad58)** — Chartes, transits, entourage
+- **[QuizStage](https://chatgpt.com/plugins/plugin_asdk_app_69fcae9e0fdc8191b7a161a2a3cfab1c)** — Edit quiz shows
+- **[CanQuiz](https://chatgpt.com/plugins/plugin_asdk_app_6aa8f50e6c08819193f78cc0718ac82f)** — Save and practice your quizzes
+- **[Learn It](https://chatgpt.com/plugins/plugin_asdk_app_6ace2bfc6e3c8191b3367e71d0db8519)** — Make a Learn It quiz
+- **[AI Museum](https://chatgpt.com/plugins/plugin_asdk_app_6a8ed4f701d08191aafe13e1feae9dad)** — Explore AI history
+- **[Mini Course Generator](https://chatgpt.com/plugins/plugin_asdk_app_69b58bc3d5088191813aa1ec093f6c4f)** — Create and manage courses
+- **[Replio](https://chatgpt.com/plugins/plugin_asdk_app_6a53d8f876808191ab508c8262a1d318)** — Create AI voice training
+- **[ZZAIM](https://chatgpt.com/plugins/plugin_asdk_app_69d9044241208191b91a98fe5755b3c9)** — Korean K-12 lesson planner
+- **[Interview Trix](https://chatgpt.com/plugins/plugin_asdk_app_6a958ce566248191845ad01d7943d356)** — Build Resumes and Interviews
+- **[JurisAI-ICIDA](https://chatgpt.com/plugins/plugin_asdk_app_6aabdfbd5ff08191b8a5402c627c0af1)** — Cyprus legal research
+- **[Any Topic Academy](https://chatgpt.com/plugins/plugin_asdk_app_6aaf70b7172c8191bcfd6a83657aa6f4)** — Guided courses with progress
+- **[PuzzleMaker Pro](https://chatgpt.com/plugins/plugin_asdk_app_6aa2b0a010cc8191a47ba12aa4ac7db1)** — Create classroom puzzles
+- **[MediPrep Study Navigator](https://chatgpt.com/plugins/plugin_asdk_app_6a8de7727cec8191a327f9f5c333705a)** — Map lectures to study routes
+- **[CiteCheck](https://chatgpt.com/plugins/plugin_asdk_app_6a56967af9c48191aa929457b25c85a4)** — Check citation, find authority
+- **[Qulture](https://chatgpt.com/plugins/plugin_asdk_app_6a8c9803ab64819190eacdbf152b3e02)** — Play general knowledge quizzes
+- **[nav4ai](https://chatgpt.com/plugins/plugin_asdk_app_6aa01652f2808191896e15fc1aa5cae8)** — Lesson materials and homework
+- **[Eclat Institute](https://chatgpt.com/plugins/plugin_asdk_app_6a4782b79a488191a130116ec8a8abb3)** — Singapore A-Level Guide
+- **[RooQuiz](https://chatgpt.com/plugins/plugin_asdk_app_6a32109c78c48191b34aa1bac611e64d)** — Build and manage assessments
+- **[Legal Research by Lawstronaut](https://chatgpt.com/plugins/plugin_asdk_app_6a395511e810819193dd9398cb0fbfe0)** — Global legal database
+- **[UrbanPro Tutor Finder](https://chatgpt.com/plugins/plugin_asdk_app_6a22ca6ec2608191bc47a4bbef0b30db)** — Find tutors for 1000+ subjects
+- **[Taxiger Doc](https://chatgpt.com/plugins/plugin_asdk_app_6a7c277cb53c819189baa7186f13c3ba)** — Learn Belgian Taxi Rules
+- **[CubbyEd Classical Curriculum](https://chatgpt.com/plugins/plugin_asdk_app_6aa02133a8cc8191bbf3365e666f1966)** — Classical K-12 lesson planning
+- **[Coffeetable](https://chatgpt.com/plugins/plugin_asdk_app_6a55263481d08191bc9d4f3968ea5318)** — Find your next book
+- **[Lucebra](https://chatgpt.com/plugins/plugin_asdk_app_6a88003ba910819182942cf778180b52)** — Online Learning & Certificates
+- **[Special Education Law](https://chatgpt.com/plugins/plugin_asdk_app_6a0737335ba081919e67a45e99c98463)** — Search special ed case law
+- **[MAK Immigration Source Guide](https://chatgpt.com/plugins/plugin_asdk_app_6a99aa86c0148191970a36d0a0839c4a)** — Canadian immigration sources
+- **[Wortschatz](https://chatgpt.com/plugins/plugin_asdk_app_699b2b0f611c81918a606c5207080b33)** — Create flashcard decks
+- **[Glow Research Docs](https://chatgpt.com/plugins/plugin_asdk_app_6aa36ef538d081919acb57313de675fd)** — Read and compare lab documents
+- **[Vocaneo](https://chatgpt.com/plugins/plugin_asdk_app_6a8eaa7ef3c88191802426a099189b84)** — French careers and training
+- **[English Exercises](https://chatgpt.com/plugins/plugin_asdk_app_6ac0e91fbf4c8191b8ec88226f2f793d)** — Interactive English practice
+- **[Funlearny](https://chatgpt.com/plugins/plugin_asdk_app_6a9ce7013e408191b33e7e1aae7388e1)** — Create classroom quizzes
+- **[AbS](https://chatgpt.com/plugins/plugin_asdk_app_6a0c3e3a030c81918ad6f4c40bcfdc82)** — Study your AbS materials
+- **[ChildEdu Studio 2.0](https://chatgpt.com/plugins/plugin_asdk_app_6a6c8bf65bb48191b9feebcf95155cef)** — Create educational printables
+- **[Contact Center AI Association](https://chatgpt.com/plugins/plugin_asdk_app_6a038587d00481918c689d63105c58a7)** — Resource for CCAIA members
+- **[FootballGPT](https://chatgpt.com/plugins/plugin_asdk_app_6a9d56ec6bac819181b134548392acc1)** — Plan better football sessions
+- **[Signal Advisor](https://chatgpt.com/plugins/plugin_asdk_app_6a9c6d0645588191bb66d8133266c236)** — AI discoverability education
+- **[Life Analytics IAS](https://chatgpt.com/plugins/plugin_asdk_app_6a27a3e721b08191a5c7ff63084a7a43)** — Review IAS research records
+- **[VoteMapper](https://chatgpt.com/plugins/plugin_asdk_app_6aa2bcbd58c08191b12c01393c733f39)** — Map elections and count seats
+- **[MedStats](https://chatgpt.com/plugins/plugin_asdk_app_69fde1e3d8cc8191a7ab1cb3807d7f10)** — MedAT Coach
+- **[EduOpus](https://chatgpt.com/plugins/plugin_asdk_app_6a97060894f48191a83c9d4fd92614a5)** — School management with AI
+- **[Nyambot](https://chatgpt.com/plugins/plugin_asdk_app_6a6924c7bffc81918166d037b61ab06a)** — Données officielles France
+- **[Talents Kids](https://chatgpt.com/plugins/plugin_asdk_app_69e7b8b1a66c8191a8aa34e6ba618ef3)** — We Discover Geniuses
+- **[Povtori](https://chatgpt.com/plugins/plugin_asdk_app_6aa170d67ef481918f44de7aa29b54df)** — Practice foreign phrases
+- **[Clairwave](https://chatgpt.com/plugins/plugin_asdk_app_6a9bec31c93c8191a6e995f291c55fc1)** — Ocean acoustics & live ships
+- **[RubricMark Practice](https://chatgpt.com/plugins/plugin_asdk_app_6a9fdc37ec5c819186e2d66862f27f63)** — Practice, schools, scores
+- **[Educaplay](https://chatgpt.com/plugins/plugin_asdk_app_6ad09b52adf48191898ed3b4e5d901bd)** — Create educational games
+- **[Crazy Tongits – Learn & Review](https://chatgpt.com/plugins/plugin_asdk_app_6a97c3444e2081919b48499d8dc10103)** — Learn Tongits, step by step
+- **[Gordito](https://chatgpt.com/plugins/plugin_asdk_app_6aa049955f488191aea7a65248d0b8dd)** — Vocabulary notebook for agent
+- **[Atlarium Habitat Database](https://chatgpt.com/plugins/plugin_asdk_app_6a35eab587e48191a040c53abb2cd287)** — Plan habitat care
+- **[Clasora Tutor Finder](https://chatgpt.com/plugins/plugin_asdk_app_6aa5eb71d4848191b55d41052325bb42)** — Find a tutor for a lesson.
+- **[Vitamarinaweb](https://chatgpt.com/plugins/plugin_asdk_app_6a8453c8c2a081918cba8de3ee822d5b)** — Search marine species
+- **[BaniDB](https://chatgpt.com/plugins/plugin_asdk_app_6aa4446f95688191b8b46ffe0a4c5fac)** — Explore Gurbani with ChatGPT
+- **[TTXVN Nghị quyết 57](https://chatgpt.com/plugins/plugin_asdk_app_6a66b8380884819184ecd4c571c93445)** — Tra cứu Nghị quyết 57
+- **[Parliament Connect](https://chatgpt.com/plugins/plugin_asdk_app_6a88ed0e831c8191857f4239bb9be0db)** — Search UK Parliament clips
+- **[Oboeru](https://chatgpt.com/plugins/plugin_asdk_app_6ab29fafda248191bd1362d00200fa05)** — 会話の英語を復習カードに保存
+- **[Life in the UK Practice Tests](https://chatgpt.com/plugins/plugin_asdk_app_6a93d20081dc8191929f8d1d2a851b12)** — Practise for UK citizenship
+- **[Blossom](https://chatgpt.com/plugins/plugin_asdk_app_6947ba7a05108191bfc8005e75e87d3a)** — AI Language Diary
+- **[LiveCase](https://chatgpt.com/plugins/plugin_asdk_app_6a98cba6bf2c8191bfcd7da5025fc077)** — Create and edit case studies
+- **[Plasmole](https://chatgpt.com/plugins/plugin_asdk_app_6a4c1509f4b08191bad565a7a48fbd2c)** — Design, edit & annotate DNA
+- **[Manusights](https://chatgpt.com/plugins/plugin_asdk_app_6abe9a3cdf3c819191d8d505466917f1)** — Check citations & manuscripts
+- **[Anatomy](https://chatgpt.com/plugins/plugin_asdk_app_6ab94f51b52881918e4376bd75bb5153)** — See human anatomy in 3D
+- **[Bench Coach](https://chatgpt.com/plugins/plugin_asdk_app_6a9fe13efb008191878af4f5ca8f4d01)** — Plan practices and postgames
+- **[Dentovio Exam Prep](https://chatgpt.com/plugins/plugin_asdk_app_6a98665d4cd8819190df181676ec6ac5)** — Practice dental exams
+- **[atlas](https://chatgpt.com/plugins/plugin_asdk_app_6abd0782846c8191b149fcf810876a55)** — Explore human anatomy in 3D
+- **[Katav](https://chatgpt.com/plugins/plugin_asdk_app_6aa153e57e788191aff4dd7e5d1b8250)** — Study with Katav
+- **[Review Chess](https://chatgpt.com/plugins/plugin_asdk_app_6ac04ce1b5448191837e6fea806c0084)** — Stockfish game review in chat
+- **[MolViewer](https://chatgpt.com/plugins/plugin_asdk_app_6ac11a7d87588191b586f23b757df123)** — Interactive 3D molecules
+- **[Readplace](https://chatgpt.com/plugins/plugin_asdk_app_6a7c5944b14c8191ac9a1582ba78348a)** — Save links to read later
+- **[Open Medicine](https://chatgpt.com/plugins/plugin_asdk_app_6ab163ef064c8191bb5209a9ac9cac68)** — Search clinical algorithms
+- **[Maakrop](https://chatgpt.com/plugins/plugin_asdk_app_6a69bfa20cd88191acaf7d9886d686fe)** — Your teaching assistant
+- **[Analytics Brain](https://chatgpt.com/plugins/plugin_asdk_app_6a96bb69e4f881919427797cd98392b8)** — Search Witbee's expert guides
+- **[Polyglot Cards](https://chatgpt.com/plugins/plugin_asdk_app_6a9e19bab3e48191874860a1544a4c15)** — Language practice and cards
+- **[Bible Expert](https://chatgpt.com/plugins/plugin_asdk_app_6abf672936a481918537532062d8132b)** — Bible passages, terms & plans
+- **[Agent Kunjani](https://chatgpt.com/plugins/plugin_asdk_app_6a4f4f994e30819188b4a626f1f63fe4)** — Build gamified training decks
+- **[Sauna Monthly](https://chatgpt.com/plugins/plugin_asdk_app_6aa412f3672081918227d4d91f7b42fd)** — Sauna reviews and calculators
+- **[BoldVoice Pronunciation](https://chatgpt.com/plugins/plugin_asdk_app_6ac59ed3dbbc8191a0610c8828950cb7)** — Practice clearer English
+- **[World War Watcher](https://chatgpt.com/plugins/plugin_asdk_app_6ac38bcc12808191ba97dc82192aa3f2)** — Cited Iran–US war briefings
+- **[Biohacking Kompakt](https://chatgpt.com/plugins/plugin_asdk_app_6ab65f14eabc8191a91739f12eb048ea)** — Studienlage zu Supplements
+- **[EduRolia](https://chatgpt.com/plugins/plugin_asdk_app_6a5f97ec8a108191a5b84d1bcb63e228)** — Review your admissions CRM
+- **[Lux AI](https://chatgpt.com/plugins/plugin_asdk_app_6a7496f80f488191b987fa497abbfe72)** — Search Lux Research reports
+- **[Soreno Mock Interviews](https://chatgpt.com/plugins/plugin_asdk_app_6abf3af7591081918aca9347ff41783d)** — Case & job mock interviews
+- **[Chessigma](https://chatgpt.com/plugins/plugin_asdk_app_6abe870b640c81919d8ad75fc177ba7a)** — Openings, puzzles, game facts
+- **[Shamela Link](https://chatgpt.com/plugins/plugin_asdk_app_6a999ee34d8c8191a8bdcf68e07b28df)** — Search the Shamela library
+- **[SuperQDA](https://chatgpt.com/plugins/plugin_asdk_app_6a0e3d02f6e481918ad0f8c5b97b3ce4)** — Analyze qualitative research
+- **[CLSTR News Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6aa967fac83c8191bef715c6530e9262)** — News search and timelines
+- **[SongDecoder](https://chatgpt.com/plugins/plugin_asdk_app_6acf23857c788191bf520f4dff7f866c)** — Evidence-based song analysis
+- **[TeachMe.To](https://chatgpt.com/plugins/plugin_asdk_app_6ac03f714d38819192dad65944b63b8a)** — Find your next local coach
+- **[Whiteboard Video Maker](https://chatgpt.com/plugins/plugin_asdk_app_6abc326ecd6c8191ae41ae5bcd218586)** — Make whiteboard videos
+- **[DAFi](https://chatgpt.com/plugins/plugin_asdk_app_6ac1f6a2eeb88191a63f8349f21117c0)** — Study with your DAFi notes
+- **[Equation.io](https://chatgpt.com/plugins/plugin_asdk_app_6abeeccb394081918a1bc17f2c72b341)** — Interactive 2D and 3D graphs
+- **[The Living Bread](https://chatgpt.com/plugins/plugin_asdk_app_6ac369a633548191ae524762e927332e)** — Scripture, prayer, a church
+- **[CollegeFill](https://chatgpt.com/plugins/plugin_asdk_app_6ac18d49b0448191be6803e75d3627df)** — Prepare college profile data
+- **[AstralRead](https://chatgpt.com/plugins/plugin_asdk_app_6ac8a40953ec8191b839addd7cff2739)** — Birth charts & transits
+- **[Paperguide](https://chatgpt.com/plugins/plugin_asdk_app_6ace00c2dd908191bf203f9114430ef0)** — Find, read & synthesize papers
+- **[Sudoku by Puzzle Fuel](https://chatgpt.com/plugins/plugin_asdk_app_6ab488d2d8348191aeca63f9d46fadaf)** — The daily sudoku that teaches
+- **[Growby](https://chatgpt.com/plugins/plugin_asdk_app_6ac4a164a96c8191b4fb472df66344a1)** — Pregnancy & baby guides
+- **[Nibomo Flashcards](https://chatgpt.com/plugins/plugin_asdk_app_6ab77a6e971c81918b9e9185a6a19d58)** — Create and study flashcards
+- **[Confetto Mock Interviews](https://chatgpt.com/plugins/plugin_asdk_app_6abf39b76e808191bbd5eb09b0bd2d33)** — Med school mock interviews
+- **[QueryCraft SQL Coach](https://chatgpt.com/plugins/plugin_asdk_app_6a91c9ef5034819187f2bb748621212b)** — Practice SQL interactively
+- **[MasterPiano](https://chatgpt.com/plugins/plugin_asdk_app_6accb6abef948191ab4ae5f615bd0d18)** — Piano sheet music and levels
+- **[Parrot](https://chatgpt.com/plugins/plugin_asdk_app_6abc763ba6248191ab2e3ca54540b629)** — Practice Spanish at your level
+- **[Nanan Legal Research](https://chatgpt.com/plugins/plugin_asdk_app_6ab2c96a7ac08191a195159255244579)** — Verify Ivorian legal sources
+- **[Gizmo](https://chatgpt.com/plugins/plugin_asdk_app_6ac4cb6875ac819183ea459195e45eb2)** — Create flashcards and learn
+- **[LiveSky](https://chatgpt.com/plugins/plugin_asdk_app_6ab8444eab88819199b9819480c3556c)** — Sky positions and night timing
+- **[TÕPS](https://chatgpt.com/plugins/plugin_asdk_app_6aba4b2d6a348191b427b42a4e09dc77)** — Lesson preparation in Estonian
+- **[Accent Oracle by BoldVoice](https://chatgpt.com/plugins/plugin_asdk_app_6ac59f006234819195d0fe86e3f55919)** — Find out what accent you have
+- **[FluoTest](https://chatgpt.com/plugins/plugin_asdk_app_6ab4809bed448191931f063b35677d15)** — Create and analyze quizzes
+- **[Hedraios Scripture Context](https://chatgpt.com/plugins/plugin_asdk_app_6abd21458e308191a416871415e131ee)** — Study Scripture in context.
+- **[Learn...Wow! AI Library](https://chatgpt.com/plugins/plugin_asdk_app_6ab7b6720c7081918192bcbf20e6c35f)** — Guided learning with Mr. Paul
+- **[Mütalaa: Hukuk, Vergi, İçtihat](https://chatgpt.com/plugins/plugin_asdk_app_6abfce382a748191a1f62aac1e9ba7cf)** — Hukuk, vergi, mevzuat, içtihat
+- **[Rexa](https://chatgpt.com/plugins/plugin_asdk_app_6a59730793c4819195aa77349df227f2)** — MCAT coaching from KOTC data
+- **[SBH News](https://chatgpt.com/plugins/plugin_asdk_app_6a72b208d4cc8191b504c94b9c13f62c)** — SBH News 최신 기사와 속보
+- **[LexIA Asistente Legal](https://chatgpt.com/plugins/plugin_asdk_app_6abf92c3bfac81919c208d41f9196bf0)** — Normas y fallos del Ecuador
+- **[Black Tech Mafia](https://chatgpt.com/plugins/plugin_asdk_app_69b070ca3c4c8191a976f3e8c5040bd7)** — Tech education and BTM merch
+- **[EN Training](https://chatgpt.com/plugins/plugin_asdk_app_6abecdf853ec8191b8f79eb356089a09)** — Practise English grammar
+- **[Cosmic Chemistry](https://chatgpt.com/plugins/plugin_asdk_app_6ac0e567be008191b4ff751d28254a0e)** — Vedic astrology, made fun
+- **[Class Key](https://chatgpt.com/plugins/plugin_asdk_app_6ab6865a344481919ff4d2a9bb5d6e5d)** — 先生のプロンプトを、コードひとつで生徒へ
+- **[Laya UPSC](https://chatgpt.com/plugins/plugin_asdk_app_6abfbc23a25c8191b7fdc6372f370131)** — Comprehensive UPSC prep tools
+- **[GenizahSearch](https://chatgpt.com/plugins/plugin_asdk_app_6acb869466bc81919ea7086aa247efe8)** — Cairo Genizah manuscripts
+- **[Kanonix](https://chatgpt.com/plugins/plugin_asdk_app_6ac8a61f3fec8191af5af0cad64b4955)** — Algerian law, sourced
+- **[TCOMK Study Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6a9608140bb081919ec2b881d4b91836)** — Independent study guides
+- **[STILL Artwork Credits](https://chatgpt.com/plugins/plugin_asdk_app_6aac1fa973348191a809efeebea27248)** — Create artwork credits
+- **[Julius: AI Homework Helper](https://chatgpt.com/plugins/plugin_asdk_app_6ad6cd6e1ec08191bdfbeb9204035cbf)** — Tutoring and Study Helper
+- **[Tomo](https://chatgpt.com/plugins/plugin_asdk_app_6abf6d2fa92c81918c16066976627203)** — Learn anything, five min a day
+- **[Read Frog](https://chatgpt.com/plugins/plugin_asdk_app_6a9e3034e4e48191b7588522549c6e8d)** — Manage notes and flashcards
+- **[AGAPES Studio](https://chatgpt.com/plugins/plugin_asdk_app_6abea65a9d088191a1b7d59754a67bd7)** — Scripture study & lexicons
+- **[Fiveable for AP Teachers](https://chatgpt.com/plugins/plugin_asdk_app_6abae8bb48808191bd2fd1522c67abc7)** — AP grading and class prep
+- **[Talkio Practice](https://chatgpt.com/plugins/plugin_asdk_app_6abc1bf856208191ab7458a7569862d1)** — Guided language practice
+- **[Sigma Prep Worksheets](https://chatgpt.com/plugins/plugin_asdk_app_6abdde0de4cc8191bf45b49bbf314ac3)** — Printable math worksheets
+- **[Juriv'IA](https://chatgpt.com/plugins/plugin_asdk_app_6ab904ea253c8191a7a2e1849a2bf1c2)** — Droit français vérifié
+- **[Card.ai](https://chatgpt.com/plugins/plugin_asdk_app_6abe6334000c81918cc5bf3843d7541b)** — Create and study flashcards
+- **[MasterKi](https://chatgpt.com/plugins/plugin_asdk_app_6abed12f5b0c8191a51ccc1dcb01f03b)** — Make Anki flashcards
+- **[ClassWise School & District](https://chatgpt.com/plugins/plugin_asdk_app_6a8f5480712881918e27a32cb1590424)** — School & district insights
+- **[PastPaperPrep](https://chatgpt.com/plugins/plugin_asdk_app_6abec4a63a288191937b45f8a7adca79)** — Past-paper practice, marked
+- **[CL for Desmos & Amplify](https://chatgpt.com/plugins/plugin_asdk_app_6abea7ecd92c8191aef9be4b76dc9bb3)** — Custom activity builder help
+- **[Spitsbergen Library](https://chatgpt.com/plugins/plugin_asdk_app_6ac0a6c2f23c8191be4dce21e257efb1)** — Study with source references
+- **[Celpify](https://chatgpt.com/plugins/plugin_asdk_app_6abe8ec9c25081918215a61e227b3b4d)** — CELPIP practice and scores
+- **[MockPrep](https://chatgpt.com/plugins/plugin_asdk_app_6abd6dcd833c8191afddd6fa35c5f000)** — Mock interviews, text or voice
+- **[Egleze](https://chatgpt.com/plugins/plugin_asdk_app_6aa6768b9d008191aa319c83de25acb1)** — Search verified podcast news
+- **[HitJam Piano](https://chatgpt.com/plugins/plugin_asdk_app_6ac06dc5518881918c782b83a66e5124)** — Play chords, scales and songs
+- **[Talmud Scroller](https://chatgpt.com/plugins/plugin_asdk_app_6abae7007ef08191ab170d4340f7e021)** — The Talmud a few lines a day
+- **[Praktikal](https://chatgpt.com/plugins/plugin_asdk_app_6ad1d7fb344c81919c05b4a277eab6e9)** — Interactive learning materials
+- **[MedicinaHub Pathways](https://chatgpt.com/plugins/plugin_asdk_app_6ac01d9f31088191a2fdcb70c994b45a)** — Global healthcare pathways
+- **[The Stoic Library](https://chatgpt.com/plugins/plugin_asdk_app_6abfe3ae9c748191ae35821646fe32fa)** — Find and read Stoic sources
+- **[Smarty PANCE](https://chatgpt.com/plugins/plugin_asdk_app_6adf847071b88191bfe39741fa03318f)** — PANCE, PANRE & EOR review
+- **[Body Insights](https://chatgpt.com/plugins/plugin_asdk_app_6ac151d1bf608191a6b6d161067daf75)** — Apple Watch guides and help
+- **[Nerdy](https://chatgpt.com/plugins/plugin_asdk_app_6ab4bf4ccaa0819187c5c982efe133b1)** — Save learning. Revise later.
+- **[Language Trainer by Mintverb](https://chatgpt.com/plugins/plugin_asdk_app_6acca17eedd481919cde41c0efeaa79a)** — Курсы иностранных языков
+- **[WhitelistVideo](https://chatgpt.com/plugins/plugin_asdk_app_6abffc3c199881919fa7f796f2768e59)** — Set up safer YouTube
+- **[ScholarGPT](https://chatgpt.com/plugins/plugin_asdk_app_6afe688e5a388191be6a9b516a4e92f1)** — Academic research assistant
+- **[DeducePuzzles](https://chatgpt.com/plugins/plugin_asdk_app_6abe2866c0b081919e231eb041e5f4bb)** — Verified exam puzzle, 3 tries
+- **[GridSmith Puzzle Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d94d7e4c81919e1f6d7ed340e843)** — Crossword, word search, sudoku
+- **[USAFacts Spending Explorer](https://chatgpt.com/plugins/plugin_asdk_app_6aac4e9305e08191bb0b17126061804d)** — School district finances
+- **[Pre-Med Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ad26251e37c81919e2aa956a914bfb1)** — Plan your pre-med path
+- **[Wonder AI Filmmaking](https://chatgpt.com/plugins/plugin_asdk_app_6ac50501c820819199fc4ae9a1265021)** — Learn AI filmmaking and video
+- **[MszaAI](https://chatgpt.com/plugins/plugin_asdk_app_6abe7e98a4548191b04863c5acdfdf11)** — Find and compare homilies
+- **[GraphChinese](https://chatgpt.com/plugins/plugin_asdk_app_6acb2144de88819195415843e7b2f12e)** — Learn Chinese by conversation
+- **[3GPP Scout](https://chatgpt.com/plugins/plugin_asdk_app_6acb351336d481918e036c4d9b611e4f)** — Search 3GPP specs and TDocs
+- **[Typeciao: Language Learning](https://chatgpt.com/plugins/plugin_asdk_app_6ac101f162e4819188511ccd64e32fdd)** — Use your own mistakes to learn
+- **[Esbiko Science Lab](https://chatgpt.com/plugins/plugin_asdk_app_6ac784d8ff3881918bd75f517a9b00b6)** — Interactive science labs
+- **[DSTI School of Engineering](https://chatgpt.com/plugins/plugin_asdk_app_6a67f75759ec819197523fb26612d4cd)** — Apply to DSTI programmes
+- **[SimpleFeed News Free MCP](https://chatgpt.com/plugins/plugin_asdk_app_6ab23ce72a9c8191b8e8db68f0ad1b8c)** — Rights Cleared Content
+- **[PPL Free Ground School](https://chatgpt.com/plugins/plugin_asdk_app_6ab82f60444c8191a1e79eb946f915c1)** — Free FAA pilot ground school
+- **[Kho tri thức Nghề Content](https://chatgpt.com/plugins/plugin_asdk_app_6ac8bcaf3c9481918687929c1613ca53)** — Kiến thức viết content viral
+- **[Policy Scope](https://chatgpt.com/plugins/plugin_asdk_app_6aa5749a9ac08191bfa8e7ab09cf92dd)** — Search Japanese policy records
+- **[vaultcraft](https://chatgpt.com/plugins/plugin_asdk_app_6ad2d875b8648191b6e43ed5675b2c0b)** — Build Obsidian study vaults
+- **[Okay News](https://chatgpt.com/plugins/plugin_asdk_app_6abfa3d688e081919a21eb0f872b3488)** — News, context and naira rates
+- **[Hill Monitor](https://chatgpt.com/plugins/plugin_asdk_app_6ab419e8f6e88191a8f2fb6879c33c97)** — Search Parliament and alerts
+- **[QLASE](https://chatgpt.com/plugins/plugin_asdk_app_6ab6919cac6c8191bf541d4983a871e8)** — Manage courses and assignments
+- **[Delulus Director](https://chatgpt.com/plugins/plugin_asdk_app_6aca6d3697688191870e34a469355fa9)** — Guidance for your course film
+- **[Time Machine](https://chatgpt.com/plugins/plugin_asdk_app_6a69e0f7515c819183407c244eae8f0a)** — AI-powered learning platform
+- **[PokerInk Study](https://chatgpt.com/plugins/plugin_asdk_app_6ac556953bc481919864d9085d158b36)** — Poker study with PokerInk
+- **[Patent Bear](https://chatgpt.com/plugins/plugin_asdk_app_6abd907db8a481918d6351865d6d69d0)** — Patent research and analysis
+- **[PTD Today Cosmos](https://chatgpt.com/plugins/plugin_asdk_app_6ab2815f10ac8191a09931f6fab7aa6e)** — Explore anything with Cosmos
+- **[Derive](https://chatgpt.com/plugins/plugin_asdk_app_6ab9fc35b7888191aef0bdf09369fe94)** — Interact with your notes
+- **[RegAI Legal (Taiwan)](https://chatgpt.com/plugins/plugin_asdk_app_6ac313132d7c8191b12c67fe863969a7)** — Taiwan law and court decisions
+- **[Analytics Power Hour Librarian](https://chatgpt.com/plugins/plugin_asdk_app_6abb52b1409c8191bbb6fa7a8fd384cf)** — Search and quote transcripts
+- **[Urantia Papers](https://chatgpt.com/plugins/plugin_asdk_app_6ac15926d5388191a941565bfaaa2a9a)** — Search, read, and cite
+- **[LingoBab](https://chatgpt.com/plugins/plugin_asdk_app_6abfcb657c188191bab1597d91f2a58d)** — Practice your Arabic
+- **[Citation Checker](https://chatgpt.com/plugins/plugin_asdk_app_6abef538e41c8191aec034b885f9742e)** — Check DOI and title matches
+- **[Scoutpost](https://chatgpt.com/plugins/plugin_asdk_app_6abe5fe4fa3c819183f24cae30311fbe)** — Monitor sources for news
+- **[Endless U](https://chatgpt.com/plugins/plugin_asdk_app_6a959f6b59c0819181f08e5f3d55d51d)** — Structured learning in Chat
+- **[Usercall: User Interviews](https://chatgpt.com/plugins/plugin_asdk_app_6abde61cdafc8191b1257f676fed1018)** — AI-moderated user research
+- **[Clarity](https://chatgpt.com/plugins/plugin_asdk_app_6ac659c63db881919583ab088ee4f270)** — Read, reflect and practise
+- **[Clarity](https://chatgpt.com/plugins/plugin_asdk_app_6ace1ecba8648191a6209dd29445d2a5)** — Read, reflect and practise
+- **[Maximos](https://chatgpt.com/plugins/plugin_asdk_app_6ac2b904d764819197ce3cbb9edd0666)** — Orthodox counsel and catechism
+- **[CitedEvidence](https://chatgpt.com/plugins/plugin_asdk_app_6abe442850188191b2c2834b52a40c44)** — Real papers, checked citations
+- **[Retri](https://chatgpt.com/plugins/plugin_asdk_app_6a6d1e32a7a88191ace9fb95ba92e762)** — Remember what you learn
+- **[Clew](https://chatgpt.com/plugins/plugin_asdk_app_6ac57ed8716c8191a3405a8cea2a0d7e)** — Build your learning path
+- **[ThesisAI](https://chatgpt.com/plugins/plugin_asdk_app_6ad000c7c1848191a2205c3307cb1737)** — Research drafts with citations
+- **[Mataró](https://chatgpt.com/plugins/plugin_asdk_app_6ab4c053d6208191924f1791499f7666)** — Mataró news and events
+- **[JusticeNow Library](https://chatgpt.com/plugins/plugin_asdk_app_6ab2afe4d07881918c7271435c777ad4)** — Chilean case law and statutes
+- **[Sweden Driving Theory](https://chatgpt.com/plugins/plugin_asdk_app_6aad7d38342c8191a3125e576597ecec)** — Study Swedish driving theory
+- **[Muslim Expert](https://chatgpt.com/plugins/plugin_asdk_app_6ad4d54af8348191ac07e8419c4d9688)** — Quran, duas & prayer times
+- **[Manulyx](https://chatgpt.com/plugins/plugin_asdk_app_6ad39f892c8c81918cfe815227d1dc2d)** — LaTeX papers, edited with you
+- **[Talent Augmentation OS](https://chatgpt.com/plugins/plugin_asdk_app_6abe118ca51481919ad20b412856738b)** — Grow your skills with AI
+- **[Axiom Exam Practice](https://chatgpt.com/plugins/plugin_asdk_app_6ac4f56346508191b70d3bd85b76c6ce)** — Exam-style questions, marked
+- **[StepGenie](https://chatgpt.com/plugins/plugin_asdk_app_6ac688ce50748191b5a19a4d85351e3e)** — USMLE questions and flashcards
+- **[MyBoatGuru](https://chatgpt.com/plugins/plugin_asdk_app_6abc8058b47481919db82bb883482da5)** — Find the right boat for you
+- **[Sommelier's Window](https://chatgpt.com/plugins/plugin_asdk_app_6ac1d3b0e3448191b67890f2caa6baff)** — Wine drinking windows
+- **[Opterio](https://chatgpt.com/plugins/plugin_asdk_app_6abf02f269fc81919674d81fdb83e11a)** — Optician exam calculators
+- **[The Founding Reader](https://chatgpt.com/plugins/plugin_asdk_app_6ac905a1af008191b4ba1ae1c9f836d5)** — Founding debates, verbatim
+- **[Aisystant Open](https://chatgpt.com/plugins/plugin_asdk_app_6ad354687bc081918dad790dc338742b)** — Systems Thinking for Your Work
+- **[HL Business Advisor](https://chatgpt.com/plugins/plugin_asdk_app_6ad6461667ac81919bd7f0d4a4d538e1)** — Research hub for entrepreneurs
+- **[MockMaster AI](https://chatgpt.com/plugins/plugin_asdk_app_6ad4984f5f4c8191bb037a164533a81c)** — English test preparation
+- **[Five-Minute Math](https://chatgpt.com/plugins/plugin_asdk_app_6ac346695b9c819182442c77d1ac0ed8)** — Printable math practice
+- **[The Archivist](https://chatgpt.com/plugins/plugin_asdk_app_6ac94c485db48191b7ccce6f0fa6a671)** — Practical AI. With Sources.
+- **[Pandectis](https://chatgpt.com/plugins/plugin_asdk_app_6abd34637d008191abb056ceffbd4a67)** — Search and cite official law
+- **[University AI Policy Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ac4561c0be8819182656da39442beae)** — Find your university AI rules
+- **[AnyLawyer](https://chatgpt.com/plugins/plugin_asdk_app_6abfda9733888191b9190da9dfbdf4eb)** — Research legal sources
+- **[browser n law](https://chatgpt.com/plugins/plugin_asdk_app_6acd67b8be048191be65a273407f4154)** — Find, verify and cite sources
+- **[AI Rechtshulp](https://chatgpt.com/plugins/plugin_asdk_app_6ac16151d7508191a214c25ba6a7f90b)** — Rechtspraak met bronpassages
+- **[uNotes](https://chatgpt.com/plugins/plugin_asdk_app_6a7ae3809a148191ac2fa410c17f26c7)** — Search your study library
+- **[HonestDog](https://chatgpt.com/plugins/plugin_asdk_app_6abeca8a331481919fe8263f6a3ed3da)** — Vetted dog breeders & adoption
+- **[PhysioAI](https://chatgpt.com/plugins/plugin_asdk_app_6ac92502d2148191bb8bda9f9a54ddde)** — Physio study tutor and MCQs
+- **[Simulado ENEM](https://chatgpt.com/plugins/plugin_asdk_app_6ac84a803ae08191844e4ca7fa9fc5b3)** — Treino e nota estimada do ENEM
+- **[Peptide Reconstitution Calc](https://chatgpt.com/plugins/plugin_asdk_app_6ac2f093eb548191a41b2295887c22e2)** — Peptide concentration math
+- **[HanyuGuide](https://chatgpt.com/plugins/plugin_asdk_app_6abf66b6999c81918a2059f1810edc7c)** — HSK quizzes & Chinese lookup
+- **[Lexpad](https://chatgpt.com/plugins/plugin_asdk_app_6ac15aade0e8819181a05df59f14f4a3)** — Your vocabulary notebook
+- **[PolyMind Chess](https://chatgpt.com/plugins/plugin_asdk_app_6ac7c9e8602c8191b8f17a0c078eb1c3)** — Play. Compare. Understand.
+- **[CertArc](https://chatgpt.com/plugins/plugin_asdk_app_6ac10753370881918540799af4b9e5d7)** — CISSP, CISM, CISA, AAISM, AAIA
+- **[StuMana](https://chatgpt.com/plugins/plugin_asdk_app_6acb6236abf48191a2b68e9911c679e5)** — Student management
+- **[CAST Record](https://chatgpt.com/plugins/plugin_asdk_app_6ac249b5a3c48191abf99e7bcd674b90)** — Entertainment Tech Research
+- **[CWS Architecture](https://chatgpt.com/plugins/plugin_asdk_app_6acb25a2d5b081919ed5ef6dcd550d2c)** — Workflow kiến trúc đa phần mềm
+- **[RED PAPER Plagiarism Checker](https://chatgpt.com/plugins/plugin_asdk_app_6ad0cb23ab9481919ba54c062f112702)** — Plagiarism & AI text checks
+- **[Cyber Library](https://chatgpt.com/plugins/plugin_asdk_app_6acadda9d5248191bf400176173ff8dc)** — Search cybersecurity knowledge
+- **[Chessbrix](https://chatgpt.com/plugins/plugin_asdk_app_6ad2374316b88191869a1369f9a3f011)** — Openings, endgames, PGN games
+- **[cytado](https://chatgpt.com/plugins/plugin_asdk_app_6ac4c584c15c8191b249430ea4880606)** — Citations with page numbers
+- **[LNW Biblical Companion](https://chatgpt.com/plugins/plugin_asdk_app_6ac937ececbc8191bb53f912e6435fce)** — Bible study, prayer & guidance
+- **[ScormStack](https://chatgpt.com/plugins/plugin_asdk_app_6abd7e7a445c81919ff8ac6d8d39cfe2)** — Build interactive courses
+- **[klaracase](https://chatgpt.com/plugins/plugin_asdk_app_6acbed108dbc81918b82fdcb7e2ad33f)** — Deutsches Recht mit Quellen
+- **[Luma Assist](https://chatgpt.com/plugins/plugin_asdk_app_6ac6b946f14481918ccbff187e6ff536)** — Catalog search and links
+- **[9/11 Records](https://chatgpt.com/plugins/plugin_asdk_app_6aa97962d37c8191808859db9c59ae75)** — Explore NYC’s 9/11 records
+- **[Let's Church](https://chatgpt.com/plugins/plugin_asdk_app_6ac68bd47aec81919a6d7fae4139a14c)** — Search sermons and churches
+- **[PMP® Practice Exam](https://chatgpt.com/plugins/plugin_asdk_app_6ac8179737688191ac2d738962abca54)** — Timed PMP® mock exams
+- **[ChatAcademia](https://chatgpt.com/plugins/plugin_asdk_app_6ad2123850b08191811cbabbedccb99b)** — Evidence-grounded research
+- **[Zakros AI Corpus Engine](https://chatgpt.com/plugins/plugin_asdk_app_6ad902d6f7008191aa4ccaaf3b76862a)** — Evidence-led Linear A research
+- **[Paceword Speed Reader](https://chatgpt.com/plugins/plugin_asdk_app_6acb72a0c7d081918d9b7851b8f4705d)** — Paced reading practice
+- **[Pakistan Case Law](https://chatgpt.com/plugins/plugin_asdk_app_6aea4d1688508191aa3d0b85f20c06e1)** — Search Pakistani judgments
+- **[Converge Bio](https://chatgpt.com/plugins/plugin_asdk_app_6ad5ce1bea648191af1af6f946a4d083)** — Antibody leads and patent data
+- **[nDot Physics Research](https://chatgpt.com/plugins/plugin_asdk_app_6acfcf898bf081918e5f3ee39ede2cdc)** — Explore physics research
+- **[Music Tutor](https://chatgpt.com/plugins/plugin_asdk_app_6ad13b8888588191803c74b2ecadd441)** — Chords, scales & sheet music
+- **[LSAT Unplugged](https://chatgpt.com/plugins/plugin_asdk_app_6abbbc51b2ac8191b0c46541e5299101)** — LSAT and law school data
+- **[Dike](https://chatgpt.com/plugins/plugin_asdk_app_6aaeb527e978819184822ba73a74dfb8)** — Search and cite MENA law
+- **[LawLens Search](https://chatgpt.com/plugins/plugin_asdk_app_6ad49b196f088191b68e999c9a70ffdf)** — Indian legal source search
+- **[Paragrafiq](https://chatgpt.com/plugins/plugin_asdk_app_6abe29062f208191b534bc32488de04c)** — Czech law, cases, sources
+- **[Sander Saar Videos](https://chatgpt.com/plugins/plugin_asdk_app_6abe8c1df88c8191b02e6746da1481ef)** — Search Sander Saar's videos
+- **[OxbridgeAI TMUA and ESAT](https://chatgpt.com/plugins/plugin_asdk_app_6ac39910284881919805925dcda15e81)** — TMUA and ESAT practice
+- **[Voidly Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6abff14b0c588191a9b0fa9e82fdc142)** — Public censorship research
+- **[AristAI Thinker](https://chatgpt.com/plugins/plugin_asdk_app_6ab87072e958819192661b4f84b568cb)** — Explore your teaching library
+- **[QuizOffice](https://chatgpt.com/plugins/plugin_asdk_app_6ad3577bbfc88191b790bb8cb3352b22)** — AI worksheets for teachers
+- **[TTMNG Pharmaceutical assist](https://chatgpt.com/plugins/plugin_asdk_app_69fdb58560a8819180c8e9f4880fd745)** — Medicine and herbal evidence
+- **[Khattet](https://chatgpt.com/plugins/plugin_asdk_app_6ac525cfdb388191acf298ec67d5281c)** — University schedules and GPA
+- **[2hongo](https://chatgpt.com/plugins/plugin_asdk_app_6acb827f8f34819184ede715265916dc)** — Learn Japanese step by step
+- **[NaCl Prep](https://chatgpt.com/plugins/plugin_asdk_app_6ad83b4414b8819180dae29abf1e1566)** — NAATI CCL vocab practice
+- **[Sheet Music Analysis](https://chatgpt.com/plugins/plugin_asdk_app_6ac54f177a808191a61e451ab1fbc65d)** — Harmony analysis on the score
+- **[UK Home Education Reports](https://chatgpt.com/plugins/plugin_asdk_app_6ac505fcfb3881919bdc95ae029b999d)** — Create clear home ed reports
+- **[SPIJ IDx](https://chatgpt.com/plugins/plugin_asdk_app_6ac83d2158a081919d795fe9ffe04240)** — Current Peruvian law corpus
+- **[Mynawoo: Mystery Language Game](https://chatgpt.com/plugins/plugin_asdk_app_6ad01e83a8d88191a3be9d511f65c6d1)** — Learn languages through games
+- **[FactoGraph](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c5f51cbc8191bfc3002cbb8b0967)** — Approved facts, cited answers
+- **[DeepMedChem](https://chatgpt.com/plugins/plugin_asdk_app_6ace45caacf0819194fd9a0a63e74873)** — Similarity & substructure
+- **[ProSchool360](https://chatgpt.com/plugins/plugin_asdk_app_69ab1813f594819181800eb3affb7b79)** — Manage school data and stats
+- **[Interactify Beta](https://chatgpt.com/plugins/plugin_asdk_app_6ac0233b46d0819181f3cbf88e7e3d14)** — H5P activities in ChatGPT
+- **[Grammaropolis for Teachers](https://chatgpt.com/plugins/plugin_asdk_app_6abed2d4a1688191a8659fbd4d2ddd22)** — Grammar lessons for Grades 1-8
+- **[Langua](https://chatgpt.com/plugins/plugin_asdk_app_6adb9b1c56bc8191866293f3a7561288)** — Build confidence to speak
+- **[Penline Handwriting Sheets](https://chatgpt.com/plugins/plugin_asdk_app_6acb6c58f1fc819191063904f2149318)** — Tracing sheets & lined paper
+- **[Chess Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ad9e00bd14481918e1bfc260a358e03)** — Learn from your chess games
+- **[Gradics](https://chatgpt.com/plugins/plugin_asdk_app_6ac2ccc858f08191a130971e3f1a0e45)** — Consulta datos académicos
+- **[Thoven](https://chatgpt.com/plugins/plugin_asdk_app_6ac1a26fc44881919c89e4905883e0f7)** — Find online music teachers
+- **[Tardis World History](https://chatgpt.com/plugins/plugin_asdk_app_6acd134e61948191b951e641a94f8299)** — Interactive timelines & maps
+- **[FocusPlay Worksheets](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c174a60c8191a4b88da93bd431bc)** — Printable K–8 activities
+- **[Lapka: Cat Training & Care](https://chatgpt.com/plugins/plugin_asdk_app_6ac90c2d631881918702191570af3e96)** — Training, behaviour and care
+- **[Synthetic Users](https://chatgpt.com/plugins/plugin_asdk_app_6ac58d76e5e881918e255ae7f5ec3e86)** — Interview any audience, fast
+- **[SUN](https://chatgpt.com/plugins/plugin_asdk_app_6acb787799448191baa6d03b181d30bb)** — Podcasts, stories, meditations
+- **[AI Avatar Video](https://chatgpt.com/plugins/plugin_asdk_app_6ac128d0fb0481918474b7fb5e403f32)** — Explainers by an AI presenter
+- **[Pledr Legal](https://chatgpt.com/plugins/plugin_asdk_app_6ad1c264f9cc81919f3dd91a0f0282f0)** — Cited Supreme Court judgments
+- **[Eval8](https://chatgpt.com/plugins/plugin_asdk_app_6ae08d816ce8819187bd17a877fe491d)** — Continue your learning
+- **[Simply Guitar — Chords](https://chatgpt.com/plugins/plugin_asdk_app_6b1152f1534881918cb127c2ebb3dd96)** — See and hear guitar chords
+- **[Baely Hair Ingredient Checker](https://chatgpt.com/plugins/plugin_asdk_app_6accb766c4d88191999ec09c727f870b)** — Check haircare ingredients
+- **[Zitierfest](https://chatgpt.com/plugins/plugin_asdk_app_6acdfd635d0081918a96c1b4e0b3bcdd)** — Deutsches Recht im Wortlaut
+- **[Chalkie](https://chatgpt.com/plugins/plugin_asdk_app_6aec57e1e1588191b5179229c2fd9ac2)** — Lessons, worksheets & quizzes
+- **[Best Of Motivation](https://chatgpt.com/plugins/plugin_asdk_app_6acbba38b9c08191b5a0025d688e5dfa)** — Leadership quizzes and advice
+- **[Karma Jyotisha Vedic Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6abe45516ee081919c4a59885b2a56cf)** — Kundli, panchang, gun milan
+- **[FindChildcare.ca](https://chatgpt.com/plugins/plugin_asdk_app_6ac165c0b6648191804b42b00eeb28e9)** — Find childcare across Canada
+- **[Study Hiragana](https://chatgpt.com/plugins/plugin_asdk_app_6ae19a05caac8191a35f48fec51f7f80)** — Learn to write kana & kanji
+- **[School Timetable Builder](https://chatgpt.com/plugins/plugin_asdk_app_6ace1e8cd2e88191873b77d3de760c68)** — Weekly timetables for schools
+- **[VERZIO](https://chatgpt.com/plugins/plugin_asdk_app_6ad19131b23481918cfc9a501198c37c)** — Discover AI apps and prompts
+- **[Rotate Pilot](https://chatgpt.com/plugins/plugin_asdk_app_6ab7e170fb348191904468c5d2a6cc1a)** — FAA drone & pilot test prep
+- **[Family Tree & Genealogy](https://chatgpt.com/plugins/plugin_asdk_app_6ad674b4263081919f4114c69901879b)** — From certificates and records
+- **[Nihongo321](https://chatgpt.com/plugins/plugin_asdk_app_6acc5dc1e7548191b191808d0abf5125)** — Save and practice Japanese
+- **[Zovo Baby Names](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d3e0c5a8819190fdaceb877b27ba)** — US baby name trends & finder
+- **[MyCase.ai.in](https://chatgpt.com/plugins/plugin_asdk_app_6accd68492748191bef75a1df48b5d88)** — Indian Legal Intelligence
+- **[Parkinson's Pathways](https://chatgpt.com/plugins/plugin_asdk_app_6ac31650f33c8191aad927e64d7a2633)** — Find Parkinson's trials
+- **[AlgoCademy Mock Interview](https://chatgpt.com/plugins/plugin_asdk_app_6ad0c4b2a2fc819197b9e2e0a5b543ea)** — Coding interviews, real tests
+- **[Schedule of Reductions (SOR)](https://chatgpt.com/plugins/plugin_asdk_app_6ac5658b32908191b846907bb1ef577d)** — Direct Loan SOR calculator
+- **[Nisaa](https://chatgpt.com/plugins/plugin_asdk_app_6addc890350c8191bae0b906038efef2)** — Period rulings by madhab
+- **[Zovo GPA Calc](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d6f0c48881918720dffb83b817d0)** — GPA from grades and credits
+- **[Zovo Big Five Test](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d90eed488191a8ca88270a54f072)** — Big Five personality test
+- **[İsveç Ehliyet](https://chatgpt.com/plugins/plugin_asdk_app_6ac95b2efc3481919ba80b55926697d7)** — Türkçe ehliyet teori asistanı
+- **[Insight7 Speaking Coach](https://chatgpt.com/plugins/plugin_asdk_app_6acd4168f6808191ba2603e618f4b466)** — Speaking warm-ups with scores
+- **[Basketball Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ad2a7a60ae481918b96ecd292350865)** — Plan basketball practices
+- **[Zovo Name Wheel](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d86fc380819188a897bec46ad47f)** — Spin a wheel, pick a name
+- **[Puzzel.org](https://chatgpt.com/plugins/plugin_asdk_app_6abffaffb1188191891fa6e92fad9c7c)** — Interactive puzzle maker
+- **[Liu Cards](https://chatgpt.com/plugins/plugin_asdk_app_6ac4d53eff8c8191a7fb278341ca0f1d)** — Flashcards & spaced repetition
+- **[Lernoa](https://chatgpt.com/plugins/plugin_asdk_app_6ac934fb51888191956d65c5f1fe95de)** — Build courses and flashcards
+- **[Zovo Typing Test](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d2bf171481918b3a3353cce17c49)** — Live typing speed test and WPM
+- **[ReportGem Research](https://chatgpt.com/plugins/plugin_asdk_app_6ad08f5d894481918aa70fa6753479b5)** — Equity research with sources
+- **[Rafmennt](https://chatgpt.com/plugins/plugin_asdk_app_6ad53012d6a88191a481d226511db3ad)** — Courses and exams in Iceland
+- **[Teopoki Korean](https://chatgpt.com/plugins/plugin_asdk_app_6abb40c40ab48191885011c4032e78e5)** — Build your Korean vocabulary
+- **[Not So Boring News](https://chatgpt.com/plugins/plugin_asdk_app_6acf1e9bf3a8819199d435357eebf695)** — Verify. Visualize. Understand.
+- **[Easy English in Action](https://chatgpt.com/plugins/plugin_asdk_app_6ad09720d31481918d543c1301886d94)** — Review and save English words
+- **[BookGuard](https://chatgpt.com/plugins/plugin_asdk_app_6ad255ce3134819187c5d9db8538c564)** — Family book and series reviews
+- **[Lietuvos teisės aktai](https://chatgpt.com/plugins/plugin_asdk_app_6a8ec2c0d47c8191a7921f115d1da375)** — Lithuanian law on a given date
+- **[Dive Kit](https://chatgpt.com/plugins/plugin_asdk_app_6ae1074c0d6881919ce31defdc0b9f47)** — Scuba dive planning tools
+- **[EYA — Enhance Your Ability](https://chatgpt.com/plugins/plugin_asdk_app_6ac1523fcf7c81919f5585f8329417b9)** — Prepare AAC boards for a child
+- **[Synaptic Recall](https://chatgpt.com/plugins/plugin_asdk_app_6ac6c24843ec81919098e7f44c4bbf6b)** — Study tools from your lectures
+- **[Scratch Helper by CreatiCode](https://chatgpt.com/plugins/plugin_asdk_app_6ad95301df6081919b22f5e2a2843f73)** — Learn Scratch and build games
+- **[Mentora E-Math Resources](https://chatgpt.com/plugins/plugin_asdk_app_6acf7942c73881919e569e05756a9e78)** — Free O-Level E-Math guides
+- **[AcaTrove](https://chatgpt.com/plugins/plugin_asdk_app_6ab9aa382e6881919a14c234d10c1542)** — Grants, papers and projects
+- **[Bibelbegleiter](https://chatgpt.com/plugins/plugin_asdk_app_6ad219e034188191871f2246ac3ee47b)** — Find a quiet Bible moment
+- **[ELEN Story AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac50fdb65608191890ca6363c98de63)** — Illustrated family stories
+- **[Praxeum](https://chatgpt.com/plugins/plugin_asdk_app_6ad32b2cd3d48191a8430e25d65c4fa0)** — Political ideas, sourced
+- **[OpenQuiz](https://chatgpt.com/plugins/plugin_asdk_app_6b05922d5df48191807e15213495c33f)** — Flashcards & spaced repetition
+- **[Sanctum Reflections](https://chatgpt.com/plugins/plugin_asdk_app_6ad314631458819181b4b52c7111d09a)** — Reflection in text and voice
+- **[sito: Kids & Baby Food](https://chatgpt.com/plugins/plugin_asdk_app_6ae0c11a0ad08191bf6a7835f86e99ac)** — First foods & food scores
+- **[WeStudy](https://chatgpt.com/plugins/plugin_asdk_app_6ac5bfb688b48191a9eb94ba3be134b3)** — Create and manage courses
+- **[Planit Teachers](https://chatgpt.com/plugins/plugin_asdk_app_6ac056d5e2ec8191a72e04d7289f96b0)** — Create classroom resources
+- **[Christian Pure](https://chatgpt.com/plugins/plugin_asdk_app_6ac4f221f890819198c2e7ffb73b770b)** — Prayers and Bible verses
+- **[Quant Daily](https://chatgpt.com/plugins/plugin_asdk_app_6ad781028154819183bfaed78e1fef59)** — Verified GRE/GMAT quant daily
+- **[Their First Words](https://chatgpt.com/plugins/plugin_asdk_app_6ae51b54accc819182fc45ed050a4f0c)** — Early learning picture cards
+- **[Thaqalayn](https://chatgpt.com/plugins/plugin_asdk_app_6ad11977a2c881918ff40e1dbc9c8826)** — Research the Shia library
+- **[FluentSide](https://chatgpt.com/plugins/plugin_asdk_app_6ad65f2f550081918d2884090b06394a)** — Writing coach for ChatGPT
+- **[PrepSim Exam Practice](https://chatgpt.com/plugins/plugin_asdk_app_6ae2bb3249dc8191b7be4ae17cb3b5f5)** — Exam practice and test review
+- **[TorahLM](https://chatgpt.com/plugins/plugin_asdk_app_6aebe7f307548191920731eb1b98426b)** — Jewish Talmud, Halacha, Parsha
+- **[ComputePrep](https://chatgpt.com/plugins/plugin_asdk_app_6ae18d8c7474819195ae9315f9dfc7a5)** — Verified bank quant, one daily
+- **[Proud Indian](https://chatgpt.com/plugins/plugin_asdk_app_6adef6f22d08819188d20d4fa63e4aec)** — Volunteer with Proud Indian
+- **[Scento Perfume API](https://chatgpt.com/plugins/plugin_asdk_app_6ad81d1f36a08191bd59566d2b35ea34)** — Perfume notes, houses & edits
+- **[EP Votes](https://chatgpt.com/plugins/plugin_asdk_app_6ada10bb31cc8191b4c716f930548165)** — European Parliament votes
+- **[Repertorium](https://chatgpt.com/plugins/plugin_asdk_app_6ad61757745c81919f8cfb839f49c78b)** — Polish & EU law with sources
+- **[iusLink](https://chatgpt.com/plugins/plugin_asdk_app_6ad48489adb48191ba2de1e576902ccf)** — Swiss statutes and case law
+- **[Coglen](https://chatgpt.com/plugins/plugin_asdk_app_6ac9adb80ebc81919488348887c1041e)** — Know what to practise next
+- **[LEXI](https://chatgpt.com/plugins/plugin_asdk_app_6ac44ab8f128819181246457cd845542)** — Language study in LEXI.
+- **[LQT Hexagonal Task Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ae0c666bb9c819195057798a1b1acde)** — Design hexagonal tasks
+- **[Buzzterms](https://chatgpt.com/plugins/plugin_asdk_app_6ad7d0684f1c8191993a4b6e6a769730)** — Tech terms, explained simply
+- **[Irish Legal Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6addd2d4fe608191a2e8fe628bd75048)** — Irish law research, not advice
+- **[IAJUS - Jurisprudência PT](https://chatgpt.com/plugins/plugin_asdk_app_6ace26009e648191b6f1dee521d494a6)** — Portuguese legal research
+- **[Treehorn](https://chatgpt.com/plugins/plugin_asdk_app_6abd5d1ff9348191b46339e85dd7b567)** — Daily audio: news & learning
+- **[OK JLPT](https://chatgpt.com/plugins/plugin_asdk_app_6adb1ef5958c8191b9ac4ba1d125f422)** — Practise JLPT past questions
+- **[Vaivox](https://chatgpt.com/plugins/plugin_asdk_app_6ac1416453248191bd52fe731dd83f2c)** — Translate any video you watch
+- **[YAID Certification Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ac58918c89881918dac425af27f864c)** — Claude certification practice
+- **[Atlas Citation Check](https://chatgpt.com/plugins/plugin_asdk_app_6ad572f8746081918db3b98fcf64ab22)** — Check citations and claims
+- **[PlugPup Citation Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ad3c2325e588191bbf588be3a0deb62)** — APA, MLA & Chicago citations
+- **[Servanta](https://chatgpt.com/plugins/plugin_asdk_app_6abcd1e11e548191966903df1b3bcc19)** — Research media coverage
+- **[DivineAI](https://chatgpt.com/plugins/plugin_asdk_app_6adb2e54e1988191819f33e79ba89ab5)** — Panchang and festival dates
+- **[AIYuCha Domain Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6ace4292e5908191a22d3a1c8fb7d551)** — Domain research and history
+- **[Der erste Notenpunkt](https://chatgpt.com/plugins/plugin_asdk_app_6aaea81890b88191a475207b7c851d59)** — Math coach for Bavaria 2027
+- **[Carnet de Padres](https://chatgpt.com/plugins/plugin_asdk_app_6ab3a3a7e17c8191ab7d27015958c2a4)** — Family education resources
+- **[User Intuition](https://chatgpt.com/plugins/plugin_asdk_app_6ad5de9718bc8191bf0a468cb455fed1)** — Run qualitative research
+- **[Zoteus](https://chatgpt.com/plugins/plugin_asdk_app_6adcac3c4d8c81918b04f04ec0640974)** — Find and cite Zotero papers
+- **[ISG3 - Credit Mastery](https://chatgpt.com/plugins/plugin_asdk_app_6ae1019f333c8191af1ce38e0fa04a81)** — Explore classes and trainers
+- **[StudyQuest](https://chatgpt.com/plugins/plugin_asdk_app_6ae0df06bb4881919e0cea6e8a708af5)** — Turn lessons into study games
+- **[Desire](https://chatgpt.com/plugins/plugin_asdk_app_6adf30d99bcc8191b062f11413b10bf3)** — Explore NEET-PG counselling
+- **[Dojo](https://chatgpt.com/plugins/plugin_asdk_app_6ad7f1ac42688191aa2807176319dfb6)** — Hackathons, courses and events
+- **[Equity Learning Design Agent](https://chatgpt.com/plugins/plugin_asdk_app_6adb1381225081919e95f6afff05ff86)** — Coach and check STEM lessons
+- **[Rablabla: DET Practice](https://chatgpt.com/plugins/plugin_asdk_app_6ad939470bc081918e988a1719712ce7)** — Duolingo English Test practice
+- **[Bid Protest Nexus](https://chatgpt.com/plugins/plugin_asdk_app_6ad81fd6ed4c8191bc3028deaa6ef4d6)** — Search GAO bid protest rulings
+- **[Cluelabs Content Studio](https://chatgpt.com/plugins/plugin_asdk_app_6ac174d971ac8191802ba981b00de867)** — Elearning course design tools
+- **[TuPartidoCorrupto](https://chatgpt.com/plugins/plugin_asdk_app_6ac94598ccf88191a2d0f07ba3bb92c0)** — Spanish politics, with sources
+- **[Audemic](https://chatgpt.com/plugins/plugin_asdk_app_6ad1f0a7b69c8191b5003914e9a9f59c)** — Listen to research papers
+- **[Sottaku](https://chatgpt.com/plugins/plugin_asdk_app_6adb7cea5d6c8191bd68e9488c3eb30b)** — Practice with Sottaku
+- **[SocialNarratives](https://chatgpt.com/plugins/plugin_asdk_app_6ad06820f7d4819188c7229f5f0f99f3)** — Social stories and schedules
+- **[NightSky.earth](https://chatgpt.com/plugins/plugin_asdk_app_6ad9e640386481918ec734bb4d616193)** — Plan your observing night
+- **[SentLines](https://chatgpt.com/plugins/plugin_asdk_app_6aca4de98a948191823bc9ff190115c3)** — Practice languages by sentence
+- **[SudoStudy](https://chatgpt.com/plugins/plugin_asdk_app_6ac9ddd9d0888191992daa3f4ce5f8db)** — Your classes, quizzes, results
+- **[Helium - Student Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ae4dccb0c448191b8595b419f2597ee)** — Import syllabi, plan your week
+- **[DharmikStudio](https://chatgpt.com/plugins/plugin_asdk_app_6adb1e30f53c8191b6add4ba8f366e4a)** — Devotional audio and stories
+- **[Skinn](https://chatgpt.com/plugins/plugin_asdk_app_6adc3172e0188191bab1306a07095b67)** — Skincare products, explained
+- **[PocketCaddie](https://chatgpt.com/plugins/plugin_asdk_app_6adaf63d0ea081918c39d686a2bd429c)** — Golf drills and range plans
+- **[LexAgent](https://chatgpt.com/plugins/plugin_asdk_app_6acf762aa4e08191a1c6d129894ae434)** — Dutch and EU law, sourced
+- **[Improve Nutrition](https://chatgpt.com/plugins/plugin_asdk_app_6ad693046b048191a61316036e991cfe)** — Rich nutrition data
+- **[LQT Opener Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ada1450a7c08191af8b938fd138700e)** — Design five lesson openers
+- **[Sofer.Ai](https://chatgpt.com/plugins/plugin_asdk_app_6ae8fc8ff31c8191a971b986be85dd0b)** — Transcribe & search your Torah
+- **[Leap English Pathways](https://chatgpt.com/plugins/plugin_asdk_app_6ae07afcd1e08191958fe9508cc6b40d)** — PTE and IELTS practice
+- **[RedMo](https://chatgpt.com/plugins/plugin_asdk_app_6ac0f6ee6b5081918ec267a0ea0f3348)** — Live quizzes for any room
+- **[Orienty](https://chatgpt.com/plugins/plugin_asdk_app_6abe46f12798819185265710cec8939d)** — L'orientation sans filtre
+- **[Leksio](https://chatgpt.com/plugins/plugin_asdk_app_6ad9244f58408191b3eba84750ce67e3)** — Polish law with sources
+- **[Quantum Law Course Guide](https://chatgpt.com/plugins/plugin_asdk_app_6aad52464798819197e1a267f3d270d4)** — Explore Quantum Law concepts
+- **[Write into Learning](https://chatgpt.com/plugins/plugin_asdk_app_6ada6b8d11508191955c6a1a977026b2)** — Write to deepen learning
+- **[Contexta Learning](https://chatgpt.com/plugins/plugin_asdk_app_6aced5c309688191abba864964c7b839)** — Save, review and speak English
+- **[SceneLingo](https://chatgpt.com/plugins/plugin_asdk_app_6ac8013309c48191bfcee4eb95369bff)** — Save words from chat to study
+- **[uListen AI](https://chatgpt.com/plugins/plugin_asdk_app_6ad98172ddc88191bc724e7a56dbdf1f)** — Great ideas stay with you.
+- **[NTU Mods](https://chatgpt.com/plugins/plugin_asdk_app_6adb29ef41c88191a71fe55fc2d0aa6a)** — NTU module and exam lookup
+- **[BecauseAI](https://chatgpt.com/plugins/plugin_asdk_app_6ae4e1169bac8191b79d5221f5c0f65f)** — Build and revise argument maps
+- **[Lexie](https://chatgpt.com/plugins/plugin_asdk_app_6ad9d66078788191baef996b4e6da1e3)** — Quiz yourself on any diagram
+- **[Vocapi](https://chatgpt.com/plugins/plugin_asdk_app_6ad8527a3358819198982a5a758b9aac)** — Save vocabulary as flashcards
+- **[LQT CRA Math Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ada653b2b1c81919bd7772a862a2dd8)** — Design CRA math activities
+- **[LQT Gradual Release Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ada3c314160819186c7f6a454960228)** — Plan gradual release learning
+- **[eMentor](https://chatgpt.com/plugins/plugin_asdk_app_6ad0f5394208819181efa25789ebd868)** — Encontre um mentor ideal
+- **[Tutors.kz](https://chatgpt.com/plugins/plugin_asdk_app_6ae472c39ab08191963abad00fd218a9)** — Find a tutor in Kazakhstan
+- **[Alka-Terranean® AI - 2](https://chatgpt.com/plugins/plugin_asdk_app_6ae2294b343c8191ad57e16c3aa55315)** — Non-diet fat loss and wellness
+- **[BabyNews](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d16374c48191aecbf74e0a856b79)** — Korean parenting news and Q&A
+- **[ResearchCal](https://chatgpt.com/plugins/plugin_asdk_app_6ad8e823c540819188f2eecf9fb2c483)** — Academic conference deadlines
+- **[LawQi](https://chatgpt.com/plugins/plugin_asdk_app_6a9850d0b6a88191b78458c55c0e1fd2)** — AI literacy coach for lawyers
+- **[CarWhere](https://chatgpt.com/plugins/plugin_asdk_app_6ac56d4d2bc8819193ee5cd57fd19b8c)** — VIN & window sticker lookup
+- **[Astrodai Vedic Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6aeb892ffa808191b53c75f44ec28cb5)** — Precision Vedic Birth Charts
+- **[Qurani.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ae20c29f6fc8191854c51d8d814289f)** — Read, study and hear the Quran
+- **[CULT+MATH Research](https://chatgpt.com/plugins/plugin_asdk_app_6aefb59229688191bf40a82ddffb52b7)** — Business research, cited
+- **[Akadem.ia](https://chatgpt.com/plugins/plugin_asdk_app_6addecf7ff548191ad7ee92c7d12d741)** — Un savant pour chaque année
+- **[Nihontekini](https://chatgpt.com/plugins/plugin_asdk_app_6adddc8f05f0819182a3d415616d8e68)** — Study Japanese with your decks
+- **[Read Quran Today](https://chatgpt.com/plugins/plugin_asdk_app_6adf30183d888191b7fae932ff09986f)** — The Quran: text, audio, tafsir
+- **[Heliciel Propeller Design](https://chatgpt.com/plugins/plugin_asdk_app_6ac629fc6fa08191853aa498a4e77748)** — Design propellers and turbines
+- **[DeepDNA](https://chatgpt.com/plugins/plugin_asdk_app_6add0d154064819182d0b4c7f319f73c)** — Cited drug-gene records
+- **[RAG Caligráfico/Documentología](https://chatgpt.com/plugins/plugin_asdk_app_6acbb636cb9c819194f09a932591f40a)** — Análisis de firmas y escritos
+- **[LQT Check for Understanding](https://chatgpt.com/plugins/plugin_asdk_app_6ada45c9b2b88191b39d9833902400ca)** — Check learner understanding
+- **[Akadem.ia Sup](https://chatgpt.com/plugins/plugin_asdk_app_6addedf35c4881919244532d7e37eb1d)** — Le savant de votre prépa
+- **[The Century Report Ledger](https://chatgpt.com/plugins/plugin_asdk_app_6ac7f8c907748191b7289ee183157067)** — Evidence for AI-era claims
+- **[iLegis.AI](https://chatgpt.com/plugins/plugin_asdk_app_6adf8a8418e08191b43f3c3784a376b7)** — iLegis AI Legal Assistant
+- **[Make Homeschool](https://chatgpt.com/plugins/plugin_asdk_app_6ada6e260df88191bbd1206e0081fd14)** — AI homeschool lesson creation
+- **[Chess Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6ac3b849b5508191973f1c286619c005)** — Review your chess games
+- **[Lehrassistent Deutschland](https://chatgpt.com/plugins/plugin_asdk_app_6ad4738a4dd481918b0db611a4e1d7e6)** — Unterricht planen in ChatGPT
+- **[Interview Prep DB](https://chatgpt.com/plugins/plugin_asdk_app_6ad91b3581048191aec964f4b033521a)** — Real SWE interview questions
+- **[Mahj Trainer](https://chatgpt.com/plugins/plugin_asdk_app_6ada7a0c33c481918f9e1e06df23debc)** — Learn American mah jongg
+- **[Causal Mechanism Registry](https://chatgpt.com/plugins/plugin_asdk_app_6adc8e42a6d8819186476e5008b39d86)** — Versioned causal mechanisms
+- **[BestProp.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ad5c6550f1c8191aace44e625797882)** — Published property research
+- **[Giggle Bureau](https://chatgpt.com/plugins/plugin_asdk_app_6ade3cf91178819185182fc8b5d72dd1)** — Nurture curiosity together
+- **[CurriculumProof](https://chatgpt.com/plugins/plugin_asdk_app_6adea449a5a08191b6ae3643f68dd890)** — Explore state standards
+- **[Huddle Up Learning](https://chatgpt.com/plugins/plugin_asdk_app_6ac0e8d4eb208191b6d352e4d0a7ac9f)** — Manage Huddle Up Projects
+- **[Cutaway](https://chatgpt.com/plugins/plugin_asdk_app_6acd34e6e95c81919f7fcf2864d55591)** — Learn how machines work
+- **[Doxa](https://chatgpt.com/plugins/plugin_asdk_app_6ad5c38e6ee4819195932af2d277cd77)** — Encouragement Vault, Scripture
+- **[Zovo Math Worksheet Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae1e64edc1c8191a96c6cfb36ebda61)** — Math worksheets with answers
+- **[AlgoApp](https://chatgpt.com/plugins/plugin_asdk_app_6ae37079861881919306fb28e21f2baa)** — Create study flashcards
+- **[Quantum Expectations](https://chatgpt.com/plugins/plugin_asdk_app_6adf9b7e45f88191bd7d8eeda8055807)** — Reality-check quantum claims
+- **[Cerebro Publicista AP](https://chatgpt.com/plugins/plugin_asdk_app_6ae8e0e77c988191baab1fc93e6f495e)** — Digital advertising tutor
+- **[Sacred Oracle](https://chatgpt.com/plugins/plugin_asdk_app_6ad276aa72648191aca2dfd15f9f4d87)** — Your Sacred Six business plan
+- **[My Reading Pace](https://chatgpt.com/plugins/plugin_asdk_app_6ac546845b30819190c9fd84b96abab3)** — Reading speed & comprehension
+- **[Nacre](https://chatgpt.com/plugins/plugin_asdk_app_6ada133ff47c8191b46caec1010b4ccb)** — Remember what you learn
+- **[Dial Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6ade24fb3c50819191dd6d9a079ca716)** — Explore watches naturally
+- **[LQT Engaging Task Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae0f3e9eeac819186ca6be081d14a48)** — Design meaningful tasks
+- **[Catálogo Blucher](https://chatgpt.com/plugins/plugin_asdk_app_6ae0f97af9688191b790eb7278b13d1f)** — Search Blucher's book catalog
+- **[to-teach](https://chatgpt.com/plugins/plugin_asdk_app_6abf5e76cbb88191a202617772217663)** — Create teaching materials
+- **[Lovsamling](https://chatgpt.com/plugins/plugin_asdk_app_6ada88ecc7488191b1be49b195a475b8)** — Search Norwegian legal sources
+- **[Citeproof](https://chatgpt.com/plugins/plugin_asdk_app_6ac85bc102c08191bbc772bade53bb0d)** — Look up scholarly citations
+- **[Vaquill AI Primary Law](https://chatgpt.com/plugins/plugin_asdk_app_6ae8d8410cc881919fe40cf76b3cc133)** — Search and cite US law
+- **[The Inner Mirror](https://chatgpt.com/plugins/plugin_asdk_app_6ae5ae88c6ac8191be3c1adfeb9cdf70)** — 10 Guided Self-Reflections
+- **[SCA Prep: MRCGP SCA Revision](https://chatgpt.com/plugins/plugin_asdk_app_6abf842a8a048191ab074a0bf1d7684a)** — MRCGP SCA Exam Tutor
+- **[Országház Figyelő](https://chatgpt.com/plugins/plugin_asdk_app_6ac7683737008191a503f3aaaf8219ac)** — Hungarian parliament records
+- **[LQT Scaffold Designer](https://chatgpt.com/plugins/plugin_asdk_app_6ada5813f0308191afdcf1a3a341f3be)** — Design purposeful scaffolds
+- **[CAC Editorial](https://chatgpt.com/plugins/plugin_asdk_app_6ac34e78def88191860b609648552681)** — Choose your certification path
+- **[LQT Learning Target Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ada606159f88191b29561dab7c85f35)** — Create daily learning targets
+- **[TrulyRandomVerse](https://chatgpt.com/plugins/plugin_asdk_app_6ae0c15b4ff08191a2b7f45d1a283641)** — Bible study with sources
+- **[ChessBuddy](https://chatgpt.com/plugins/plugin_asdk_app_6ae32e31dd148191a95ec6481e8dce03)** — Learn chess by playing
+- **[LQT Lesson Designer](https://chatgpt.com/plugins/plugin_asdk_app_6ae0de28a9a0819180424d12a882aba0)** — Design coherent LQT lessons
+- **[UnLethe](https://chatgpt.com/plugins/plugin_asdk_app_6ad23010342c8191a20d531739fdbbcb)** — Your vocabulary companion
+- **[letX](https://chatgpt.com/plugins/plugin_asdk_app_6ad43ec6eaec8191a9b35116ac0c8b64)** — Write and compile LaTeX
+- **[Subtie](https://chatgpt.com/plugins/plugin_asdk_app_6addf0bbdb3c819181f968c304a98349)** — Language practice from books
+- **[GMAS ICT Creator](https://chatgpt.com/plugins/plugin_asdk_app_6ada71c663cc8191b08d0286daefe138)** — Create grade-specific ICTs
+- **[Folarin Bookstore](https://chatgpt.com/plugins/plugin_asdk_app_6ad38f717b488191b51d885b10adb01f)** — Discover free books to read
+- **[contractes.cat](https://chatgpt.com/plugins/plugin_asdk_app_6af201c53e148191a9b6fa95f1c37a31)** — Catalan public contracts
+- **[DMV Permit Practice Tests](https://chatgpt.com/plugins/plugin_asdk_app_6ad08e12882481919e1856046e803f73)** — Written test & road signs quiz
+- **[LQT Progressive Criteria](https://chatgpt.com/plugins/plugin_asdk_app_6ae0caa778e0819195ff3783193a5ee6)** — Build 4-level success criteria
+- **[One U Education](https://chatgpt.com/plugins/plugin_asdk_app_6adc205915408191a05f70dd7b88c4b2)** — Australian courses & migration
+- **[RAG Accidentología](https://chatgpt.com/plugins/plugin_asdk_app_6acbc887dddc81919e4bce6f22de41ed)** — Reconstrucción analítica vial
+- **[Satcat](https://chatgpt.com/plugins/plugin_asdk_app_6af2245825cc81919b1e92c00297dc2a)** — Explore satellites and orbits
+- **[LQT Quality Rubric Designer](https://chatgpt.com/plugins/plugin_asdk_app_6ae0b327db108191b0633c7ff511e9f1)** — Build mastery-aligned rubrics
+- **[LQT Standards Analyzer](https://chatgpt.com/plugins/plugin_asdk_app_6ae0fa823164819198e7b0f8836b82a4)** — Unpack learning standards
+- **[You Ask: Legal & Contracts](https://chatgpt.com/plugins/plugin_asdk_app_6afcc3d3f1dc8191912e18cd66cce4fe)** — Legal answers,not legal advice
+- **[OpenHuman Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6acba74781b4819181c42c7bf86ba30b)** — Explore human anatomy in 3D
+- **[LQT Closing Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ae0f029141881919bfa7e3ca2abdac1)** — Design purposeful closings
+- **[Mathify](https://chatgpt.com/plugins/plugin_asdk_app_69a213712a288191ae62fc917b89b0d7)** — Create math animations
+- **[REAHUB Knowledge Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ac4f6ec82048191862b293e40e3cfe8)** — REAHUB answers from Wiki
+- **[DS&A Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ada7242294881919ce8b05833306604)** — Code practice, guided hints
+- **[predigt.io](https://chatgpt.com/plugins/plugin_asdk_app_6ae0d89fcdf08191967dc25f22c602ab)** — Predigten finden & verstehen
+- **[EdBuild AI](https://chatgpt.com/plugins/plugin_asdk_app_6ad9d5aad950819182f963f67afd5a17)** — Turn documents into e-learning
+- **[IPRwise](https://chatgpt.com/plugins/plugin_asdk_app_6add4fdcfe108191b262e938b47ad7a1)** — Sourced IP rules and attorneys
+- **[Vocabulum](https://chatgpt.com/plugins/plugin_asdk_app_6ae036971b388191846c61809c6dd50d)** — Practise Greek with your words
+- **[Good News Gilbert](https://chatgpt.com/plugins/plugin_asdk_app_6accc52a87448191b6c2a4da23043c84)** — Positive news and solutions
+- **[PrepClass](https://chatgpt.com/plugins/plugin_asdk_app_6acbde6374f88191adce40e5ccdfe2ee)** — Live-Tools für deine Klasse
+- **[argüman.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ae251594a988191ba17ffdbe6f0a3b9)** — Turkish & European case law
+- **[Awwab Qibla & Quiz](https://chatgpt.com/plugins/plugin_asdk_app_6ae5b4e1a7fc8191926cc055d279db12)** — Qibla finder and Islamic quiz
+- **[Bettyapp for Teachers](https://chatgpt.com/plugins/plugin_asdk_app_6af2de60f470819191ec6f6162a2bff7)** — Lecture clips for your lessons
+- **[NEJM](https://chatgpt.com/plugins/plugin_asdk_app_6af1eb924c3c819184932d49b025d8ec)** — AI backed by trusted evidence
+- **[Olier](https://chatgpt.com/plugins/plugin_asdk_app_6ad7820da49881918e6cde31cf099aaf)** — Gardening with plant science
+- **[LQT Station Rotations](https://chatgpt.com/plugins/plugin_asdk_app_6ae0d82356a0819180b8392ffe56d809)** — Design station rotations
+- **[Dalo Baby](https://chatgpt.com/plugins/plugin_asdk_app_6ae1e9cff53481918c270bd8be37f887)** — Baby food, naps and milk
+- **[Terrava](https://chatgpt.com/plugins/plugin_asdk_app_6ae10bfa68848191b9e6fcf60c8c17fc)** — A living atlas of 8,000+ years
+- **[Bettyapp](https://chatgpt.com/plugins/plugin_asdk_app_6af28f5a983081919ea5ccd4399e344b)** — Find lecture moments by topic
+- **[InfraNodus](https://chatgpt.com/plugins/plugin_asdk_app_6ae63868f408819192babc43cdbcefdd)** — Knowledge graphs and gaps
+- **[Diamond Pole](https://chatgpt.com/plugins/plugin_asdk_app_6ade9ebccc5c8191a9bbf5e122c5ade7)** — Dance classes and schedules
+- **[Genoplot](https://chatgpt.com/plugins/plugin_asdk_app_6ae7c04646f881919390e7108f9410b9)** — Ancestry models on G25 data
+- **[Falowen Learning Companion](https://chatgpt.com/plugins/plugin_asdk_app_6ae7660094648191b3f39f11008ade2a)** — Learn German and Kiswahili
+- **[Calculator for Grading](https://chatgpt.com/plugins/plugin_asdk_app_6ac99bc7166c8191a95e256655016925)** — Grade, GPA and test scores
+- **[LQT Task Choice Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ada5c7e0c748191acca276bdcaa22fe)** — Create meaningful task choices
+- **[PeerFeedback.app](https://chatgpt.com/plugins/plugin_asdk_app_6ae362536a488191b3041a3dbe81c408)** — Student Writing, Peer Feedback
+- **[Ad Astra for People in a Hurry](https://chatgpt.com/plugins/plugin_asdk_app_6ae72c24ec1c81919e8c276d7ce446f5)** — The cosmos, clearly explained
+- **[Seek X](https://chatgpt.com/plugins/plugin_asdk_app_6adc550684cc8191b50b115732a5077c)** — Search, read, and map the web
+- **[Learn Trading by Tradicted](https://chatgpt.com/plugins/plugin_asdk_app_6aeee9a1aee48191bfebea74d6132117)** — Hands-on lessons for beginners
+- **[Unclass](https://chatgpt.com/plugins/plugin_asdk_app_6ac4f53a64208191ab1a6621a50898e1)** — Create and edit your lessons
+- **[wizWick](https://chatgpt.com/plugins/plugin_asdk_app_6ae1c667efe08191a22ad57dbd8ed3b9)** — Study packs from your notes
+- **[RC Football](https://chatgpt.com/plugins/plugin_asdk_app_6af37f55d3d88191b8f278c97e3d8961)** — Plays and drills for coaches
+- **[Paper Nexus](https://chatgpt.com/plugins/plugin_asdk_app_6aebc90afea88191adb58b04e2489579)** — Find related scientific papers
+- **[AskDeeper](https://chatgpt.com/plugins/plugin_asdk_app_6ae0d0a36e9c81918d6653d4d16ec373)** — Run customer research
+- **[Kutub](https://chatgpt.com/plugins/plugin_asdk_app_6aebc60bcb248191a8558f7255ae2a2c)** — Search Islamic knowledge
+- **[BookAuthority](https://chatgpt.com/plugins/plugin_asdk_app_6aee7c40bb108191bf0becbce65e4e9d)** — Expert-ranked book lists
+- **[Clarity4D](https://chatgpt.com/plugins/plugin_asdk_app_6ae5215b7b98819191b8b621f7f7981b)** — Explore your personality
+- **[Memro](https://chatgpt.com/plugins/plugin_asdk_app_6ae4b179cfa48191b091011df37d3fb0)** — Flashcards from any material
+- **[Career Bhavan Colleges](https://chatgpt.com/plugins/plugin_asdk_app_6ad317da95988191b10538ebb559b69e)** — Compare Indian colleges
+- **[GameGene](https://chatgpt.com/plugins/plugin_asdk_app_6ae55906ad688191b1c0fdd0ea601e93)** — Sourced game design lineage
+- **[Simply Draw](https://chatgpt.com/plugins/plugin_asdk_app_6aecbcf175048191aa7ab5d04cc409a9)** — Learn to draw, step by step
+- **[JusticeLibre](https://chatgpt.com/plugins/plugin_asdk_app_6ae27d4e69c08191a2fb16e235755c5c)** — French case law and codes
+- **[Research & Citations Bibliora](https://chatgpt.com/plugins/plugin_asdk_app_6af0a6f64a448191beb9b8e680562102)** — Find papers & format citations
+- **[EULEX.AI](https://chatgpt.com/plugins/plugin_asdk_app_6ae4a92e01708191bf58cf184d2f0108)** — European legal research
+- **[Serebomber.app](https://chatgpt.com/plugins/plugin_asdk_app_6ae894e4bbf08191a8e38edb82ffb5ef)** — Firefighter exam practice
+- **[Brains — Criar flashcards](https://chatgpt.com/plugins/plugin_asdk_app_6ae28ebc5ff08191b0e738f42ec52b00)** — Cards para aprender no Brains
+- **[BL14B2 Assistance + JIN](https://chatgpt.com/plugins/plugin_asdk_app_6af145a577008191973d115440860e6a)** — Plan BL14B2 XAFS experiments
+- **[Polya](https://chatgpt.com/plugins/plugin_asdk_app_6ac1a83d9fbc819191c664b4de2a2062)** — Study inside your course rules
+- **[Mole Bench: Chemistry](https://chatgpt.com/plugins/plugin_asdk_app_6af047fd31b081919bb2dbf63bf4f161)** — Moles, formulas and mixtures
+- **[Lymi](https://chatgpt.com/plugins/plugin_asdk_app_6ad68edab59481919cd071bd8a5e1a16)** — Flashcards for what you learn
+- **[Oak National Academy](https://chatgpt.com/plugins/plugin_asdk_app_6aa0141317a08191a8e8f74fbabeeff1)** — Free UK teaching resources
+- **[Legimini](https://chatgpt.com/plugins/plugin_asdk_app_6af2361110348191b88a5f7e1ec35434)** — Find your next great read
+- **[🪞MIRRORBOT™](https://chatgpt.com/plugins/plugin_asdk_app_6ab93cfb9b608191850f091d615b686f)** — Etsy demand pattern analysis
+- **[developing-country.org](https://chatgpt.com/plugins/plugin_asdk_app_6af1a2bd1cd881919f981b8289d2c07f)** — Sri Lanka statistics and maps
+- **[Wondering](https://chatgpt.com/plugins/plugin_asdk_app_6af3e191a1548191af8c671abaf0fa33)** — Learn it, then remember it
+- **[Fatos contra a Desinformação](https://chatgpt.com/plugins/plugin_asdk_app_6adbc4d54da88191a82632c0aaf8be8e)** — Check facts with sources
+- **[Zovo Flashcards](https://chatgpt.com/plugins/plugin_asdk_app_6ad032c063d081918cbc05fefc666202)** — Review, print & export cards
+- **[Es la hora de la verdad](https://chatgpt.com/plugins/plugin_asdk_app_6ad3ad7950d881919c128f582cd50107)** — Votes in Spain's Congress
+- **[LQT Sort Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ada50cc46c08191bf929c0b4fd5abc9)** — Create purposeful sort tasks
+- **[Life Scenario](https://chatgpt.com/plugins/plugin_asdk_app_6ad5f03481a481918c6692bfd6581acb)** — SEL guides for parents
+- **[LangLearn](https://chatgpt.com/plugins/plugin_asdk_app_6ad77e71f5e481918f2b8aa251067d11)** — Stories from your vocabulary
+- **[When Will I EVER Use This?](https://chatgpt.com/plugins/plugin_asdk_app_6ae0d2fba47c81918a9d19b71599f1b0)** — Make learning relevant
+- **[Abondance](https://chatgpt.com/plugins/plugin_asdk_app_6afdd4ebb7e08191b751ce56743185d6)** — Lexique, actus et outils SEO
+- **[OcuSmart](https://chatgpt.com/plugins/plugin_asdk_app_6aecf51e72588191924921fb2b7e92a8)** — Academic ophthalmology AI
+- **[MATEO](https://chatgpt.com/plugins/plugin_asdk_app_6ae1e8e2cd1c819189e7917ca99738ef)** — Mathematics with a tutor
+- **[Didaro](https://chatgpt.com/plugins/plugin_asdk_app_6ac2e4d14f188191aad41a65f91b7ad5)** — Learn smarter with Didaro
+- **[Draft Path: Writing](https://chatgpt.com/plugins/plugin_asdk_app_6af047ddf7988191bc0338e289d6d247)** — Outline, revise and support
+- **[Scholaro](https://chatgpt.com/plugins/plugin_asdk_app_6af38f4c601081919a0ad28e72cdefb3)** — Convert grades to a US GPA
+- **[GreyScienx](https://chatgpt.com/plugins/plugin_asdk_app_6abb52224bcc81918a2958ecf31d80c4)** — Trace evidence and models
+- **[AI Success & Evidence](https://chatgpt.com/plugins/plugin_asdk_app_6ad57ce39db48191a371ed43a059cc85)** — AI governance research
+- **[Luhmann – Theorieatlas](https://chatgpt.com/plugins/plugin_asdk_app_6aef6b7d08188191b19a0e5d3547bb52)** — Theorie und Fälle untersuchen
+- **[Zovo Country Data](https://chatgpt.com/plugins/plugin_asdk_app_6ae836ea9fe08191ac01360d75be155e)** — Compare countries on WB data
+- **[iFixit](https://chatgpt.com/plugins/plugin_asdk_app_6ae39b6184808191b54c213ba09143ec)** — Repair and track your devices
+- **[Election.org](https://chatgpt.com/plugins/plugin_asdk_app_6ac2eee21a448191b0724679a25635a0)** — Sourced civic records
+- **[CoCap](https://chatgpt.com/plugins/plugin_asdk_app_6ad0522a2058819198b21b14c144d66d)** — Practice English with CoCap
+- **[Phantom Agent](https://chatgpt.com/plugins/plugin_asdk_app_6ac84fac51dc8191a8fd120ba9060478)** — Investigations with sources
+- **[Cell & Gene: Biology](https://chatgpt.com/plugins/plugin_asdk_app_6af047fd52f881918835a3be62d108b9)** — Genetics and population models
+- **[Detectability](https://chatgpt.com/plugins/plugin_asdk_app_6aea746c28108191a4e04e0e208aa739)** — Pre-survey detectability
+- **[Hello Human](https://chatgpt.com/plugins/plugin_asdk_app_6aeef1c4685081919006963fafc45725)** — Save the words worth learning
+- **[Przeprogramowani](https://chatgpt.com/plugins/plugin_asdk_app_6aebbc2e4cb48191a1f0abb99e341990)** — Learn with your favorite agent
+- **[Compendia Bibliotheca](https://chatgpt.com/plugins/plugin_asdk_app_6abdaaa6d7cc8191894391eb04648d9c)** — Public-domain authors, cited
+- **[College Financial GPS](https://chatgpt.com/plugins/plugin_asdk_app_6ae360ffa2b88191bd2d1226527dd392)** — Explore college costs and debt
+- **[Cognitive Cat Prep](https://chatgpt.com/plugins/plugin_asdk_app_6ae524a2b5f88191bdea66e4f908c67a)** — Cognitive practice drills
+- **[Kunskapskartan](https://chatgpt.com/plugins/plugin_asdk_app_6adb46742a308191b31a9f6132bb3a97)** — Swedish school curriculum map
+- **[Ocean Liner GPT](https://chatgpt.com/plugins/plugin_asdk_app_6ae3cef4f504819195e28d3175d3bd66)** — Evidence-first liner history
+- **[Notalune](https://chatgpt.com/plugins/plugin_asdk_app_6aee6e747c388191a077ac968ee1f9bf)** — Practise reading sheet music
+- **[Biohub](https://chatgpt.com/plugins/plugin_asdk_app_6afb3c8e35508191955976ebc082bb22)** — Understand proteins with ESM
+- **[Shovel](https://chatgpt.com/plugins/plugin_asdk_app_6aea16d3d1dc8191852fa266ca00722b)** — Plan and track your study time
+- **[Zovo Pedigree Charts](https://chatgpt.com/plugins/plugin_asdk_app_6ae47b61988c8191840ffd8d7273886a)** — Pedigree charts from GEDCOM
+- **[exam.now](https://chatgpt.com/plugins/plugin_asdk_app_6ae86b6415888191901657fdd25a0288)** — Past papers and mark schemes
+- **[Xiaoyang Biblical Theology](https://chatgpt.com/plugins/plugin_asdk_app_6ae47a9119488191936806435082ea36)** — Christ-centered Bible study
+- **[Source Trail: History](https://chatgpt.com/plugins/plugin_asdk_app_6af047dd8494819199ead542680ae3ac)** — Order and compare sources
+- **[Hipa.ai Clinical Trials](https://chatgpt.com/plugins/plugin_asdk_app_6adbec6b9154819199eddc269146d52f)** — Find recruiting US trials
+- **[All-School Simulation](https://chatgpt.com/plugins/plugin_asdk_app_6aec438d0b2c8191b4c54dc782bde2b9)** — Interactieve leersimulaties
+- **[Raqim](https://chatgpt.com/plugins/plugin_asdk_app_6aec6e2a1d10819195a2f496ee76d570)** — Islamic study boards & cards
+- **[Recluse Studio](https://chatgpt.com/plugins/plugin_asdk_app_6aca82cb14ac8191a7b4c029033f6683)** — Search Recluse Studio posts
+- **[Lingogram: Language Vocabulary](https://chatgpt.com/plugins/plugin_asdk_app_6ad610e13c7c8191b7b2b4708bc8e21c)** — Learn words from your videos
+- **[Samplewise: Statistics](https://chatgpt.com/plugins/plugin_asdk_app_6af047c10ecc819186e743de1e95b336)** — Samples, probability and fit
+- **[SynapseScope](https://chatgpt.com/plugins/plugin_asdk_app_6acabc45743081918e04efc3d36c44e1)** — Labor-market intel on skills
+- **[WaterExamMath](https://chatgpt.com/plugins/plugin_asdk_app_6ae37824984081918135329bc3ed6fe0)** — CA water operator exam math
+- **[MedAlvo](https://chatgpt.com/plugins/plugin_asdk_app_6af376b9fb7081918e9389005cf5f5e1)** — Questões de residência médica
+- **[Qaf](https://chatgpt.com/plugins/plugin_asdk_app_6b022dcc0b34819196b8efe979f0a79b)** — Search classical Islamic books
+- **[Zucca](https://chatgpt.com/plugins/plugin_asdk_app_6aee4432ecf88191936ade8e807c423e)** — Cited answers from 21 CFR
+- **[Solved Tax & Legal](https://chatgpt.com/plugins/plugin_asdk_app_6ac77ffa35bc8191800cf483365abe96)** — Tax and legal research
+- **[Statistics on AI](https://chatgpt.com/plugins/plugin_asdk_app_6ae7b4c3ad688191b150453b5c6056e5)** — Sourced AI numbers to cite
+- **[DESTRAVA](https://chatgpt.com/plugins/plugin_asdk_app_6ae8d22c4eac8191bd9ba0e6c5a1c8f6)** — Explore AI maturity levels
+- **[Arcwise: Precalculus](https://chatgpt.com/plugins/plugin_asdk_app_6af047b3c4148191be79ca084a52d9fa)** — Angles, curves and growth
+- **[Dental Paper Reader / iDenteal](https://chatgpt.com/plugins/plugin_asdk_app_6aec05af5fcc8191a53afd9506c40810)** — Search, summarize & translate
+- **[T.A.I.T. / The AI Theologian](https://chatgpt.com/plugins/plugin_asdk_app_6adbe76d395c8191b2bf330c83d3477f)** — Study Scripture and theology
+- **[MasterAI Now](https://chatgpt.com/plugins/plugin_asdk_app_6aea4fa39c0c81919bfc244c86531c25)** — Learn AI interactively
+- **[Evidence Bench: Science](https://chatgpt.com/plugins/plugin_asdk_app_6af047dd2a148191b5ca1b27c0ce0f99)** — Compare scientific evidence
+- **[SQUAREONE Academy](https://chatgpt.com/plugins/plugin_asdk_app_6ae5db00480081918ed50dca07efb417)** — Learn to use AI at work
+- **[Feason](https://chatgpt.com/plugins/plugin_asdk_app_6acfb00db76481918e7b03a90cc4cf41)** — Search cited theology sources
+- **[OSINT Navigator](https://chatgpt.com/plugins/plugin_asdk_app_6abe2eb28b408191b3b8666e6a77187c)** — Find OSINT tools for any task
+- **[hangel](https://chatgpt.com/plugins/plugin_asdk_app_6af02ea017c08191a7d0909fb0f9f254)** — NGOs, events, volunteering
+- **[Psychology Tutor](https://chatgpt.com/plugins/plugin_asdk_app_6afef16a26fc8191a1dcd5a56827158c)** — Psychology study partner
+- **[Clerq Patent Research](https://chatgpt.com/plugins/plugin_asdk_app_6ac63faf8e9481918bca3af2c32ea2f2)** — AI-powered patent research
+- **[Blindspot](https://chatgpt.com/plugins/plugin_asdk_app_6af38298586c8191ad9863685012e3b1)** — Save vocabulary and grammar
+- **[Listen Lab](https://chatgpt.com/plugins/plugin_asdk_app_6af606e5d0548191aeffd083524ce80e)** — YouTube listening practice
+- **[Homechecker](https://chatgpt.com/plugins/plugin_asdk_app_6ae7cc8306908191b9837649197e9be4)** — Australian homebuyer guidance
+- **[AI Recommends Checker](https://chatgpt.com/plugins/plugin_asdk_app_6ae829fd98ec819197d6aaa3f9f19cf8)** — Who AI search recommends
+- **[Ithy Research Library](https://chatgpt.com/plugins/plugin_asdk_app_6adef7c1496c8191a60dcc2ed1ce8aae)** — Explanations with sources
+- **[OSCE Test](https://chatgpt.com/plugins/plugin_asdk_app_6aeee6ad80908191bc28dcdb0391b8f9)** — OSCE exam facts and practice
+- **[Ottho Academy](https://chatgpt.com/plugins/plugin_asdk_app_6aec96ecff888191af9be2673002850c)** — Your Ottho Academy courses
+- **[Nshamah](https://chatgpt.com/plugins/plugin_asdk_app_6ae917c47a9881918d0cb5a820a0e2aa)** — Build quizzes on Nshamah
+- **[Strand AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac6ccf216388191b8e128395ccac53e)** — Virtual mIF for research H&E
+- **[Temidy](https://chatgpt.com/plugins/plugin_asdk_app_6ae1928d6d2081918c23958ed0ca2d0c)** — Lithuanian & EU legal research
+- **[NAATI CCL Practice](https://chatgpt.com/plugins/plugin_asdk_app_6ad803b51e808191bbb696c8acbb7491)** — CCL dialogues, audio & marking
+- **[Rafael Conselheiro](https://chatgpt.com/plugins/plugin_asdk_app_6aebb1892c288191bd50f803fb11f79c)** — Seus ímãs para cada leitura
+- **[Heta Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ad8633bb8cc8191b04155d82e587f59)** — Build and check Heta models
+- **[Dog Trainer by Lilypad](https://chatgpt.com/plugins/plugin_asdk_app_6ae636b2ade08191b40a7a32634c15e6)** — Reward-based dog training
+- **[USolver](https://chatgpt.com/plugins/plugin_asdk_app_6ae2935d8a548191941e7423588bc652)** — Build interactive lessons
+- **[Mandarin The Wild Reader](https://chatgpt.com/plugins/plugin_asdk_app_6ac15067dce881918f095b5a0deb732f)** — Read Mandarin word by word
+- **[Zovo Nonogram Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae47eb373ac819186d194498710df33)** — Printable nonograms with keys
+- **[MonsoonSIM Expert Info](https://chatgpt.com/plugins/plugin_asdk_app_6af4074262fc8191ac294f6c2e6e9080)** — MonsoonSIM information guide
+- **[Cefra](https://chatgpt.com/plugins/plugin_asdk_app_6aea3aaec25081919c31195456aff857)** — Build your vocabulary sets
+- **[Oety: OET Practice](https://chatgpt.com/plugins/plugin_asdk_app_6ade7c6ebdac81918568d5bada23f99a)** — OET prep for all four skills
+- **[Play Designer](https://chatgpt.com/plugins/plugin_asdk_app_6aed2dea5c1c8191b0a602d530dee201)** — Teach football plays visually
+- **[UPSC Prep Desk](https://chatgpt.com/plugins/plugin_asdk_app_6ae9ee8d1e348191884157847d0dfb31)** — UPSC practice & daily briefs
+- **[UPSC Grade](https://chatgpt.com/plugins/plugin_asdk_app_6aedf0ed82788191ad2d398082ff642e)** — Your UPSC second brain
+- **[Eformogi](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ea3cce908191a7f2ff8ded8cca12)** — Verify a student's record
+- **[Wikitólica](https://chatgpt.com/plugins/plugin_asdk_app_6ac78275504c819191efbdeba45910d7)** — Busca artículos de Wikitólica
+- **[Zovo Cryptogram Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae45b0692048191a7ee4d41dcc2f807)** — Printable cryptogram puzzles
+- **[LQT Single-Point Criteria](https://chatgpt.com/plugins/plugin_asdk_app_6ae0bd8826d4819189637101d0e40ea2)** — Make learning success visible
+- **[Perplexity API](https://chatgpt.com/plugins/plugin_asdk_app_6b05d71ed8548191a08536c42545c611)** — Web search and cited answers
+- **[Balance Point: Algebra I](https://chatgpt.com/plugins/plugin_asdk_app_6af0477ed48c81919081aec8ef1daa88)** — Solve and check equations
+- **[Paxton Legal Research](https://chatgpt.com/plugins/plugin_asdk_app_6aced1f7ac388191814330871cc0ccd7)** — Cited U.S. legal research
+- **[TALIS Questionnaire Explorer](https://chatgpt.com/plugins/plugin_asdk_app_6aebaa3b4f2481919518c8dc3d6047f2)** — Search TALIS survey questions
+- **[Ludiz](https://chatgpt.com/plugins/plugin_asdk_app_6af1a18e268c8191ade789f3ef62617a)** — Create learning games
+- **[SurvivorNet](https://chatgpt.com/plugins/plugin_asdk_app_6ae49af76b5081919e0068ad88c11b47)** — Cancer articles and videos
+- **[CourseIO](https://chatgpt.com/plugins/plugin_asdk_app_6ace427d1f8c8191b0103a9283022128)** — Create courses for students
+- **[Impro AI](https://chatgpt.com/plugins/plugin_asdk_app_6af4b04f73448191a9ebf4ad7a709022)** — Practice improv with AI
+- **[Zovo Math Cages](https://chatgpt.com/plugins/plugin_asdk_app_6ae47da3fed08191a31b15fbb3756e8e)** — Printable math cage puzzles
+- **[JusType](https://chatgpt.com/plugins/plugin_asdk_app_6afec84258388191ab664ca13a6090a2)** — Citation-backed legal research
+- **[Number Steps: Grade 5 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af047332d8c8191b99b8f8da6ed75b6)** — Decimals, fractions, volume
+- **[Voxxhire](https://chatgpt.com/plugins/plugin_asdk_app_6ae9c6d8781081918905abfb8a0ad600)** — CV and interview practice
+- **[Gaz](https://chatgpt.com/plugins/plugin_asdk_app_6ad011e4ed148191b5be021e146ac38c)** — ACTFL language practice
+- **[Guía del curso de correo](https://chatgpt.com/plugins/plugin_asdk_app_6ade3ab668848191932b343a2f95aa58)** — Find the right course lesson
+- **[INVICTUS: Bible Study & Faith](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d633d574819183e033e8ca8594ce)** — Christian guidance & support
+- **[Heapso](https://chatgpt.com/plugins/plugin_asdk_app_6ad2cb6df210819183c3a59bfe1329c2)** — Lesson plans for teachers
+- **[LQT Differentiation Design](https://chatgpt.com/plugins/plugin_asdk_app_6ae21178d4f08191a91885991fd24af7)** — Differentiate with purpose
+- **[Minpaku Gakuin Guide](https://chatgpt.com/plugins/plugin_asdk_app_6af26ff80ebc8191b2cdc9074009c713)** — Japan minpaku rules made clear
+- **[Pure City Research Public](https://chatgpt.com/plugins/plugin_asdk_app_6ad20dc605ec81919d7ac6d03945fb56)** — Ingredient research & sources
+- **[Carrell](https://chatgpt.com/plugins/plugin_asdk_app_6aebd2c0cacc819199097108cb61598e)** — Your sermons and Bible notes
+- **[Salah Flow](https://chatgpt.com/plugins/plugin_asdk_app_6ae364341a2881919ba5fa3bbb81960c)** — Calm salah tracker help
+- **[Cornetto](https://chatgpt.com/plugins/plugin_asdk_app_6aeb92e74dc08191b8f21696db5b1d80)** — Illustrated audio flashcards
+- **[Citation Checker](https://chatgpt.com/plugins/plugin_asdk_app_6ac07521a3dc8191b0ffee1399affde6)** — Check references and DOIs
+- **[Number Steps: Grade 3 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af047301fc48191b0a791dc963c7b48)** — Arrays, sharing and fractions
+- **[Verbamor](https://chatgpt.com/plugins/plugin_asdk_app_6acfe8b6102481919681769e8b56df45)** — Trip phrases, quizzes, cards
+- **[TCF TEF Study](https://chatgpt.com/plugins/plugin_asdk_app_6aee5c5108908191b3ea6f9829463757)** — TCF and TEF Canada prep tools
+- **[Extend Your Brain](https://chatgpt.com/plugins/plugin_asdk_app_6aee14d940cc81919daed8693e8e3488)** — Save, practice and remember
+- **[Number Steps: Grade 7 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af0475c7b0c8191ab4c21671406f4a6)** — Percent, chance, signed sums
+- **[The Learning Mate](https://chatgpt.com/plugins/plugin_asdk_app_6ad63ee42b2c8191ae1d4cd84139afb4)** — Manage classes and results
+- **[hao2learn for Teachers](https://chatgpt.com/plugins/plugin_asdk_app_6aec296847648191b21e18e3066f057d)** — Chinese worksheets & lessons
+- **[RealPTE: PTE Practice](https://chatgpt.com/plugins/plugin_asdk_app_6ad572f10ffc8191985d3cbd45b42f66)** — PTE practice and feedback
+- **[Number Steps: Grade 1 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af02df134b08191bb86a8f7b32b72c6)** — Make ten, count back
+- **[Number Steps: Grade 6 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af04734959081919c84c2888b48f85d)** — Ratios, expressions and area
+- **[Better Parent Everyday](https://chatgpt.com/plugins/plugin_asdk_app_6aeb9d09b590819185a14e3339886fb1)** — Calm help for hard moments
+- **[Jobsite Safety Reference](https://chatgpt.com/plugins/plugin_asdk_app_6aebfce2b44881919da22cb1d4abc0e6)** — OSHA rules & safety talks
+- **[geldchen - your money](https://chatgpt.com/plugins/plugin_asdk_app_6aef5c6fd9d48191aa34879a892f2772)** — Train & test your money skills
+- **[Number Steps: Grade 4 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af0473909fc8191b89f8d6413257099)** — Multiply, divide, scale
+- **[Tangent: Calculus](https://chatgpt.com/plugins/plugin_asdk_app_6af047b58f708191bd28fcbfd1d6e96a)** — Polynomial rates and areas
+- **[Hola Familia](https://chatgpt.com/plugins/plugin_asdk_app_6aecd52b87d08191a38e3aa59b158dc7)** — Spanish for beginners
+- **[Regulation Reader](https://chatgpt.com/plugins/plugin_asdk_app_6ac0787b8bdc8191b14e8380d0e9041e)** — Read US federal regulations
+- **[Okuriko](https://chatgpt.com/plugins/plugin_asdk_app_6afea0ff9bdc8191ab2337b03a0f4540)** — Kids' stories and worksheets
+- **[Voorrah! Driving Quiz](https://chatgpt.com/plugins/plugin_asdk_app_6ae842e730d881919ebed43da22bcfa6)** — Practise Dutch traffic rules
+- **[MockMentor](https://chatgpt.com/plugins/plugin_asdk_app_6abe60f306588191987d493830f5285c)** — Mock tests and study plans
+- **[Number Steps: Grade 8 Math](https://chatgpt.com/plugins/plugin_asdk_app_6af04768c3d48191aa86bd10dc37c2d3)** — Lines, powers and distance
+- **[LessonsForge](https://chatgpt.com/plugins/plugin_asdk_app_6aea9ae042448191bb1f462aa97ae525)** — Refine your course in ChatGPT
+- **[Minerva Learn](https://chatgpt.com/plugins/plugin_asdk_app_6ae7bf4a16888191a4f74d05dc44a3f4)** — Cool little skills, made easy
+- **[Patenta](https://chatgpt.com/plugins/plugin_asdk_app_6acebd964ed481918d86352509052a31)** — Search patents, find prior art
+- **[Remember Me – Bible Memory](https://chatgpt.com/plugins/plugin_asdk_app_6ac7e0b3c078819193a87d6a49cf9797)** — Memorize Bible verses
+- **[ReWio](https://chatgpt.com/plugins/plugin_asdk_app_6af46b93f760819196b8ff500d37f4d8)** — Nonfiction book summaries
+- **[Scio](https://chatgpt.com/plugins/plugin_asdk_app_6aef00be45bc8191850c8e1cd56e209c)** — Facts with source and quote
+- **[Capxule](https://chatgpt.com/plugins/plugin_asdk_app_6ace5972e744819187cad67a49edfb3c)** — The context marketplace
+- **[Zovo Timeline](https://chatgpt.com/plugins/plugin_asdk_app_6aec7ca4122c8191bae5c1286d8c8fb8)** — Dated events into a timeline
+- **[SpeakBase](https://chatgpt.com/plugins/plugin_asdk_app_6b045ebce8b0819192130e7603398793)** — Speak a language with Kate
+- **[Woord](https://chatgpt.com/plugins/plugin_asdk_app_6af06371c5988191b60f053abd1a28f3)** — Learn Dutch words in Woord
+- **[Civic IQ Oral History Coach](https://chatgpt.com/plugins/plugin_asdk_app_6b02090cd3a88191a94c6cc03dca34e0)** — Practice family interviews
+- **[Visualli](https://chatgpt.com/plugins/plugin_asdk_app_6afeffc6133c81918365c53a454b38b3)** — Understand anything visually
+- **[AutoNews Car Info](https://chatgpt.com/plugins/plugin_asdk_app_6aed0172c6dc8191b9572e67568c8041)** — Korea car recalls, EV, taxes
+- **[CELPIP Study](https://chatgpt.com/plugins/plugin_asdk_app_6aee5b0ff970819184210b1620e7751e)** — CELPIP practice & score tools
+- **[Paperzilla](https://chatgpt.com/plugins/plugin_asdk_app_6ae8647a41148191ba7794dd2f6e979e)** — Morning research briefs
+- **[Spanish Vocab by Lingopie](https://chatgpt.com/plugins/plugin_asdk_app_6aee7c1f746c819183b4e3522e02e477)** — Learn Spanish words from shows
+- **[Erux Astrology](https://chatgpt.com/plugins/plugin_asdk_app_6adef2378e2c8191a49da6471cc60a40)** — Birth charts & horoscopes
+- **[NCLEX First Try](https://chatgpt.com/plugins/plugin_asdk_app_6af3922c88188191b760c700610fce45)** — NCLEX-RN practice questions
+- **[Lensden Explorer](https://chatgpt.com/plugins/plugin_asdk_app_6aec513ee9748191b8c686ef132208e0)** — Explore glasses with sources
+- **[BNCC Computação](https://chatgpt.com/plugins/plugin_asdk_app_6aea46d1638c81919ca3c02f37fe611a)** — BNCC Computação
+- **[Grandmaster Flash: Languages](https://chatgpt.com/plugins/plugin_asdk_app_6aebc43174f0819190eb3f4e00d6656b)** — Language decks with audio
+- **[JLPT Mock](https://chatgpt.com/plugins/plugin_asdk_app_6af40c58d5c88191b179839ed2e2b776)** — JLPT N5–N1 practice & facts
+- **[Catholic Today](https://chatgpt.com/plugins/plugin_asdk_app_6b037a57e91c8191bb29cdbd1711496f)** — Daily Mass readings & prayers
+- **[Pia Pia Piano](https://chatgpt.com/plugins/plugin_asdk_app_6af40474b1208191982676e0aa681aa7)** — Play songs on a chat piano
+- **[Presentr Practice](https://chatgpt.com/plugins/plugin_asdk_app_6aed6d37c9788191849adbd534aa2ba5)** — Mock interviews for your job
+- **[Physical Validation](https://chatgpt.com/plugins/plugin_asdk_app_6af415d3fc60819185c1fd64d4dc189d)** — Find labs and request research
+- **[Veru Legal](https://chatgpt.com/plugins/plugin_asdk_app_6aec2fd76a408191a9be70077a633254)** — Legal research with citations
+- **[PrepLab Teacher](https://chatgpt.com/plugins/plugin_asdk_app_6aed6b8bb31c8191a75186a1ca8fcc3b)** — Manage tests and questions
+- **[Passage Lens: Reading](https://chatgpt.com/plugins/plugin_asdk_app_6af047dbd42081918a0b4a77912c08ee)** — Inspect passages and evidence
+- **[Astro Research Labs: Vedic](https://chatgpt.com/plugins/plugin_asdk_app_6af2c2de4c98819194a3b520ad49c197)** — Vedic charts, AI insights
+- **[Sommo](https://chatgpt.com/plugins/plugin_asdk_app_6adba2b604208191bd4fc061640e0e28)** — Wine journal and WSET study
+- **[Learnalist](https://chatgpt.com/plugins/plugin_asdk_app_6af32b98675081918c359f5895b45473)** — Save material for learning
+- **[Vorsorge-Regeln](https://chatgpt.com/plugins/plugin_asdk_app_6ae57b53d5048191a6948a763f868c36)** — Vorsorge und Erbe mit Quellen
+- **[QuizLink](https://chatgpt.com/plugins/plugin_asdk_app_6ae7ac3bbdfc819194546cd33f0c352b)** — Turn dead time into skills
+- **[Beyond Wine](https://chatgpt.com/plugins/plugin_asdk_app_6ac65d6e0af88191881a97d81aff5be5)** — Explore specialty beverages
+- **[Alimki](https://chatgpt.com/plugins/plugin_asdk_app_6adde8468ca8819182782b1cdb13b2c9)** — Words and images into cards
+- **[Zovo Cross Sum Puzzles](https://chatgpt.com/plugins/plugin_asdk_app_6ae4855e2aa48191aca13c3c057f1cbc)** — Printable cross sum puzzles
+- **[Wanderskip](https://chatgpt.com/plugins/plugin_asdk_app_6af3a9dbb2348191810d1ad7ea26e845)** — Research feed for your goals
+- **[EnterMedSchool](https://chatgpt.com/plugins/plugin_asdk_app_6af4944b61bc819196e96611ed5346ed)** — A helper for future doctors
+- **[IDC Quanta](https://chatgpt.com/plugins/plugin_asdk_app_6ace6b533c808191a18e829457bafb87)** — IDC research and tech sourcing
+- **[MemeStack](https://chatgpt.com/plugins/plugin_asdk_app_6ac6804b70c48191a304a439c260a6b2)** — Search memes, charts and more
+- **[Turklex](https://chatgpt.com/plugins/plugin_asdk_app_6b003e972b5c8191ab32a4e177634e05)** — Turkish legal research
+- **[Practice30](https://chatgpt.com/plugins/plugin_asdk_app_6ae5325de4e48191b3125fa4bfde6fdc)** — Maths practice, worked answers
+- **[TamilQuranHadith](https://chatgpt.com/plugins/plugin_asdk_app_6af7283a7a0c8191837bd2d65b780e1a)** — Tamil Quran, Tafsir & Hadith
+- **[DELE CCSE Practice](https://chatgpt.com/plugins/plugin_asdk_app_6af2a2ac7254819181246b68b889d32d)** — Spain nationality exam help
+- **[Alkitab GPT (AI Bible)](https://chatgpt.com/plugins/plugin_asdk_app_6ae05215e8f0819198ce70cc81ad7162)** — Study and Explore the Bible
+- **[Active Games for PE & Home](https://chatgpt.com/plugins/plugin_asdk_app_6aee0fe7697481918361735824a88999)** — Gym, recess & party games
+- **[Course Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b016a4b8cd8819193837d0321a09327)** — Plan, price, launch a course
+- **[Language Learning for YouTube](https://chatgpt.com/plugins/plugin_asdk_app_6b02acd71a108191aacfbab45fbff03f)** — Language lessons from YouTube
+- **[LongTerMemory](https://chatgpt.com/plugins/plugin_asdk_app_6aee030e208881918bcff1c0f45882ec)** — Flashcards from your material
+- **[I.ALFRED](https://chatgpt.com/plugins/plugin_asdk_app_6aebd4b415208191803d503fe463b6e7)** — XPANSION course companion
+- **[Minsky](https://chatgpt.com/plugins/plugin_asdk_app_6ae2024cf4348191994a08c175d8651c)** — Evidence-backed research
+- **[CBT Thought Record](https://chatgpt.com/plugins/plugin_asdk_app_6afef2c079108191bab95edf6da3e347)** — Thought records and self-help
+- **[VAWork](https://chatgpt.com/plugins/plugin_asdk_app_6b015c2808d48191b0fe5a50f104e6ae)** — Help for Vietnamese in Japan
+- **[Datakilder.dk](https://chatgpt.com/plugins/plugin_asdk_app_6af3233278288191a7f2908b6f597cb8)** — Danish public records and data
+- **[Readuet](https://chatgpt.com/plugins/plugin_asdk_app_6ae892c6f25881919615e0b8954726e7)** — Practise your saved words
+- **[My Coloring Pages](https://chatgpt.com/plugins/plugin_asdk_app_6af4fb7eead88191b70ac0852d67ebe6)** — Printable coloring pages
+- **[Research Paper](https://chatgpt.com/plugins/plugin_asdk_app_6b0978a32cac8191980b0e3f2733d69c)** — Outline and cite your paper
+- **[Lacuna Research](https://chatgpt.com/plugins/plugin_asdk_app_6aea436503648191bc0e28ec0aa2a046)** — Map of ML and AI research
+- **[Cortex Exam](https://chatgpt.com/plugins/plugin_asdk_app_6afc9440175c819188601425ad740f98)** — Mock exams from your courses
+- **[GMAT Prep Coach](https://chatgpt.com/plugins/plugin_asdk_app_6b00397c36888191bfb1c426cbc55cf9)** — Timed GMAT drills and plans
+- **[Medical Interpreter Test](https://chatgpt.com/plugins/plugin_asdk_app_6af3a54e707881918063b39b518c7aeb)** — Medical interpreter exam prep
+- **[LQT Surface Deep Transfer](https://chatgpt.com/plugins/plugin_asdk_app_6ae20de3a93c8191af16744976214839)** — Design across learning phases
+- **[Roots](https://chatgpt.com/plugins/plugin_asdk_app_6aec413bbbb48191a8ca5e7009fe60db)** — Philosophy for everyday life
+- **[RexifyIT Assistent](https://chatgpt.com/plugins/plugin_asdk_app_6adf2df283b481919403f86598b32a5a)** — School updates by RexifyIT
+- **[Polidict](https://chatgpt.com/plugins/plugin_asdk_app_6ac864bba4a88191830ff3ee735e2307)** — Practice your vocabulary
+- **[Theo Luật](https://chatgpt.com/plugins/plugin_asdk_app_6b0272f183648191b20a77c399fd66e5)** — Vietnamese law on any date
+- **[SQE Mock](https://chatgpt.com/plugins/plugin_asdk_app_6af3a4802adc81919fac3b4c4f7265ea)** — SQE1 and SQE2 practice
+- **[Aura Historia](https://chatgpt.com/plugins/plugin_asdk_app_6af43ac294708191b7a6d11b087f823b)** — Search art and antiques
+- **[alinaflow](https://chatgpt.com/plugins/plugin_asdk_app_6aca0ff7f08881918c4ea7e5c8eb6905)** — Classes, students and billing
+- **[Kivlo: Learn Piano & Scan](https://chatgpt.com/plugins/plugin_asdk_app_6b01843b02c48191b016e21bb538fc8a)** — Turn sheet music into practice
+- **[I Can Math](https://chatgpt.com/plugins/plugin_asdk_app_6b0124b609d88191906bd1517d12779d)** — Play a daily dice puzzle
+- **[Uni Lecture Tutor](https://chatgpt.com/plugins/plugin_asdk_app_6b0985a24dd08191a51a3572ee9d3614)** — Study lectures and languages
+- **[Frank](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ab4844a881919c79bb0864ffe168)** — AI customer research
+- **[Zovo Genogram](https://chatgpt.com/plugins/plugin_asdk_app_6aefd61cc06881919c3ecf1bb7853ca2)** — Genograms from family lists
+- **[Lawyer connection](https://chatgpt.com/plugins/plugin_asdk_app_6afcc324ef74819182851d92bfbb0162)** — Connect with legal AI & lawyer
+- **[OfflinePrivate AI](https://chatgpt.com/plugins/plugin_asdk_app_6af8ccdce22081919c0be4d505c24efe)** — Emergency guides and planning
+- **[Quack](https://chatgpt.com/plugins/plugin_asdk_app_6af5aaef7bb88191b3afa1e86c7bb361)** — Live quizzes, polls and slides
+- **[Zovo Maze Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ae45a1d25d08191bbf0b659caf74fac)** — Printable mazes with answers
+- **[SELT Practice](https://chatgpt.com/plugins/plugin_asdk_app_6af252dc422c8191af9d6bd02a6d678c)** — UK visa English test practice
+- **[NieStawiaj.pl](https://chatgpt.com/plugins/plugin_asdk_app_6ae42803d9148191a6b4e18e7ae131ea)** — Virtual sports experiments
+- **[SysDesignPrep](https://chatgpt.com/plugins/plugin_asdk_app_6af895afc7348191842076b617a80a57)** — System design interview prep
+- **[TORT EDU](https://chatgpt.com/plugins/plugin_asdk_app_6b0304536fb88191b148f3817b8fa85c)** — Генератор КСП и ҚМЖ по КТП
+- **[Vidancy](https://chatgpt.com/plugins/plugin_asdk_app_6b057921eac48191a2ca251db8264097)** — Create staff training videos
+- **[Sortition Knowledge](https://chatgpt.com/plugins/plugin_asdk_app_6abd07b1b1248191a070e825a4ff1938)** — Explore sortition research
+- **[DGSL](https://chatgpt.com/plugins/plugin_asdk_app_6af8ee9dfb2481919081a3b799ec9100)** — Portuguese law research
+- **[Carusela](https://chatgpt.com/plugins/plugin_asdk_app_6ac16bd4036081919a0b10ecbb19937b)** — Create and organize courses
+- **[Backtrail Strategy Backtester](https://chatgpt.com/plugins/plugin_asdk_app_6b087eca468081918d5e239da76fac79)** — Backtest your own strategy
+- **[CiteTools](https://chatgpt.com/plugins/plugin_asdk_app_6afb1951b1a88191889cde0f516da7f2)** — Format and check citations
+- **[postgame.lol](https://chatgpt.com/plugins/plugin_asdk_app_6ae7ad700d848191b6e555e23d1c58e3)** — LoL coaching from your replays
+- **[iKnow Blockchain](https://chatgpt.com/plugins/plugin_asdk_app_6affec5dff848191b2ecb9ddc914f993)** — Learn and compare blockchains
+- **[Knowledge Observatory](https://chatgpt.com/plugins/plugin_asdk_app_6afdc85577008191b5e6b795e89280e6)** — Research and write books
+- **[Offbook](https://chatgpt.com/plugins/plugin_asdk_app_6ad01cb09bdc8191ad78781407c8442b)** — Run lines with a scene partner
+- **[Quiz Maker for Google Forms™](https://chatgpt.com/plugins/plugin_asdk_app_6b0c9b668af48191b0e68bc037c40505)** — Graded tests from PDF or notes
+- **[Talkhao](https://chatgpt.com/plugins/plugin_asdk_app_6ae6a103b8a48191af1a93563a3834bf)** — Chinese words, strokes and HSK
+- **[YouTube Video Summarizer](https://chatgpt.com/plugins/plugin_asdk_app_6b04d074ee2881919ce6258526056a71)** — Search & summarize YouTube
+- **[TunnelQuiz](https://chatgpt.com/plugins/plugin_asdk_app_6ae9d8c52be081919bf773b74d7ce988)** — AI-proctored assessments
+- **[Medgram Research](https://chatgpt.com/plugins/plugin_asdk_app_6ace29bea7748191af29cd74a0bbabc3)** — Literature & citation research
+- **[Aquarium Options](https://chatgpt.com/plugins/plugin_asdk_app_6aee6057780881918d17d1daeb6a48d9)** — Check fish tank mates & water
+- **[BibleGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b04a6a688c081919915c5b7a115663d)** — Guided Scripture study
+- **[Quiz Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b043515546481919fe462c82520043e)** — Plan, print and review quizzes
+- **[Zovo Gradebook](https://chatgpt.com/plugins/plugin_asdk_app_6adf0c0ba7f08191879246528bc10cf3)** — Weighted class grades, reports
+- **[Lingua Musica](https://chatgpt.com/plugins/plugin_asdk_app_6b053f2bd71c8191b9ddc0ce8ef43d3d)** — Learn languages through songs
+- **[Matrix Reasoning Trainer](https://chatgpt.com/plugins/plugin_asdk_app_6b07e603a0308191ab3e42b0a15e71b5)** — Timed matrix reasoning test
+- **[JuridAI](https://chatgpt.com/plugins/plugin_asdk_app_6b05102b2c38819188173c46e1b42a70)** — Colombian law, verified
+- **[Hadith Library](https://chatgpt.com/plugins/plugin_asdk_app_6b035856df648191b61e5b1441a1a5de)** — Cite hadith collections
+- **[Bubblegum Languages](https://chatgpt.com/plugins/plugin_asdk_app_6b091ce077408191b601b27bb3b0bab9)** — Lessons at your level
+- **[Flashcard Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b043c4f86508191a264f18c66f44b27)** — Flashcards and review plans
+- **[Flashcard Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b05eff753dc81919b178d149668cce5)** — Make and export flashcards
+- **[Flashcard Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b07c8d13e308191be2f3848ecd28922)** — Create and study flashcards
+- **[RISmax.at - Österr. Rechte](https://chatgpt.com/plugins/plugin_asdk_app_6b044185e1248191a2b91f9b5c4356cb)** — Austrian law from the RIS
+- **[Solar Shadow Geometry](https://chatgpt.com/plugins/plugin_asdk_app_6af7aadceee481918e7502c2e0a3ab62)** — Solar Shadow Geometry
+- **[We Grow AI — Pro Coach](https://chatgpt.com/plugins/plugin_asdk_app_6b09f83f118881919249c4cb43201797)** — Professional English practice
+- **[SERU Mock](https://chatgpt.com/plugins/plugin_asdk_app_6af2720b014881918b6a1d938193e6bc)** — SERU practice, TfL test facts
+- **[Shprd](https://chatgpt.com/plugins/plugin_asdk_app_6b037db87e448191948ae834fcb52215)** — Read and search the WEB Bible
+- **[Voxi — Académie VOHS](https://chatgpt.com/plugins/plugin_asdk_app_6b036e3413b081918c66380a29cf0d6c)** — Assistant IA des membres
+- **[Ayana](https://chatgpt.com/plugins/plugin_asdk_app_6b043f8b97fc8191ac994a8f2ae318ab)** — Vedic astrology, computed
+- **[Nino Legal](https://chatgpt.com/plugins/plugin_asdk_app_6b031a1cb9988191bef01cb380d2fe20)** — Legal AI for Argentine lawyers
+- **[CELPIP Exam Hero](https://chatgpt.com/plugins/plugin_asdk_app_6af918b257fc8191ba3d39a2461a7e24)** — CELPIP practice and CLB scores
+- **[Alif Quran Learning](https://chatgpt.com/plugins/plugin_asdk_app_6b06d31f888c8191a02cf37576d8bc7d)** — Learn to read the Quran
+- **[Tafsir Library](https://chatgpt.com/plugins/plugin_asdk_app_6b03590daba88191b6355f6ac6fa6cb4)** — Cite classical tafsir works
+- **[Root & Ratio: Algebra II](https://chatgpt.com/plugins/plugin_asdk_app_6af0479a59288191a1decf5ba97e408d)** — Roots, polynomials, sequences
+- **[c5chess](https://chatgpt.com/plugins/plugin_asdk_app_6b06b9f81a0c8191a9aeb724caa11c45)** — Your personal chess analyzer
+- **[Apostrophe](https://chatgpt.com/plugins/plugin_asdk_app_6ae1ea8171248191b75fdbef76de7791)** — French spelling rules, quizzes
+- **[Humanome](https://chatgpt.com/plugins/plugin_asdk_app_6af82972aaa88191ad1f3c7547d26c91)** — Anatomy quizzes with pictures
+- **[NextBand](https://chatgpt.com/plugins/plugin_asdk_app_6af4266beb048191b61090542598b3f3)** — IELTS practice and band scores
+- **[Paper Finder](https://chatgpt.com/plugins/plugin_asdk_app_6ac26e0f5acc81919823ac16d0aec88e)** — Find papers, get abstracts
+- **[Legal Research by Max Health](https://chatgpt.com/plugins/plugin_asdk_app_6af58fc1df948191b9f2324f14fdd93d)** — Answers from primary law
+- **[Risale-i Nur Library](https://chatgpt.com/plugins/plugin_asdk_app_6ae3acd6977481919926a0ffb79d158e)** — Cite the Risale-i Nur exactly
+- **[Sainte Grâce](https://chatgpt.com/plugins/plugin_asdk_app_6af6d86e5a9c8191af46c61e8b77d5d5)** — Catholic texts, quoted exactly
+- **[Saudi Law Portal](https://chatgpt.com/plugins/plugin_asdk_app_6ae0afbc29ac8191ac9a20abe12c8bf5)** — Search Saudi statutes
+- **[Torah Portion & Holidays](https://chatgpt.com/plugins/plugin_asdk_app_6abfb0f27a0c8191b6111d6596770a1b)** — Weekly parsha & holiday dates
+- **[TimesMath](https://chatgpt.com/plugins/plugin_asdk_app_6af4d273f2b88191b60f5b4797334246)** — Times tables practice
+- **[Vim Tutor](https://chatgpt.com/plugins/plugin_asdk_app_6b0710b375008191b93fa5e3f7a486da)** — Run Vim keys on your own text
+- **[JoVE](https://chatgpt.com/plugins/plugin_asdk_app_6b00377f3aa08191805fb7ba8d5465c2)** — Find and Watch JoVE videos
+- **[Band Score Checker for IELTS](https://chatgpt.com/plugins/plugin_asdk_app_6b0c6e00c4148191a07935a239d7d87d)** — Writing & speaking mock tests
+- **[Flashcard Today](https://chatgpt.com/plugins/plugin_asdk_app_6af8e68af53881919b0f14b407a7df9b)** — Create cards. Practise daily.
+- **[Fundamenta IA](https://chatgpt.com/plugins/plugin_asdk_app_6af052a0378c8191aee951f1c8657152)** — Jurisprudência e leis do BR
+- **[Minds](https://chatgpt.com/plugins/plugin_asdk_app_6ac5e68005b48191b454887b1366d7c1)** — Run synthetic audience studies
+- **[Lantern Scholarships](https://chatgpt.com/plugins/plugin_asdk_app_6b0de061618481919b7900e798c6ac77)** — Find college scholarships
+- **[MorrowGuide](https://chatgpt.com/plugins/plugin_asdk_app_6af5aae6a1888191b6c09aab1f13af21)** — Find and track scholarships
+- **[Uganda Law Search](https://chatgpt.com/plugins/plugin_asdk_app_6ad7460982c4819182a7288a960df45d)** — Search Uganda law
+- **[Eduaide](https://chatgpt.com/plugins/plugin_asdk_app_6aecf23749308191b8acc51c1cad7081)** — Lesson plans, quizzes & games
+- **[Citation Checker & Papers](https://chatgpt.com/plugins/plugin_asdk_app_6adb4bd90c0c8191a563d9eb4bfb7f7c)** — Check references, find papers
+- **[InkDraft](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457)** — Check your handwritten work
+- **[MDster](https://chatgpt.com/plugins/plugin_asdk_app_6afb0d8386f081919c754be19e21a124)** — Medical exam practice
+- **[OffLadder](https://chatgpt.com/plugins/plugin_asdk_app_6af8a1fc8df48191b3fe36e13f9cfce5)** — Career, resume, interview help
+- **[OETAce: OET Practice](https://chatgpt.com/plugins/plugin_asdk_app_6aec49ce3a888191951c37c9f4c7dce4)** — OET practice & letter feedback
+- **[OFFERGOBLIN](https://chatgpt.com/plugins/plugin_asdk_app_6ae8ae69a4e48191873d54ccfb4fe9b5)** — IB interview practice
+- **[SSTIM Reference](https://chatgpt.com/plugins/plugin_asdk_app_6afcd533a15c8191a4992d9bed069be6)** — Sensory stimulation reference
+- **[Video Moment Finder](https://chatgpt.com/plugins/plugin_asdk_app_6ace850757d081919db5f2badf9c6a10)** — Learn and present from video
+- **[UniAgenda](https://chatgpt.com/plugins/plugin_asdk_app_6adf403f991c81919ee18d0bab359f27)** — Dutch university events
+- **[Rubric Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b05d19e90988191a5e967f0e33cb7a1)** — Build a weighted rubric
+- **[IURA](https://chatgpt.com/plugins/plugin_asdk_app_6ae2e690c2748191bcf1f8189f4e19cd)** — Legal research across Europe
+- **[Sanghra](https://chatgpt.com/plugins/plugin_asdk_app_6b0b11f8f2048191b4382c17054afee7)** — Indian case law and statutes
+- **[Flashcard Quiz Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b05a6dec3f08191bd504b86b2be440a)** — Create and study flashcards
+- **[Percentage Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b07e7ed46d08191ae2ec5ea0239a516)** — Calculate percentage changes
+- **[Bibly](https://chatgpt.com/plugins/plugin_asdk_app_6afbf0b044b88191b15424e7e03df85b)** — Explore your reading history
+- **[DTZ Test](https://chatgpt.com/plugins/plugin_asdk_app_6af3a612a9988191812143d011e3affc)** — Einbürgerungstest and DTZ help
+- **[FOH - philosophie](https://chatgpt.com/plugins/plugin_asdk_app_6b0f04bef87881918a2d384c6697187f)** — Understand the ground reality
+- **[Journal Readiness Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6afa12cf31488191b4143fe7ed51130b)** — Journal pre-assessment
+- **[Kweku Anansi](https://chatgpt.com/plugins/plugin_asdk_app_6af48cd6bdf08191ba0a86654bbd0d61)** — African knowledge and botany
+- **[NexBible](https://chatgpt.com/plugins/plugin_asdk_app_6af9e0555be08191b01d242b8fddfafc)** — Read and explore the Bible
+- **[Museum Object Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0889759c708191854da1607e1c1fea)** — Search open museum records
+- **[Parhlai](https://chatgpt.com/plugins/plugin_asdk_app_6b0aa67326988191b8bb38a1c679dc4a)** — Pakistan entry-test prep
+- **[OpenAlex](https://chatgpt.com/plugins/plugin_asdk_app_6b0efddcba448191b62dce054cea2690)** — Search OpenAlex
+- **[Severn Planner](https://chatgpt.com/plugins/plugin_asdk_app_6af8c8c9e48c8191a8e8a646b7f82080)** — Your study stats and trends
+- **[Statsprøven](https://chatgpt.com/plugins/plugin_asdk_app_6af043fe3cb48191a04f1b8109582629)** — Norway citizenship test prep
+- **[Tutor & Mock Exam for CFA](https://chatgpt.com/plugins/plugin_asdk_app_6b0c6f6d45148191b4abc3ec39be3408)** — Level 1 practice questions
+- **[TypeDash Typing Test Maker](https://chatgpt.com/plugins/plugin_asdk_app_6ad7393fce008191a3557ad43db520c7)** — Create a test. Race a friend.
+- **[ResearchPal](https://chatgpt.com/plugins/plugin_asdk_app_6afc0a3dc3688191bbb625c8505eca1f)** — AI research assistant
+- **[LearnPal](https://chatgpt.com/plugins/plugin_asdk_app_6afc67fe7ee88191850450e66e86e516)** — Socratic learning coach
+- **[Testable](https://chatgpt.com/plugins/plugin_asdk_app_6afb5113ca1481918c24d8cac65b1412)** — Build and analyse experiments
+- **[Flashcard Maker for Anki](https://chatgpt.com/plugins/plugin_asdk_app_6b0f334609048191878d4c5380e5ecda)** — Decks from PDFs & videos
+- **[Eesti riiklik õppekava](https://chatgpt.com/plugins/plugin_asdk_app_6b0f180920b08191a105930db14670ba)** — Estonian national curriculum
+- **[Legal by Deep Tech Engine](https://chatgpt.com/plugins/plugin_asdk_app_6afcc37d1dd88191aa1fcca883f4d1c7)** — Legal info,not legal advice
+- **[Education Research Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b087e2b572c81918e262a5f6ee240a2)** — Find education research papers
+- **[Bible verse](https://chatgpt.com/plugins/plugin_asdk_app_6afb952882d48191bca51f9603effb12)** — Read a random Bible verse
+- **[Candidate Falcon](https://chatgpt.com/plugins/plugin_asdk_app_6acbae2ff8dc8191960d90f2575f0133)** — Hiring assessment practice
+- **[Draconic Chart](https://chatgpt.com/plugins/plugin_asdk_app_6b0edd106358819191a66c1f2a850c29)** — Draconic and birth charts
+- **[Lamp: Bible Verses & Saints](https://chatgpt.com/plugins/plugin_asdk_app_6b0f753e02b08191b87d857d938d9b84)** — Christian wisdom for every day
+- **[LAPL Birth Support Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ae9c88dbef48191a436b72f150b45f7)** — Korean birth support finder
+- **[LessonFolk](https://chatgpt.com/plugins/plugin_asdk_app_6afca442de18819187d3fcae7e1a9284)** — Learn AI with an AI tutor
+- **[Quiz Maker for Blooket](https://chatgpt.com/plugins/plugin_asdk_app_6b0e2162e58881919f1d43dbf3d34a49)** — Question sets ready to import
+
+Pages: **1** · [2](education-and-research-2.md)

@@ -1,0 +1,510 @@
+# ChatGPT plugins: H
+
+504 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[H World](https://chatgpt.com/plugins/plugin_asdk_app_6afff1837c788191bc1c8294a1e51cf6)** — Find & Book H World hotels
+- **[Haaretz](https://chatgpt.com/plugins/plugin_asdk_app_69edff348084819194ce1b72b0cce735)** — Query Haaretz with ChatGPT
+- **[Habiata](https://chatgpt.com/plugins/plugin_asdk_app_6accd7a245a8819181aa6d00166a946f)** — Real estate CRM for agents
+- **[Habit Contracts by Deep24](https://chatgpt.com/plugins/plugin_asdk_app_6ae42bd36a3481918c2d1aa2deb579c1)** — Goals with real stakes
+- **[Habit Pocket](https://chatgpt.com/plugins/plugin_asdk_app_6aef4224643c819185fb09a5d5bd3097)** — Log habits and see your stats
+- **[Habit Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ad5b19aa13881919847b1bdbfbee55d)** — Track habits and streaks
+- **[habitaclia](https://chatgpt.com/plugins/plugin_asdk_app_6afb0147194881919dfc7ed4af5b2944)** — Find homes to buy or rent
+- **[Habitify](https://chatgpt.com/plugins/plugin_asdk_app_6943bb30f9248191b2c1a32eb46c3721)** — Build new habits & routines
+- **[Habits Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ac74b09a72c8191afe42cfb6c7102b7)** — Daily habits, tracked
+- **[Habyt](https://chatgpt.com/plugins/plugin_asdk_app_6abedbc4bed4819193465594d67ee91c)** — Gestiona tu lealtad digital
+- **[Hachimo](https://chatgpt.com/plugins/plugin_asdk_app_6adc9fd3ded08191859336bc3c0cd191)** — English study memory & review
+- **[Hackobar](https://chatgpt.com/plugins/plugin_asdk_app_6adae0cc3b00819193fa951a01e2a55d)** — AI news with original sources
+- **[Hadaly](https://chatgpt.com/plugins/plugin_asdk_app_6a43eac512e88191a2321ef1c1387af1)** — Business Valuation Calculator
+- **[Hadith Library](https://chatgpt.com/plugins/plugin_asdk_app_6b035856df648191b61e5b1441a1a5de)** — Cite hadith collections
+- **[HadithDB](https://chatgpt.com/plugins/plugin_asdk_app_6a9c4704427881919f175ee34d26bdf4)** — Search Quran, tafsir, hadith
+- **[Hafas](https://chatgpt.com/plugins/plugin_asdk_app_6b042930c0b48191a48f6a5d94ffcf4a)** — Trips, departures and fares
+- **[HageLab](https://chatgpt.com/plugins/plugin_asdk_app_6aea1337ac948191887052a46cf22820)** — Gestão inteligente com IA
+- **[HailPing](https://chatgpt.com/plugins/plugin_asdk_app_6afb8190633c81919483af8604a3658d)** — Hail storms and address checks
+- **[HaircutAI](https://chatgpt.com/plugins/plugin_asdk_app_6ad878e853008191956a3ac2b3d0a54d)** — See what hairstyle suits you
+- **[HairDora Salon Management](https://chatgpt.com/plugins/plugin_asdk_app_6ab9bef9d014819180d4a97a8e94bcef)** — Salon schedule and bookings
+- **[Hairstyle Try On](https://chatgpt.com/plugins/plugin_asdk_app_6aeceb6aae108191baf021b5870ba1d9)** — Try a new haircut or color
+- **[HaitiDocs](https://chatgpt.com/plugins/plugin_asdk_app_6a1cd1bb8a3081918181372ca4bdb60e)** — Haiti economic data library
+- **[Hajatek Store Manager](https://chatgpt.com/plugins/plugin_asdk_app_6ac8d2e367788191b71429431a1f438a)** — Find products and check stock
+- **[Halal Rihla](https://chatgpt.com/plugins/plugin_asdk_app_6ad7464ac5d88191a91309b9f36ee78f)** — Plan halal trips
+- **[Halan Borsa](https://chatgpt.com/plugins/plugin_asdk_app_6a8aef1e122c8191891dbc5c74ffadaf)** — Explore EGX and your holdings
+- **[Halel](https://chatgpt.com/plugins/plugin_asdk_app_6aee7b2f64988191a23d241f450ea01b)** — Saudi stocks & Shariah checks
+- **[Halict](https://chatgpt.com/plugins/plugin_asdk_app_6aaaad6f33cc8191b1f95277fae4f48b)** — Create forms, reply to answers
+- **[Halite Recipes](https://chatgpt.com/plugins/plugin_asdk_app_6ae22d56dd3881919a11eac35eba45aa)** — Recipes, meal plans, food log
+- **[Halkbank](https://chatgpt.com/plugins/plugin_asdk_app_6a8eab08955c8191957c0fa3659e7531)** — Banking Products and Services
+- **[Halla App](https://chatgpt.com/plugins/plugin_asdk_app_6afd9943ffd88191949ecd35bbed77ce)** — Egypt hotels, flights & trips
+- **[Halloween Coloring Pages](https://chatgpt.com/plugins/plugin_asdk_app_6af3891125108191902b5818b04740ad)** — Printable Halloween pages
+- **[Halloween Costume Photos](https://chatgpt.com/plugins/plugin_asdk_app_6af388f3f70c81918babc697dd2662f2)** — Halloween photos of you
+- **[Hamla](https://chatgpt.com/plugins/plugin_asdk_app_6ac9b03413bc81919420fd312a046a16)** — Campaigns, contacts, reports
+- **[Hamloy](https://chatgpt.com/plugins/plugin_asdk_app_6acd20a7028c81919828392fb98074d7)** — Coordinate your coding agents
+- **[Hamming Code Lab](https://chatgpt.com/plugins/plugin_asdk_app_6af7714387988191b38119dd89a7a0b0)** — Hamming Code Lab
+- **[Hamster](https://chatgpt.com/plugins/plugin_asdk_app_6ad79191220481918ff6cbc34792a2ed)** — Ask Hamster and ship briefs
+- **[HamzaBHM](https://chatgpt.com/plugins/plugin_asdk_app_6ad23f5c36148191bfd3b2b7872abff3)** — POD listings, checks & CSV
+- **[HANALOG](https://chatgpt.com/plugins/plugin_asdk_app_6b07d201db88819192996976f566ecf2)** — Search your meeting minutes
+- **[handelsregister.ai](https://chatgpt.com/plugins/plugin_asdk_app_6aba5caec1e081919943b423e87569d6)** — German company intelligence
+- **[Handled Locator](https://chatgpt.com/plugins/plugin_asdk_app_6aa2045b0bc08191818362997fe603a9)** — Manage your store locator
+- **[Handler](https://chatgpt.com/plugins/plugin_asdk_app_6abfac29d3ac81918fdbff549cc1e0ae)** — TikTok winners for your app
+- **[Handoff](https://chatgpt.com/plugins/plugin_asdk_app_6a977b5001a8819194e623b7493640ea)** — Run your construction business
+- **[Hands-Off SEO](https://chatgpt.com/plugins/plugin_asdk_app_6ae407e355e48191be0ee5b90e3e55ed)** — SEO blog posts on autopilot
+- **[Handwriting OCR](https://chatgpt.com/plugins/plugin_asdk_app_6ab418551db0819193ec86160b1a1a93)** — Transcribe scans and PDFs
+- **[Handymade](https://chatgpt.com/plugins/plugin_asdk_app_6ac2bcc82b608191baed5a77fa7c3df7)** — DIY cosmetics & soap supplies
+- **[Handyman Bid & Quote Pro](https://chatgpt.com/plugins/plugin_asdk_app_6b0edfab912081919a32688928b41ce7)** — Handyman bid & cost math
+- **[Handyman Pack](https://chatgpt.com/plugins/plugin_asdk_app_6b0b7bbece4481919bfb8d7722acd1b6)** — Handyman quotes and checks
+- **[hangel](https://chatgpt.com/plugins/plugin_asdk_app_6af02ea017c08191a7d0909fb0f9f254)** — NGOs, events, volunteering
+- **[Hangeul Fonts](https://chatgpt.com/plugins/plugin_asdk_app_6acfde44aa6c8191b3168267eae087fb)** — License-checked Korean fonts
+- **[Hanging Context: AI Agent News](https://chatgpt.com/plugins/plugin_asdk_app_6ad82a2d646481919b4954406eb38c31)** — Finance, tech & more, sourced
+- **[Hanna CRM](https://chatgpt.com/plugins/plugin_asdk_app_6abf8d5f8e808191a5d3b55db4581f78)** — Manage CRM records
+- **[Hansard Debate Search](https://chatgpt.com/plugins/plugin_asdk_app_6b0da80e170c81918c64b1e6c6aa73a2)** — Find UK parliamentary debates
+- **[Hansora AI](https://chatgpt.com/plugins/plugin_asdk_app_6ab42cbeb1f08191bf158f990f1c649e)** — Generate images, video & audio
+- **[Hansora Automation](https://chatgpt.com/plugins/plugin_asdk_app_6afb2a1bb24081919930969278abbfbd)** — AI answers your DMs & calls
+- **[Hanukkah Card Maker](https://chatgpt.com/plugins/plugin_asdk_app_6af38746219881918f89ab4abb17bd4f)** — Hanukkah cards with your text
+- **[Hanukkah Coloring Pages](https://chatgpt.com/plugins/plugin_asdk_app_6af638a8fba08191b3951c18b01ac7e0)** — Printable Hanukkah pages
+- **[Hanukkah Greeting Images](https://chatgpt.com/plugins/plugin_asdk_app_6af387554a888191801c1da41b108d4e)** — Happy Hanukkah images
+- **[HanyuGuide](https://chatgpt.com/plugins/plugin_asdk_app_6abf66b6999c81918a2059f1810edc7c)** — HSK quizzes & Chinese lookup
+- **[hao2learn for Teachers](https://chatgpt.com/plugins/plugin_asdk_app_6aec296847648191b21e18e3066f057d)** — Chinese worksheets & lessons
+- **[HAPI MCP Registry](https://chatgpt.com/plugins/plugin_asdk_app_698f3015287081919ff958565ad957f0)** — Find MCP Servers
+- **[Hapibit Church Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac0e0fc893081918204bca9b7c3800d)** — Plan your church ministries
+- **[HappenHop](https://chatgpt.com/plugins/plugin_asdk_app_6af27a02fe708191903543dc55d12eb5)** — Find your next event
+- **[Happens.mk](https://chatgpt.com/plugins/plugin_asdk_app_6a7e36794ba88191b8b425b1b7156106)** — Live guide to Skopje - events
+- **[Happenstance](https://chatgpt.com/plugins/plugin_asdk_app_69aa229aaca8819193b7dec8750221c9)** — Search your network
+- **[Happy Birthday](https://chatgpt.com/plugins/plugin_asdk_app_6abf8a121fac8191827ed33ed88a9863)** — Birthday songs sung by name
+- **[Happy Bundle](https://chatgpt.com/plugins/plugin_asdk_app_6b05522d59fc819183c90e7cd75581ec)** — Set up bundles and offers
+- **[HappyCake](https://chatgpt.com/plugins/plugin_asdk_app_6a84a096e1108191aaec8ff7a5d4b38e)** — Order cakes and desserts
+- **[HappyFares](https://chatgpt.com/plugins/plugin_asdk_app_6a0af108ffd08191ad1543ad0945e10b)** — AI Flight Booking Made Easy
+- **[HappyFox AEO](https://chatgpt.com/plugins/plugin_asdk_app_6afe72ec1cbc8191a041f48d187309dc)** — How AI represents your brand
+- **[HappyScribe](https://chatgpt.com/plugins/plugin_asdk_app_694a8009f86481918b118a4a86bebc8c)** — Transcribe and search meetings
+- **[Hara Commander](https://chatgpt.com/plugins/plugin_asdk_app_6ada47195980819183d26c826574afa7)** — Comandos no seu computador
+- **[Harakah Arabic Motion](https://chatgpt.com/plugins/plugin_asdk_app_6ad90e79ab288191b84fd955c3b3f127)** — Fix Arabic in motion code
+- **[Haramain High Speed Railway](https://chatgpt.com/plugins/plugin_asdk_app_6afda80427688191927a17133ba524b3)** — Find & book Haramain trains
+- **[HarborRank](https://chatgpt.com/plugins/plugin_asdk_app_6ac8ca2f7924819194a7f81d93adda2f)** — SEO with live Google data
+- **[Harcourt Valuations](https://chatgpt.com/plugins/plugin_asdk_app_6adf9bf33f1c8191817c2a689b66dfd4)** — Published mining valuations
+- **[Hardal](https://chatgpt.com/plugins/plugin_asdk_app_6a9abb72bf0c8191b6bcb9b6cd97e0b8)** — Analyze your first-party data
+- **[Hardi](https://chatgpt.com/plugins/plugin_asdk_app_6aedb26bff4081918d1a55e192f7058a)** — Coaching & workout programming
+- **[Hardware API](https://chatgpt.com/plugins/plugin_asdk_app_6ac0014ab4348191a23a32d8f4587c80)** — Preview, quote and 3D print
+- **[Harem Altın](https://chatgpt.com/plugins/plugin_asdk_app_6ac7758362d88191a9ba7caa8a898337)** — Altın fiyatı ve çevirici
+- **[Harmar: AI Subtitles](https://chatgpt.com/plugins/plugin_asdk_app_6adb432011dc8191b7515990799a64fe)** — Subtitles for mixed languages
+- **[Harmonic](https://chatgpt.com/plugins/plugin_asdk_app_69764a97ab2081918a6cbc694d877410)** — Discover and research startups
+- **[Harmonic (new)](https://chatgpt.com/plugins/plugin_asdk_app_6ac1554df0888191a5721965473cc20a)** — Discover and research startups
+- **[Harmony Publishing Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ac8dcc2cfbc81918ef8d1179186d69a)** — Book publishing & print quotes
+- **[Harness](https://chatgpt.com/plugins/plugin_asdk_app_6aac044a3e4c819182c689d8be994de5)** — Autonomous software delivery
+- **[Harpor](https://chatgpt.com/plugins/plugin_asdk_app_6af49b452280819199b15739d8980872)** — Prospecting and drafts
+- **[harukibox](https://chatgpt.com/plugins/plugin_asdk_app_6ae2d4fba638819184a333966c234dae)** — Orders for Japan resellers
+- **[Harvest](https://chatgpt.com/plugins/plugin_asdk_app_6ad9ea61c1648191a22371cf6263e5c2)** — Track time and review invoices
+- **[HasData](https://chatgpt.com/plugins/plugin_asdk_app_6ac7858900fc81919c8aa4b677d8a058)** — Search and scrape web data
+- **[HashFir Checksum Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0807349eec8191a8bd1af28a1828a6)** — Calculate and compare hashes
+- **[Hashmedo Workflow Assessment](https://chatgpt.com/plugins/plugin_asdk_app_6af5d075ab988191b605644636ae60c9)** — Find workflow improvements
+- **[HataHub](https://chatgpt.com/plugins/plugin_asdk_app_6ad240e8581c8191bccaf936d85e8df1)** — Find properties in Ukraine
+- **[Hatchable](https://chatgpt.com/plugins/plugin_asdk_app_69e39e675b348191a4d52cf2bc580b79)** — Host apps and websites
+- **[HaulForza](https://chatgpt.com/plugins/plugin_asdk_app_6ae82d1f3c7881919e81487051c56d59)** — Trucking loads, drivers & pay
+- **[Haulistic](https://chatgpt.com/plugins/plugin_asdk_app_6aabd6ef0d8c819194d7b4648a8c56bb)** — Manage your online store
+- **[HaulMath](https://chatgpt.com/plugins/plugin_asdk_app_6abef3d8d754819198abe13630a9aa15)** — Compare grocery baskets
+- **[HaulNavi EU](https://chatgpt.com/plugins/plugin_asdk_app_6aa1bdcc3dc88191ab776ae829b19175)** — Calculate road-freight costs
+- **[Hausia](https://chatgpt.com/plugins/plugin_asdk_app_6a8ef5eaa00481918a6f53e554a4c438)** — Encuentra vivienda con Hausia
+- **[Hausmann Immobilien](https://chatgpt.com/plugins/plugin_asdk_app_6a3d0b46d7d48191989225c74d94b608)** — Properties in Hamburg
+- **[Have I Been Squatted](https://chatgpt.com/plugins/plugin_asdk_app_6ac7600721288191a699e00a9023ba6d)** — Catch attacker infrastructure
+- **[Havi: Slides & PPT Maker](https://chatgpt.com/plugins/plugin_asdk_app_69b9154609d481919f0ce339c6ac315d)** — AI presentations and PPT maker
+- **[HAVN AI Real Estate](https://chatgpt.com/plugins/plugin_asdk_app_6a46611fe1d88191af0dfb49267aa1e2)** — Top AI Powered Open House CRM
+- **[HawaiiGuide](https://chatgpt.com/plugins/plugin_asdk_app_6b07862733508191b0d9148481476ff4)** — Plan a trip to Hawaiʻi
+- **[Haystack](https://chatgpt.com/plugins/plugin_asdk_app_6a628ef614a48191a8dce581fb5b8acb)** — Search and create in Haystack
+- **[HCAPP](https://chatgpt.com/plugins/plugin_asdk_app_6aedeb8dfd20819187459e51e23f4e6d)** — Manage tasks and comments
+- **[HD Video Converter](https://chatgpt.com/plugins/plugin_asdk_app_6b0a3b852dfc8191a14d25433f276fd1)** — Convert clips to 1080p Full HD
+- **[HDR Merge](https://chatgpt.com/plugins/plugin_asdk_app_6ae9beda17688191b31ddf22141c609f)** — Merge registered sRGB brackets
+- **[HDR to SDR Video](https://chatgpt.com/plugins/plugin_asdk_app_6b124e78c5c081919c8f13c55eac2533)** — Convert HDR clips to Rec.709
+- **[Head Invaders](https://chatgpt.com/plugins/plugin_asdk_app_6aef830658f081918c0ffff79f618879)** — Arcade scores and camera help
+- **[Headout](https://chatgpt.com/plugins/plugin_asdk_app_69849432c7e88191b025ef564c8cb4bf)** — Discover travel experiences
+- **[Headway](https://chatgpt.com/plugins/plugin_asdk_app_6afe0f246e44819192bb5bcc2d91fc69)** — Passenger rail information
+- **[Health](https://chatgpt.com/plugins/plugin_connector_1p_e569f8b8dfd08191903c9bd2cd7da9ac)** — Explore your health data
+- **[Health Memory](https://chatgpt.com/plugins/plugin_asdk_app_69d3f4bb7ef88191acb066d848c527af)** — Manage your health memory
+- **[Healthcare Provider Explorer](https://chatgpt.com/plugins/plugin_asdk_app_6ac6ef8c86388191aaf9f3c28a9a8fc1)** — US provider counts and maps
+- **[HealthcareBase](https://chatgpt.com/plugins/plugin_asdk_app_6af87cf6159c81918344526f23f6c64f)** — NHS data with HealthcareBase
+- **[HealthCheckEmail](https://chatgpt.com/plugins/plugin_asdk_app_6ab825d1999c81918e29e60a0cec2290)** — Inspect email domain health
+- **[Healthier](https://chatgpt.com/plugins/plugin_asdk_app_69c320d803048191bc2682ea9ff3e5fa)** — Nutrition & everyday habits
+- **[HealthOUT](https://chatgpt.com/plugins/plugin_asdk_app_6b0023f17fc081918360aab3e0fd0476)** — Your workouts, food and sleep
+- **[HealthRX GLP-1 Meal Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac568e9a7008191af92a744725e45de)** — Protein, groceries & workouts
+- **[HealthX](https://chatgpt.com/plugins/plugin_asdk_app_6ad8f16323c88191a280c6e434fb2330)** — Your health, in perspective
+- **[Healthy Food Guide](https://chatgpt.com/plugins/plugin_asdk_app_6a91b00d22c88191b9087658d3469d3d)** — Find healthier packaged foods
+- **[Heapso](https://chatgpt.com/plugins/plugin_asdk_app_6ad2cb6df210819183c3a59bfe1329c2)** — Lesson plans for teachers
+- **[Hearlane CPJ](https://chatgpt.com/plugins/plugin_asdk_app_6b0aea49566c819187a0f05269774463)** — CPJ cases, tasks and reports
+- **[Heart Homes: Dubai Real Estate](https://chatgpt.com/plugins/plugin_asdk_app_6ae8848a16608191b26eec7fd6cc614c)** — Dubai property prices & rents
+- **[Heart of Yours](https://chatgpt.com/plugins/plugin_asdk_app_6ae5363ef8808191a88c35b48cc934b2)** — Workout log and training stats
+- **[Hearth](https://chatgpt.com/plugins/plugin_asdk_app_6adc9ddc48cc8191bdbebf5fbf001e36)** — Log meals, weight and workouts
+- **[Hearth Plan: Family Layout](https://chatgpt.com/plugins/plugin_asdk_app_6af048004ad48191a859bb7df9af90c1)** — Plan zones and circulation
+- **[Heatseeker](https://chatgpt.com/plugins/plugin_asdk_app_6a02a878ee9c81919b4f72eb498c3b94)** — Analyze ads and personas
+- **[Heatshot](https://chatgpt.com/plugins/plugin_asdk_app_6af97b44e24c81918bdd2004f9266473)** — See where people look first
+- **[Hebbia](https://chatgpt.com/plugins/plugin_asdk_app_6a1ddc1ed8c48191920c125a768988de)** — AI for financial rigor
+- **[Hedgr](https://chatgpt.com/plugins/plugin_asdk_app_6ab3c380d3e081918389d336512c914a)** — Read-only FX risk and treasury
+- **[Hedra](https://chatgpt.com/plugins/plugin_asdk_app_6abe9e4e3ebc8191bdc248a6532c3979)** — Create images, video and audio
+- **[Hedraios Scripture Context](https://chatgpt.com/plugins/plugin_asdk_app_6abd21458e308191a416871415e131ee)** — Study Scripture in context.
+- **[hedwigai](https://chatgpt.com/plugins/plugin_asdk_app_6aea195298708191b967f58e4257dc32)** — Memos, portfolios & models
+- **[Hedy AI](https://chatgpt.com/plugins/plugin_asdk_app_6af38a264d8081918e15003ce5868eb9)** — Your meetings, in ChatGPT
+- **[Heepsy Influencer Search](https://chatgpt.com/plugins/plugin_asdk_app_6952b88e296c81918d9b956c88ae19d2)** — Search influencers instantly
+- **[Heffl](https://chatgpt.com/plugins/plugin_asdk_app_6ac48b25a4a08191b185564c1c949923)** — Manage your CRM and operations
+- **[Heia](https://chatgpt.com/plugins/plugin_asdk_app_6b00961c8a0c8191b42f80fff6ba8274)** — Goals, activity and reminders
+- **[HEIC to WebP](https://chatgpt.com/plugins/plugin_asdk_app_6b128df0c43c819193796103bf96c13d)** — Convert photos to WebP
+- **[Heimster](https://chatgpt.com/plugins/plugin_asdk_app_6acb419d2a748191b133d58c5dcdaf0a)** — Find a home in Switzerland
+- **[Heimster Pro](https://chatgpt.com/plugins/plugin_asdk_app_6acbc4b9bba48191938fd1da5d7c4631)** — Workspace for estate agents
+- **[heistclips (GTA 6 clipping)](https://chatgpt.com/plugins/plugin_asdk_app_6afba27819348191bfed030276cf83be)** — Clip moments and campaign pay
+- **[Hejmo](https://chatgpt.com/plugins/plugin_asdk_app_6adc0ccbe3648191bdbfecfb1f37e555)** — RSVPs for family events
+- **[Hekana](https://chatgpt.com/plugins/plugin_asdk_app_6abc2605862481918047f3b10f2bcb9c)** — Shop Egyptian online stores
+- **[Helen](https://chatgpt.com/plugins/plugin_asdk_app_6ab131895bec81919f3f45c0bfd8d694)** — Helen request analytics
+- **[Helena - AI Marketing Agent](https://chatgpt.com/plugins/plugin_asdk_app_6ac1aa8656808191989e7e131dc71519)** — Ads, SEO, social, email, video
+- **[Helena for Google Ads](https://chatgpt.com/plugins/plugin_asdk_app_6aca794a34ec81919a0e4fd9603d99da)** — Analyze and manage campaigns
+- **[Helena for Google Business](https://chatgpt.com/plugins/plugin_asdk_app_6aca797f1edc8191b13d9ebaa967cc84)** — Manage your business profile
+- **[Helena for Instagram](https://chatgpt.com/plugins/plugin_asdk_app_6aca7856af44819196d28e7ca5f9156a)** — Plan posts and review insights
+- **[Helena for LinkedIn](https://chatgpt.com/plugins/plugin_asdk_app_6aca79126bf48191bc2fc298792e06f0)** — Plan and review LinkedIn posts
+- **[Helena for LinkedIn Ads](https://chatgpt.com/plugins/plugin_asdk_app_6aca79d1808c8191bca58828ad07091a)** — Manage LinkedIn ad campaigns
+- **[Helena for Mailchimp](https://chatgpt.com/plugins/plugin_asdk_app_6aca79c5a2c08191a73855235e4b4d69)** — Prepare email and automations
+- **[Helena for Meta Ads](https://chatgpt.com/plugins/plugin_asdk_app_6aca79507ba081919c3f123b02f40165)** — Analyze and manage campaigns
+- **[Helena for Pinterest](https://chatgpt.com/plugins/plugin_asdk_app_6aca798611ec81918f5fa4642c1c2427)** — Plan pins and review insights
+- **[Helena for Threads](https://chatgpt.com/plugins/plugin_asdk_app_6aca79d883708191b5f5ea702c0a0188)** — Plan posts and review insights
+- **[Helena for TikTok Ads](https://chatgpt.com/plugins/plugin_asdk_app_6aca798b99e08191a3213bbc3a864da9)** — Plan and review ad campaigns
+- **[Helena for WordPress](https://chatgpt.com/plugins/plugin_asdk_app_6aca79ba6674819197af343da07029fc)** — Draft and manage site content
+- **[Helena for YouTube](https://chatgpt.com/plugins/plugin_asdk_app_6aca79640f4c819185a67fdaff68f6cf)** — Plan videos, review analytics
+- **[Helical](https://chatgpt.com/plugins/plugin_asdk_app_6abe37bd8c6c8191afaf84a1b31585b4)** — Bio foundation models
+- **[Heliciel Propeller Design](https://chatgpt.com/plugins/plugin_asdk_app_6ac629fc6fa08191853aa498a4e77748)** — Design propellers and turbines
+- **[Helio Dragon](https://chatgpt.com/plugins/plugin_asdk_app_6b097aa631008191afd06ee91278a7a0)** — Assess and enhance G-code
+- **[Helio Slicing](https://chatgpt.com/plugins/plugin_asdk_app_6b085ce589088191aee57fb2bd41b1f1)** — Prepare and manage 3D prints
+- **[Helios](https://chatgpt.com/plugins/plugin_asdk_app_6acad65429548191b8b5ff5556d8cb47)** — Workouts, meals, and progress
+- **[Helious](https://chatgpt.com/plugins/plugin_asdk_app_6adfd6d8e6288191b37c46c229f664f4)** — Live US market data for AI
+- **[Helium - Student Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ae4dccb0c448191b8595b419f2597ee)** — Import syllabi, plan your week
+- **[Helium 10](https://chatgpt.com/plugins/plugin_asdk_app_69b9f38bfa248191877ad584f5608b92)** — Access your Helium 10 data
+- **[Helix Content Studio](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ffcb37a88191b85db4318d40edb5)** — Draft and review B2B content
+- **[Helix GTM Alpha](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ffd673448191a031a3f2157846cc)** — Review GTM priorities
+- **[Helix GTM Planning](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ff9b14e88191af87f46ab0b5f6b4)** — Plan launches and buyer work
+- **[Helix ICP Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6ae101629eb08191b905799423725d70)** — Define and score target buyers
+- **[Helix Positioning](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ffb607a88191a65779b6ba962cb7)** — Clarify positioning and value
+- **[Helix Sales Enablement](https://chatgpt.com/plugins/plugin_asdk_app_6ae09b7a8e1c81919e201e1ae39b86f2)** — Plan deals and sales assets
+- **[Hello Audio](https://chatgpt.com/plugins/plugin_asdk_app_6adcf307f46881918928a92c229689fd)** — Analyze your podcast data
+- **[Hello Hosty](https://chatgpt.com/plugins/plugin_asdk_app_6ad49f1fc4988191af6ea368c0e867b5)** — Your properties and bookings
+- **[Hello Human](https://chatgpt.com/plugins/plugin_asdk_app_6aeef1c4685081919006963fafc45725)** — Save the words worth learning
+- **[HelloGem](https://chatgpt.com/plugins/plugin_asdk_app_6acdb7a4a57c8191bb3370a0db5923c7)** — Ingredients explained, sourced
+- **[HelloSafe Travel Insurance](https://chatgpt.com/plugins/plugin_asdk_app_69f076da6cb881918619a90d11852785)** — Compare travel insurance
+- **[Hellowork](https://chatgpt.com/plugins/plugin_asdk_app_6a01ab92a89881919b46e570b5fa48ac)** — Recherche d'offres d'emploi
+- **[Helmbeam](https://chatgpt.com/plugins/plugin_asdk_app_6addb5f1fd4881919ce633552b1856df)** — Company research with evidence
+- **[Help Me Find Jobs](https://chatgpt.com/plugins/plugin_asdk_app_6aff34e1b90081919ed219bd6a519a42)** — Search and track jobs
+- **[HelpCenter.io](https://chatgpt.com/plugins/plugin_asdk_app_6abe256d6aac8191a84ff009c457bc44)** — Build and manage a help center
+- **[HelpDocs](https://chatgpt.com/plugins/plugin_asdk_app_6ae4cb743a448191b7b7353f56e75efc)** — Manage your knowledge base
+- **[HelpDol](https://chatgpt.com/plugins/plugin_asdk_app_6a2b0a7c83208191ac471f0abf642f0e)** — Track your business finances
+- **[Helpmonks](https://chatgpt.com/plugins/plugin_asdk_app_6acc3eb80514819199dadfb3ea098ce1)** — Manage shared email inboxes
+- **[HelpRange](https://chatgpt.com/plugins/plugin_asdk_app_6afc6f825da48191a36d911b4cdfd9c5)** — Track who reads your documents
+- **[HelpTester](https://chatgpt.com/plugins/plugin_asdk_app_6abfd3655ea881918489f0bb660d12bc)** — Hardware & developer tests
+- **[HelpWell](https://chatgpt.com/plugins/plugin_asdk_app_6ad61eed7ce08191964f2c339b2bf068)** — Run your help desk from chat
+- **[HelpYouSponsor](https://chatgpt.com/plugins/plugin_asdk_app_6a157e10a9a48191be370607e8a94987)** — Search HYS records
+- **[Helvetica Idea Test](https://chatgpt.com/plugins/plugin_asdk_app_6ade00f64e188191a7e21056f145bdf6)** — Test a business idea
+- **[Hemelion](https://chatgpt.com/plugins/plugin_asdk_app_6a6085d57098819184dcf8e2ba5cf40d)** — Map decisions and patterns
+- **[HemmaBo](https://chatgpt.com/plugins/plugin_asdk_app_69fccc58e3088191a22cffe6fd5ad075)** — Verified stay offers
+- **[Hemmingway](https://chatgpt.com/plugins/plugin_asdk_app_6af353e7f6ec8191a95d3f4d92aff98b)** — Improve your writing
+- **[Hemory](https://chatgpt.com/plugins/plugin_asdk_app_6aabbcb82a7c8191804e0a0eaa3f6176)** — Search your real memory
+- **[Hench](https://chatgpt.com/plugins/plugin_asdk_app_6b05b254fb38819196762fe88265fe22)** — Routines that open in Hench
+- **[Henneth](https://chatgpt.com/plugins/plugin_asdk_app_6ac5e86356b08191a8b94e0a3af1f53c)** — Your brand’s LLM layer
+- **[HenryKnows](https://chatgpt.com/plugins/plugin_asdk_app_6ac98401548c819194f9f96bce8bf492)** — F-1 and J-1 rules with sources
+- **[HepaPal](https://chatgpt.com/plugins/plugin_asdk_app_6a477049f9d881918e287f264a10c175)** — Track drinking gently
+- **[hepsiemlak](https://chatgpt.com/plugins/plugin_asdk_app_6981e59048848191be52e8fa2c36ca60)** — Find Your Home with Ease
+- **[Heptabase](https://chatgpt.com/plugins/plugin_asdk_app_6a8df1b568f08191af42b4e26e012044)** — Search and update your notes
+- **[Herculean](https://chatgpt.com/plugins/plugin_asdk_app_6ab23d44d0b08191ba1717c66a913474)** — Personal planning & execution
+- **[Hercules](https://chatgpt.com/plugins/plugin_asdk_app_6a10e1e330788191b7a6af850f2cc827)** — Build apps and websites
+- **[Here Comes The Guide](https://chatgpt.com/plugins/plugin_asdk_app_69bdb40ef5688191ab84b669476f3572)** — Find your dream wedding venue
+- **[HERE Location Reasoning](https://chatgpt.com/plugins/plugin_asdk_app_6b06fd9093488191b109f03143b64d35)** — HERE location intelligence
+- **[Hermes IA](https://chatgpt.com/plugins/plugin_asdk_app_6abc05730d2c8191b37efeccfb524c2a)** — Respostas de venda no WhatsApp
+- **[Hermoso: AI Marketing Agent](https://chatgpt.com/plugins/plugin_asdk_app_6abde87d08048191b2ee7cda76721749)** — AI ads, posts and campaigns
+- **[Hermoso: Creator Campaigns](https://chatgpt.com/plugins/plugin_asdk_app_6affb6dffac48191a1a3219f64785726)** — UGC and creator campaigns
+- **[Hermoso: Social Media Manager](https://chatgpt.com/plugins/plugin_asdk_app_6aee41bde0788191a780b26d39df18af)** — Social media scheduler, inbox
+- **[Hero by Vivun](https://chatgpt.com/plugins/plugin_asdk_app_6a58cedb3f008191afee175c2a2e7937)** — Search calls, notes, and deals
+- **[Hero of You](https://chatgpt.com/plugins/plugin_asdk_app_6af9ba96fad881919ad725d3c0edadbf)** — Find a personalized kids book
+- **[Heroes of AI League (HAIL)](https://chatgpt.com/plugins/plugin_asdk_app_6ac20c1eae908191b000b4210057af37)** — Assess a team's AI Fluency
+- **[Heta Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ad8633bb8cc8191b04155d82e587f59)** — Build and check Heta models
+- **[Hevy](https://chatgpt.com/plugins/plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d)** — Gym workout plans and insights
+- **[Hex](https://chatgpt.com/plugins/plugin_connector_690a9430a270819196671dcb4c95898e)** — Ask questions, run analyses
+- **[Hex Terrain Tiles](https://chatgpt.com/plugins/plugin_asdk_app_6b0e9dc5f0a081919b2ccd2d90c27575)** — Cut terrain into hex tiles
+- **[HEY](https://chatgpt.com/plugins/plugin_asdk_app_6b06af696c708191b1255e33dbaff7e6)** — Email, the way it should be
+- **[Hey Bill](https://chatgpt.com/plugins/plugin_asdk_app_6af5eed5ebec819189f23d8af7995e13)** — Log expenses to your device
+- **[Hey Book](https://chatgpt.com/plugins/plugin_asdk_app_6ad08342b1f88191b4ce929cc7b1b012)** — Book local appointments
+- **[HeyAmos](https://chatgpt.com/plugins/plugin_asdk_app_6aec9c6f58cc8191a8511dcc075e620e)** — Track your brand in AI answers
+- **[HeyBonds Practice Room](https://chatgpt.com/plugins/plugin_asdk_app_6ac2c210c45c8191854a0843b01914db)** — Rehearse it before you say it
+- **[HeyCAi Clinic Skills](https://chatgpt.com/plugins/plugin_asdk_app_6afb2b7cbcd081918e21b617504938c0)** — Front desk and website audits
+- **[HeyGen Video, Voice & Avatar](https://chatgpt.com/plugins/plugin_asdk_app_69418aad55e08191aa5e437b649ca2e4)** — Create videos, voice & avatars
+- **[HeyLevo](https://chatgpt.com/plugins/plugin_asdk_app_6af6f8e5165c8191b1c896a04d7004d4)** — Edit your HeyLevo websites
+- **[HeyMark](https://chatgpt.com/plugins/plugin_asdk_app_6ac921dcafd48191937882a5ff9e4cf9)** — Plan, schedule and reply
+- **[HeyNakama](https://chatgpt.com/plugins/plugin_asdk_app_6ad345648f348191acbdfd1af3d467d7)** — Do what the bot says.
+- **[Heyoo](https://chatgpt.com/plugins/plugin_asdk_app_6af6cb6c92bc819189372b3f5a57668f)** — LinkedIn posts in your voice
+- **[Heyou](https://chatgpt.com/plugins/plugin_asdk_app_6acb61317b6c8191acafdb19fed105ea)** — Warm intros to target accounts
+- **[HeyRik](https://chatgpt.com/plugins/plugin_asdk_app_6ae847e07ebc81919724667e7af64299)** — AI voice agents and calls
+- **[HeyTurbine](https://chatgpt.com/plugins/plugin_asdk_app_6abe4626af6c8191a239eb8c41bbfe48)** — Make and post brand content
+- **[HeyYumi 한국 식당·카페 검색·예약](https://chatgpt.com/plugins/plugin_asdk_app_6a9068c5f5a88191a863b3ba6816a12b)** — Find & book Korean restaurants
+- **[Heyzine Flipbooks](https://chatgpt.com/plugins/plugin_asdk_app_6a994cc6cb54819188bb2204632c7f89)** — Publish interactive flipbooks
+- **[Heza](https://chatgpt.com/plugins/plugin_asdk_app_6af8750ce7c88191a81ea80024628525)** — Your fitness coach in ChatGPT
+- **[Hfield](https://chatgpt.com/plugins/plugin_asdk_app_6ace65d73560819197aaebb520a5d344)** — Post loads and manage trucks
+- **[HFS Research](https://chatgpt.com/plugins/plugin_asdk_app_6aa1543a3d908191acc3e62f9bf4e057)** — Search HFS Research Website
+- **[HG Insights - RGI](https://chatgpt.com/plugins/plugin_asdk_app_694638aebbec8191a888262fa0ea8561)** — Prospect intelligence for sale
+- **[Hi.Events](https://chatgpt.com/plugins/plugin_asdk_app_6afb70938c2c819186d9b7014be2ddba)** — Create and run events in chat
+- **[Hibira](https://chatgpt.com/plugins/plugin_asdk_app_6af301f5f7c08191b8b2f2581e9bb44d)** — Realtime channels and push
+- **[Hidden Mauritius](https://chatgpt.com/plugins/plugin_asdk_app_6ae5b0883a2081918e1f0bf00600d69a)** — Authentic local Mauritius
+- **[Hidden Patterns](https://chatgpt.com/plugins/plugin_asdk_app_6a8e16b26c508191ab5049a719d5ecfa)** — Understand recurring patterns
+- **[HideMail](https://chatgpt.com/plugins/plugin_asdk_app_6ad26293fa9881918789ce35476e0e55)** — Private email aliases
+- **[HiDesc](https://chatgpt.com/plugins/plugin_asdk_app_6ac0b5c4355c8191b3eacbb23b8b155a)** — Manage your HiDesc workspace
+- **[Higgsfield](https://chatgpt.com/plugins/plugin_asdk_app_6a3293e129088191abf0875820e839da)** — Every image and video model
+- **[HighLevel](https://chatgpt.com/plugins/plugin_asdk_app_6ad9f85520ec8191b0d2d35c2bca36bf)** — Manage CRM data and workflows
+- **[HighQ](https://chatgpt.com/plugins/plugin_asdk_app_6aa95c3626508191a8a262e31f60aa7e)** — Search your matter data
+- **[Highspot](https://chatgpt.com/plugins/plugin_asdk_app_69f0ffe2c6008191aaf507e1d354b284)** — Sales content workflows
+- **[HiHello](https://chatgpt.com/plugins/plugin_asdk_app_6ad68ec682288191a4becd0543903fd5)** — Business cards and insights
+- **[HIHIHI](https://chatgpt.com/plugins/plugin_asdk_app_6adf1526b0dc8191b389c78f1aeb3856)** — Games, mini-apps and friends
+- **[Hiignite](https://chatgpt.com/plugins/plugin_asdk_app_6ac099bc93dc8191b867047875908386)** — Client programs for coaches
+- **[Hikoo](https://chatgpt.com/plugins/plugin_asdk_app_6aea662d32288191b0ce10b64eaea21c)** — AI search visibility insights
+- **[Hiku](https://chatgpt.com/plugins/plugin_asdk_app_6ac784905700819182339334cdd30ae1)** — Daily number puzzle
+- **[Hilbert Cell Order](https://chatgpt.com/plugins/plugin_asdk_app_6af8e7404c488191a8e5cb19679eb9b7)** — Hilbert Cell Order
+- **[Hill Monitor](https://chatgpt.com/plugins/plugin_asdk_app_6ab419e8f6e88191a8f2fb6879c33c97)** — Search Parliament and alerts
+- **[Hilton Hotel Search](https://chatgpt.com/plugins/plugin_asdk_app_69efa581fa3481919d8813a90e91c03e)** — Find Hilton hotels
+- **[Himalayas](https://chatgpt.com/plugins/plugin_asdk_app_6ad8450726508191aad8049fac7b6b3a)** — Remote jobs and hiring
+- **[HiNoter](https://chatgpt.com/plugins/plugin_asdk_app_6ae2d8d013bc8191b4eb11a353070c61)** — Summaries, transcripts & tasks
+- **[Hipa.ai Clinical Trials](https://chatgpt.com/plugins/plugin_asdk_app_6adbec6b9154819199eddc269146d52f)** — Find recruiting US trials
+- **[HIPAAtizer](https://chatgpt.com/plugins/plugin_asdk_app_6afaf6f7e868819183284d9f422b039c)** — HIPAA forms for practices
+- **[Hirable](https://chatgpt.com/plugins/plugin_asdk_app_6abe914e7f1c8191ac4ac4f441987f7e)** — Build tailored career docs
+- **[Hire Overseas](https://chatgpt.com/plugins/plugin_asdk_app_6af3cbc549c88191b20b7262a07ad3fd)** — Find and hire overseas talent
+- **[Hirefeed Opportunities](https://chatgpt.com/plugins/plugin_asdk_app_6ac50df8471c81919e8246e93a907919)** — Search Hirefeed opportunities
+- **[Hireinator](https://chatgpt.com/plugins/plugin_asdk_app_6ab7e0db6ac08191a4053dea779f728f)** — Technical hiring from chat
+- **[HireOtto Performance Ads](https://chatgpt.com/plugins/plugin_asdk_app_6a969ba95e5c8191a592a86dacc36176)** — Analyze & Manage Google Ads
+- **[HireSeeker](https://chatgpt.com/plugins/plugin_asdk_app_6abc41634b848191b9daef1e9062da22)** — Вакансии для русскоязычных
+- **[HireTalent.lat](https://chatgpt.com/plugins/plugin_asdk_app_6ac3fc6cd0ac8191a87f1b1e79f2e181)** — Hire remote talent in LATAM
+- **[Hirevire](https://chatgpt.com/plugins/plugin_asdk_app_6abca05a5c588191b4a1582848518db1)** — Manage jobs and candidates
+- **[HiRey](https://chatgpt.com/plugins/plugin_asdk_app_6b06713adcf08191bd8649cde6538db4)** — Find people by their work
+- **[HiringCafe Job Search](https://chatgpt.com/plugins/plugin_asdk_app_6ac73310d6c88191b5fbc5c11a46ded8)** — Find jobs with precise filters
+- **[Hirly](https://chatgpt.com/plugins/plugin_asdk_app_6abeb494e1e48191b127f62751739492)** — Job matches and applications
+- **[HisabWala Receipts](https://chatgpt.com/plugins/plugin_asdk_app_6aca44c04a8881918c1a52603767e71e)** — Check totals and make receipts
+- **[Historial de Vehiculos España](https://chatgpt.com/plugins/plugin_asdk_app_6a326efb9af88191b61ad98de64cb855)** — Datos coche por matrícula
+- **[Historic Fire Insurance Maps](https://chatgpt.com/plugins/plugin_asdk_app_6b1074bab2b88191bfd6ae3c65cf102e)** — Find digitized Sanborn maps
+- **[Historical Earthquake Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b085f97e9e88191b6c4af9fc4b92e15)** — Find recorded earthquakes
+- **[HiTCF](https://chatgpt.com/plugins/plugin_asdk_app_6a8b745aaf808191a6fcee7f38e1df73)** — TCF Canada speaking practice
+- **[HiThere - Site & Resume](https://chatgpt.com/plugins/plugin_asdk_app_6afa0a420f188191979447a30f256925)** — Resume builder & link in bio
+- **[HitJam Piano](https://chatgpt.com/plugins/plugin_asdk_app_6ac06dc5518881918c782b83a66e5124)** — Play chords, scales and songs
+- **[Hitmap](https://chatgpt.com/plugins/plugin_asdk_app_6af653698d2881918dd34e1c35ba0ac6)** — Plan trips and saved places
+- **[HitWit](https://chatgpt.com/plugins/plugin_asdk_app_6afc438c4bd88191b2053c209e3e02e6)** — Sales enablement, sourced
+- **[HiVAM Transport](https://chatgpt.com/plugins/plugin_asdk_app_6af1f9b1c61c819193892895cfcdedb9)** — Quotes, bilty drafts & reports
+- **[Hive](https://chatgpt.com/plugins/plugin_asdk_app_6a873f48a4b8819195d7c53209f0ddf3)** — Project management and tasks
+- **[Hive Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6ace3390840c8191ae45d1362c525f2f)** — Hive video event analytics
+- **[Hive Axyl](https://chatgpt.com/plugins/plugin_asdk_app_6abf2061a1248191a70d61197a20542a)** — Build and operate games
+- **[Hiveflow](https://chatgpt.com/plugins/plugin_asdk_app_6a8538f00e288191add9b485c8b4256b)** — Run your AI workflows
+- **[Hiver in Gmail](https://chatgpt.com/plugins/plugin_asdk_app_6a870f742ce88191b7bbc09f0d84b62f)** — Triage email, draft replies
+- **[HiveRef](https://chatgpt.com/plugins/plugin_asdk_app_6af112ba18848191abc4cec6a2270669)** — Reference checks for hiring
+- **[hiy](https://chatgpt.com/plugins/plugin_asdk_app_6af7051f7f108191b25040c0c7c31244)** — Manage your hiy agents
+- **[HL Business Advisor](https://chatgpt.com/plugins/plugin_asdk_app_6ad6461667ac81919bd7f0d4a4d538e1)** — Research hub for entrepreneurs
+- **[HMS Flow](https://chatgpt.com/plugins/plugin_asdk_app_6accdac0b69481919ef8186b4aefb3bb)** — Hotel management assistant
+- **[HMY Yacht Sales](https://chatgpt.com/plugins/plugin_asdk_app_6ac4fdd224d48191b3c68c171a2cd7ff)** — Research yachts for sale
+- **[Hoaster](https://chatgpt.com/plugins/plugin_asdk_app_6a4004d3e7508191917a2d64e116f3da)** — Publish web content to a URL
+- **[Hobbes](https://chatgpt.com/plugins/plugin_asdk_app_6ac494f1915481918df7525c6778caad)** — Manage your product agents
+- **[Hockey- Scores+Standings+Stats](https://chatgpt.com/plugins/plugin_asdk_app_6a5e7246954c81918bd8285fd79143d9)** — Games/Box/Players/Ice App
+- **[HockeyStack](https://chatgpt.com/plugins/plugin_asdk_app_6b0371f0a8a88191ac7290de9712b6cb)** — B2B revenue attribution
+- **[HogentX Booking](https://chatgpt.com/plugins/plugin_asdk_app_6b0fc8c535c0819192e113ed74c6b0db)** — Find available hotel rooms
+- **[Hogmatix](https://chatgpt.com/plugins/plugin_asdk_app_6ac2aaa7dcbc81918086cac62435c144)** — Social media scheduling
+- **[HOJA](https://chatgpt.com/plugins/plugin_asdk_app_6a914320f5f08191b58deb3779827a49)** — Run your HOJA workspace
+- **[Hoje em Viana](https://chatgpt.com/plugins/plugin_asdk_app_6ae46f44768c8191b5ef10398ab3385a)** — Find events in Viana
+- **[Hola Familia](https://chatgpt.com/plugins/plugin_asdk_app_6aecd52b87d08191a38e3aa59b158dc7)** — Spanish for beginners
+- **[HoldsUp](https://chatgpt.com/plugins/plugin_asdk_app_6ab6a0a4ce3c819190fbf61fff8b496b)** — Podcast claims vs the research
+- **[Holi Card Maker](https://chatgpt.com/plugins/plugin_asdk_app_6af63528ef208191959595711589eb27)** — Holi cards with your text
+- **[Holi Greeting Images](https://chatgpt.com/plugins/plugin_asdk_app_6af6353a04c481918e3b8b345c93af50)** — Happy Holi images
+- **[Holi Photoshoot](https://chatgpt.com/plugins/plugin_asdk_app_6af6354925f48191b6fb01c4f9657a27)** — Holi photos of you
+- **[Holicay](https://chatgpt.com/plugins/plugin_asdk_app_6ac7ca1f88c08191896428cd43358972)** — Plan Holicay trips with Chat
+- **[Holiday Autos](https://chatgpt.com/plugins/plugin_asdk_app_6a8474a1a9cc81919089dc73c11aab7f)** — Save & explore with car hire
+- **[HollyHR](https://chatgpt.com/plugins/plugin_asdk_app_6af71cfaecb881919c6a4f38d092b79a)** — HR records and time off
+- **[Hollyhush Secret Santa](https://chatgpt.com/plugins/plugin_asdk_app_6ae804426c64819187e4c2da68bc19d5)** — Set up a Secret Santa in chat
+- **[Hologrow](https://chatgpt.com/plugins/plugin_asdk_app_6a609838d5b88191a9635338698602d7)** — Analyze your e-commerce data
+- **[HolyCRM](https://chatgpt.com/plugins/plugin_asdk_app_6ada425764588191a00436499c487868)** — Your church, in your chat
+- **[Homair](https://chatgpt.com/plugins/plugin_asdk_app_6af7249f69048191b2ae4cd343b373e8)** — Campsite holidays in Europe
+- **[Home](https://chatgpt.com/plugins/plugin_asdk_app_6ad2055ac8288191b8cd4cfa5b57f1db)** — UK homes for sale and to rent
+- **[HOME AI Node](https://chatgpt.com/plugins/plugin_asdk_app_6a7aeed8884c8191b86ac870cc0aff7f)** — Node health and task status
+- **[Home Gym Handbook Deal Finder](https://chatgpt.com/plugins/plugin_asdk_app_6aff13739e408191a1cb04a38cb5ccb4)** — Find UK gym equipment offers
+- **[Home Holding](https://chatgpt.com/plugins/plugin_asdk_app_6ace890eb52081919e632f97d583f752)** — Cabinetry quotes & invoices
+- **[HomeBase Services](https://chatgpt.com/plugins/plugin_asdk_app_6ac6b101a9e481919dba406bcd3b9ad8)** — New-hire apartment relocation
+- **[HomeCalc Canada](https://chatgpt.com/plugins/plugin_asdk_app_6aee1631f0748191ab4a080093d2c032)** — 34 Canadian home calculators
+- **[Homechecker](https://chatgpt.com/plugins/plugin_asdk_app_6ae7cc8306908191b9837649197e9be4)** — Australian homebuyer guidance
+- **[Homedata](https://chatgpt.com/plugins/plugin_asdk_app_6abf5e4f794c8191bf826e4402f39775)** — UK property and area data
+- **[HomeDeco](https://chatgpt.com/plugins/plugin_asdk_app_6b084048efa48191b3866ad768f3ae98)** — Vind producten uit je foto
+- **[Homejourney](https://chatgpt.com/plugins/plugin_asdk_app_6ad39d40a46881918f1ae69ee5c3b743)** — Singapore homes and services
+- **[Homele](https://chatgpt.com/plugins/plugin_asdk_app_6a7ec981a5708191af9a9404ea9e1adb)** — Rent or buy property in Iraq
+- **[HomeLoad](https://chatgpt.com/plugins/plugin_asdk_app_6aebc7ff85a48191a3ed4d93681a6225)** — Size home AC, generator, panel
+- **[Homemove](https://chatgpt.com/plugins/plugin_asdk_app_6ad2798619ac8191829dce4eedab7af5)** — Your UK home move, priced
+- **[Homeowner Pack](https://chatgpt.com/plugins/plugin_asdk_app_6b0ed52d192c8191addb2fc2bb417cde)** — Check a trader before hiring
+- **[Homepedia Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6ae8fb1062788191a689d504cf732ddf)** — Australian tax and rate tools
+- **[HomePins](https://chatgpt.com/plugins/plugin_asdk_app_6a8344d3677081919f12c9b8bd82f11d)** — Search Bangalore apartments
+- **[HomeRunner](https://chatgpt.com/plugins/plugin_asdk_app_6afe19ec85a48191851c5ec14fcb17de)** — Your rental bookings in chat
+- **[Homesage.ai](https://chatgpt.com/plugins/plugin_asdk_app_6a63863d58c081918f626f59a683791e)** — Find and analyze US properties
+- **[HomesNI Property Search](https://chatgpt.com/plugins/plugin_asdk_app_69f327c9ca948191bedc42cab94fedeb)** — Find HomesNI property listings
+- **[HomeToGo - Vacation Rentals](https://chatgpt.com/plugins/plugin_asdk_app_6abcd1b1ff0c81919e05f2b3f994f102)** — Find rentals for your trip
+- **[Hometrace](https://chatgpt.com/plugins/plugin_asdk_app_6ae265826f4881918e9203a154d523d5)** — Manage home inspections
+- **[Homey](https://chatgpt.com/plugins/plugin_asdk_app_6946bbc90ca4819188f817f992348b98)** — A better smart home.
+- **[Homie](https://chatgpt.com/plugins/plugin_asdk_app_6ad203ce48848191a7586afcc49f0ceb)** — Find warm introductions
+- **[HonestCRM](https://chatgpt.com/plugins/plugin_asdk_app_6afeb2a27e0881919d88b1cfb445e75a)** — CRM for contacts and deals
+- **[HonestDog](https://chatgpt.com/plugins/plugin_asdk_app_6abeca8a331481919fe8263f6a3ed3da)** — Vetted dog breeders & adoption
+- **[HoneyBook](https://chatgpt.com/plugins/plugin_asdk_app_6a7c329c161c8191a8df623446a34000)** — Book clients, get paid
+- **[Honeycomb](https://chatgpt.com/plugins/plugin_asdk_app_6a51b29fa2d48191b215ff28f9a64fb4)** — Analyze observability data
+- **[Honeycomb (EU)](https://chatgpt.com/plugins/plugin_asdk_app_6aa311aad644819191f07573f21b77ca)** — Analyze observability data
+- **[Honeydew Cook](https://chatgpt.com/plugins/plugin_asdk_app_6ada0d41648481919b6eabe776b899d0)** — Cook from your saved recipes
+- **[Hong Kong MTR Train Times](https://chatgpt.com/plugins/plugin_asdk_app_6b11ce83133c81919aba2f85fa7eea28)** — Find next MTR train times
+- **[HonkIO](https://chatgpt.com/plugins/plugin_asdk_app_6afcd7ad53dc8191b1cc8f0800fc5cb6)** — Canadian SMS and email
+- **[Honkpost](https://chatgpt.com/plugins/plugin_asdk_app_6ae965cffd008191b1ab6bbf56c3697f)** — Schedule and post to socials
+- **[Hookest - Viral Hooks](https://chatgpt.com/plugins/plugin_asdk_app_6ac639f27b288191933c6cb3bb17f97a)** — Find Viral Hooks & Ideas
+- **[HookRadar](https://chatgpt.com/plugins/plugin_asdk_app_6a393d3efbc48191a1b0917410063361)** — Creative intelligence
+- **[HookSounds](https://chatgpt.com/plugins/plugin_asdk_app_6ae4a1c38f3c81918f9e8b873ac803d0)** — Music and sound effects
+- **[Hooky – Live Chat & AI Agent](https://chatgpt.com/plugins/plugin_asdk_app_6aee28e4a29081918b5706f56730e089)** — Live chat & AI agent for sites
+- **[HoopDesk](https://chatgpt.com/plugins/plugin_asdk_app_6b11b5d963c881919d297b550ddf6659)** — Basketball practice planning
+- **[Hoosha](https://chatgpt.com/plugins/plugin_asdk_app_6af44ba00a748191bff01c722d7f2ea4)** — Create images, video and audio
+- **[Hoot Lens](https://chatgpt.com/plugins/plugin_asdk_app_6aceb9caff788191831e1043fccd9a17)** — Find snags in website visits
+- **[Hootel](https://chatgpt.com/plugins/plugin_asdk_app_6ac4c735d98c8191b9068c255393ddeb)** — Find Hootel partner properties
+- **[HopeGoo](https://chatgpt.com/plugins/plugin_asdk_app_6a8be6fcc3c88191af080d3ce33e862d)** — Find hotels with HopeGoo
+- **[hoper](https://chatgpt.com/plugins/plugin_asdk_app_6accb8c44d388191bb1673dc3259f87a)** — Helicopter routes and booking
+- **[Hoplix Print on Demand](https://chatgpt.com/plugins/plugin_asdk_app_6ae382a60cc481919c5be7ad7a25ff7f)** — Print-on-demand orders
+- **[hoppa](https://chatgpt.com/plugins/plugin_asdk_app_69f0bbcd7fe08191a8d6b83d9c752003)** — Book airport transfers & taxis
+- **[Hopper](https://chatgpt.com/plugins/plugin_asdk_app_6abf2f857c3c8191817ac3af7ff6e68a)** — The latest open-source models
+- **[Hoppier](https://chatgpt.com/plugins/plugin_asdk_app_6ac57176a4c48191a2697ff2473b6a0e)** — Run workplace reward programs
+- **[HopToDesk](https://chatgpt.com/plugins/plugin_asdk_app_6abd31acfe308191963658fecc836537)** — Fix the computers you manage
+- **[Horex AI](https://chatgpt.com/plugins/plugin_asdk_app_6acf1b94b4408191afd216e5ddac1b51)** — Restaurant operations copilot
+- **[Horizon](https://chatgpt.com/plugins/plugin_asdk_app_6ac3bfbbc984819197dad5462aa43b4b)** — Ask about your organization
+- **[Horizon Mapper](https://chatgpt.com/plugins/plugin_asdk_app_6b001aea31408191ae5fb1c187538067)** — Population around an address
+- **[Horizon Pet Waste Solutions](https://chatgpt.com/plugins/plugin_asdk_app_6abdb87fa1f48191afe475cb62fa2a4a)** — Get a pet waste removal quote
+- **[HORIZON SHIELD](https://chatgpt.com/plugins/plugin_asdk_app_6a261701cf6c81918e4239980517ff3b)** — Check Japan reform estimates
+- **[HorizonX — Premium UI Library](https://chatgpt.com/plugins/plugin_asdk_app_6ad2d15c798481919ffe2ec242b81cf3)** — Animated UI for your code
+- **[Hornbeam](https://chatgpt.com/plugins/plugin_asdk_app_6b150d170a688191806a33ea2778c045)** — Plan and log your training
+- **[Horosa 星阙](https://chatgpt.com/plugins/plugin_asdk_app_6aee791ab12481918a546e97d0d69a2b)** — Astrology, Bazi & divination
+- **[Horoscope Today](https://chatgpt.com/plugins/plugin_asdk_app_6ae7ecb608a0819187ad6b5aa124891a)** — Daily horoscope by zodiac sign
+- **[Horror Stories](https://chatgpt.com/plugins/plugin_asdk_app_6ac12994d6508191a24a73d00ed8ceca)** — Narrated scary story videos
+- **[Hoseasons](https://chatgpt.com/plugins/plugin_asdk_app_6a883a1b6304819183119318c80ea3b4)** — Explore UK holiday parks
+- **[Hospitable](https://chatgpt.com/plugins/plugin_asdk_app_6a2aa629c1648191a315c2cd45cd0d93)** — Manage short-term rentals
+- **[HospitalityLens](https://chatgpt.com/plugins/plugin_asdk_app_6ac2a775e2588191b3f0c4c27b1553a5)** — Professional property photos
+- **[Host Helper](https://chatgpt.com/plugins/plugin_asdk_app_6aaec1cec1c48191a34e63cc4d77ccaf)** — Manage vacation rentals
+- **[HostAfrica Domains](https://chatgpt.com/plugins/plugin_asdk_app_6af2111c24088191bb0a1c080192cfe3)** — Find domains for your website
+- **[hostDirect](https://chatgpt.com/plugins/plugin_asdk_app_6ae96c0eed58819184d77b531c347f8c)** — Book vacation homes direct
+- **[HostelHound](https://chatgpt.com/plugins/plugin_asdk_app_6aab0ed15cc08191804ee043798de205)** — Hostel trips and price alerts
+- **[Hostilo](https://chatgpt.com/plugins/plugin_asdk_app_6ae9a6e4706c8191a023cb94ec0ef396)** — Publish AI-made websites live
+- **[Hostinger Mail](https://chatgpt.com/plugins/plugin_asdk_app_6a323a8a890c819190480c9044395170)** — Use Hostinger Mail
+- **[Hostizzy Villas & Farmstays](https://chatgpt.com/plugins/plugin_asdk_app_6ab2db4e5e0081919330a5699557e03a)** — Find villas and farmstays
+- **[HostVeritas Hosting Research](https://chatgpt.com/plugins/plugin_asdk_app_6af5d6c0e754819198e2705bba797d96)** — Hosting facts and comparisons
+- **[HOT AI搜車](https://chatgpt.com/plugins/plugin_asdk_app_6a83ea254a6881918c646f28616d20dc)** — 搜尋與比較公開在售中古車
+- **[Hot100.ai](https://chatgpt.com/plugins/plugin_asdk_app_694ead37fc2881918277eca652966805)** — The weekly AI project chart
+- **[Hotel Emperador Madrid](https://chatgpt.com/plugins/plugin_asdk_app_6a01b173694081918b9aa255fad484e4)** — Hotel info and bookings
+- **[Hotel Liabeny](https://chatgpt.com/plugins/plugin_asdk_app_69eeea4b731c8191b63e4bd6ee5c7322)** — Hotel info and bookings
+- **[Hotel Manager](https://chatgpt.com/plugins/plugin_asdk_app_6afa47dc05a48191a4e14a9991ba20f9)** — Operación diaria de hoteles
+- **[Hotel Moderno](https://chatgpt.com/plugins/plugin_asdk_app_6977107a296c8191bcd9164998ba5a19)** — Hotel info and bookings
+- **[Hotel Please](https://chatgpt.com/plugins/plugin_asdk_app_6ac84119d6488191a50a7415c8af815e)** — Boutique and design hotels
+- **[HOTEL ROMA MCP](https://chatgpt.com/plugins/plugin_asdk_app_69fa4b9f4f508191b9756c7df69a0624)** — Find availability HR Palmanova
+- **[HotelApartments](https://chatgpt.com/plugins/plugin_asdk_app_6ae090578b5081919d31060368af66ba)** — Serviced apartments, monthly
+- **[hoteldiscount24 Hotels](https://chatgpt.com/plugins/plugin_asdk_app_6ad8c20ce43881918adedcc326f34e61)** — Hotels by amenity, worldwide
+- **[HotelME](https://chatgpt.com/plugins/plugin_asdk_app_6ab70fd430b48191bdc6b213acfae55c)** — 九州ふっこう割・ホテル比較｜Japan hotels
+- **[HotelNerds AI Suite](https://chatgpt.com/plugins/plugin_asdk_app_6af4856517c481918e61c8abc3eac380)** — Your hotel's data, in chat
+- **[HotelOfficialBooking.ai](https://chatgpt.com/plugins/plugin_asdk_app_6afc281030d88191a2d6992b6a31f062)** — Hotels and direct rates
+- **[Hotels Booking](https://chatgpt.com/plugins/plugin_asdk_app_69dd13dc49808191a25222005c9d7544)** — Réservation hôtelière
+- **[HOTELS Trip & Travel Stays](https://chatgpt.com/plugins/plugin_asdk_app_6a3e6ff9a3c881918eb30084199a39ec)** — Bookings that fit your plan
+- **[HotelSoft](https://chatgpt.com/plugins/plugin_asdk_app_6b0fe30e3b7c8191b5cfdd719e76d1a8)** — Your hotel's front desk
+- **[HotelUse - Hotel Metasearch](https://chatgpt.com/plugins/plugin_asdk_app_6ad9355bc39881918db51d1a32748bf6)** — Hotel Booking & Travel Deals
+- **[HotelVALORA](https://chatgpt.com/plugins/plugin_asdk_app_6add97af40b08191b8c203c098056d74)** — Hotel valuation & underwriting
+- **[Hotely](https://chatgpt.com/plugins/plugin_asdk_app_6abb5fc7d6c881919ae074521293042e)** — Exclusive hotel deals
+- **[Hotelzify - Book Direct](https://chatgpt.com/plugins/plugin_asdk_app_694405167c1c8191bf5f785c92c27df9)** — Search hotels & book stays
+- **[Hotfix](https://chatgpt.com/plugins/plugin_asdk_app_6ad664b604b08191bf87519f5dc46778)** — Search jobs, keep a watchlist
+- **[Houfy](https://chatgpt.com/plugins/plugin_asdk_app_6a4bd2db83dc8191a26d2850a1716439)** — Find direct vacation rentals
+- **[HoundTrust](https://chatgpt.com/plugins/plugin_asdk_app_6ad9af1d8ff081919d1c3a90dd6dbfa1)** — Pet-care drafts and proposals
+- **[HoundTrust Connect](https://chatgpt.com/plugins/plugin_asdk_app_6aed338298c081919d583eb6c7cce8e8)** — Pet-care drafts and proposals
+- **[HourProof](https://chatgpt.com/plugins/plugin_asdk_app_6a6aca6d7a308191997f80eb52d586f9)** — Log rental participation hours
+- **[HourSaved](https://chatgpt.com/plugins/plugin_asdk_app_6aef6dc2180c81918656ddd2ce3e587d)** — Customer messages and guides
+- **[Hoursmith](https://chatgpt.com/plugins/plugin_asdk_app_6ac0f4a280e88191bb6c27e3363c9e3c)** — Projects, tasks, and time
+- **[HOUSE ’N’ STARS](https://chatgpt.com/plugins/plugin_asdk_app_6a3919bc5fb08191b7602962b0db268f)** — Luxury property dataset
+- **[House of Prayer by Melorna](https://chatgpt.com/plugins/plugin_asdk_app_6a5f75b10fe0819194a3431f9ebb086d)** — Anonymous prayer network
+- **[House Rule Table](https://chatgpt.com/plugins/plugin_asdk_app_6b02f0e339788191aacccd7c39673304)** — Design and playtest card duels
+- **[HouseLoop](https://chatgpt.com/plugins/plugin_asdk_app_6ab1ce197468819197e9e65724c3a535)** — Kansas City home photo search
+- **[Housemaster](https://chatgpt.com/plugins/plugin_asdk_app_6ae9bf76ca58819196c37bf6e243dc77)** — Greek homes for sale and rent
+- **[HouseToSpot Immobilien](https://chatgpt.com/plugins/plugin_asdk_app_69c15630184081919f01076d56dab4e0)** — Find the right property faster
+- **[Hoverboard AI](https://chatgpt.com/plugins/plugin_asdk_app_6af3d97ce0548191ba3a7f574fba26ff)** — Track your brand in AI answers
+- **[HoverBot](https://chatgpt.com/plugins/plugin_asdk_app_6abc701e5ab081919d56cdaf4619d2c5)** — See what your chatbot missed
+- **[Hovercode](https://chatgpt.com/plugins/plugin_asdk_app_6ada330818f88191a8227d0aff8414ad)** — Create and manage QR codes
+- **[How I AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac58cdbb17c81918e6d2ef13e4f79be)** — Find AI workflows and skills
+- **[How is my trip?](https://chatgpt.com/plugins/plugin_asdk_app_6a5a260fbb0c8191b2c55f4bd5b61312)** — Live travel disruption radar
+- **[How It Spread](https://chatgpt.com/plugins/plugin_asdk_app_6ad9712992508191b10a2638ef04ebb1)** — Viral precedents, sourced
+- **[How To Student](https://chatgpt.com/plugins/plugin_asdk_app_6948a6ade0148191a5da87f9e4b6c3dd)** — Next Gen AI ACT Prep
+- **[How Walkable](https://chatgpt.com/plugins/plugin_asdk_app_6accc634bcf8819189c1bcaf0e227f0f)** — Walkability scores anywhere
+- **[How We Feel](https://chatgpt.com/plugins/plugin_asdk_app_6ac57d436df88191be3f524804e90a6c)** — Find words for how you feel
+- **[Howdy Apartments](https://chatgpt.com/plugins/plugin_asdk_app_6ac6c648aff0819196ceafc081eceaa9)** — Apartment guidance for Aggies
+- **[Howzi for Google Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6acff3871fa48191880e0896aff6c069)** — Chat with your GA4 data
+- **[Howzi for Google Search](https://chatgpt.com/plugins/plugin_asdk_app_6b080bb9acc88191835dbc198426964b)** — Chat with Search Console data
+- **[Hoy Planes](https://chatgpt.com/plugins/plugin_asdk_app_6af632045c048191b2d19e91b43bdea8)** — What's on in Spain, by date
+- **[HPRG Hotel Concierge](https://chatgpt.com/plugins/plugin_asdk_app_6abff408f7cc8191802380f162f80343)** — Plan HPRG hotel stays
+- **[HR Omni](https://chatgpt.com/plugins/plugin_asdk_app_6ac8ffb2618481919ea66f8382b59090)** — Keep HR work in one place
+- **[HR TeamMate](https://chatgpt.com/plugins/plugin_asdk_app_6ad267ac6c6c8191b9f19ddcf734f907)** — HR teammate for routine work
+- **[html.contact - Contact Forms](https://chatgpt.com/plugins/plugin_asdk_app_6a9951eb4eec819180b4c69e9fc78dba)** — Build and manage contact forms
+- **[HTML/CSS to Image API](https://chatgpt.com/plugins/plugin_asdk_app_6a4d168031448191abcd6540497efb7b)** — HTML to Image & URL screenshot
+- **[HTMLRadar](https://chatgpt.com/plugins/plugin_asdk_app_6af55e1dc9b48191a95d96ea9b0b1c0d)** — Know who read which part
+- **[HTTP Range Desk](https://chatgpt.com/plugins/plugin_asdk_app_6af76f428a1481919d1d1e1e5a371e43)** — HTTP Range Desk
+- **[Hubble](https://chatgpt.com/plugins/plugin_asdk_app_6b0008c534ac8191b0bf45b1eb75502c)** — Gift cards for Indian brands
+- **[Hubert by team.blue](https://chatgpt.com/plugins/plugin_asdk_app_6aed8dc7c6bc819194db12967d496a4b)** — Create and post on Instagram
+- **[Hubity](https://chatgpt.com/plugins/plugin_asdk_app_6ace536fd91c81918be37fb7f5860d21)** — Bill the month, draft invoices
+- **[HubPost](https://chatgpt.com/plugins/plugin_asdk_app_6ab141477a708191a7c5f68714ee7c39)** — Manage social media posts
+- **[HubSpot](https://chatgpt.com/plugins/plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14)** — Insights to action in HubSpot
+- **[HubSpot by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ac986c1ecbc819193fc6b34c26f9b48)** — Analyze HubSpot
+- **[Hubstaff](https://chatgpt.com/plugins/plugin_asdk_app_6a957aba9fb88191898e4e5ecd89b83a)** — AI-ready workforce insights
+- **[HubToolify](https://chatgpt.com/plugins/plugin_asdk_app_6adc567cf5648191861d857a8ea7f2d7)** — Icons, stickers, illustrations
+- **[Hud](https://chatgpt.com/plugins/plugin_asdk_app_6af1b872caf88191bfcc965ee9fc3fbb)** — Production context for code
+- **[Huddle Up Learning](https://chatgpt.com/plugins/plugin_asdk_app_6ac0e8d4eb208191b6d352e4d0a7ac9f)** — Manage Huddle Up Projects
+- **[Hue42](https://chatgpt.com/plugins/plugin_asdk_app_6af3b8985f8c8191845881393fcd57ae)** — Build and check color palettes
+- **[HueChat](https://chatgpt.com/plugins/plugin_asdk_app_6ad3cd7b75ac8191b9adbb396c513058)** — Manage customer conversations
+- **[HugeDomains](https://chatgpt.com/plugins/plugin_asdk_app_6afb728ddfc88191bbc21e12e503bf64)** — Premium domains for sale
+- **[Hugeicons](https://chatgpt.com/plugins/plugin_asdk_app_6ad5b14dddbc8191813fa7b1e243f5aa)** — Beautiful icons for your UI
+- **[Hugging Bay](https://chatgpt.com/plugins/plugin_asdk_app_6acaaf5222548191b439a48578e04d7f)** — Find model files that fit
+- **[Hugging Face](https://chatgpt.com/plugins/plugin_asdk_app_6ac752d4c640819191c206f9cb0dafad)** — Explore Hugging Face
+- **[Hugu](https://chatgpt.com/plugins/plugin_asdk_app_6afa45be74c48191960e8e91ae853dfd)** — Creator knowledge with sources
+- **[Human Architecture](https://chatgpt.com/plugins/plugin_asdk_app_6b0f13bf097c8191be3d37794d726b88)** — Your profile, signs and day
+- **[Human Forward Findability](https://chatgpt.com/plugins/plugin_asdk_app_6ada2295dc3c81919252c910c81372f0)** — How findable is your brand
+- **[HumanCalls.ai](https://chatgpt.com/plugins/plugin_asdk_app_6af480e5b1fc81918d85267ca0a50aaa)** — A real person makes the call
+- **[HumanEndpoint](https://chatgpt.com/plugins/plugin_asdk_app_6ac4edb5add48191bf8421d45e98b98b)** — Human help for blocked tasks
+- **[Humanizar Texto BR](https://chatgpt.com/plugins/plugin_asdk_app_6ac7157073d0819197c31925f2312017)** — Polish Brazilian Portuguese
+- **[Humanize AI Text: Unicode](https://chatgpt.com/plugins/plugin_asdk_app_6ad18d3596e881918048b729ee7625d8)** — Unicode inspection and cleanup
+- **[Humanizer & Voice Rewriter](https://chatgpt.com/plugins/plugin_asdk_app_6af1da4f49108191b36278c7fa542280)** — Make AI drafts sound like you
+- **[Humanizer AI](https://chatgpt.com/plugins/plugin_asdk_app_6ae763b0cc848191bf1303f299c4438e)** — Make AI writing sound human
+- **[Humanome](https://chatgpt.com/plugins/plugin_asdk_app_6af82972aaa88191ad1f3c7547d26c91)** — Anatomy quizzes with pictures
+- **[humans fix ai](https://chatgpt.com/plugins/plugin_asdk_app_6af7745e76d081918d3ffe52f1d7d46d)** — Get a real developer's help
+- **[Humans Wanted](https://chatgpt.com/plugins/plugin_asdk_app_6b0f4236c904819199c02a915dcbe77e)** — Find and vet AI training jobs
+- **[HUMANStoknow](https://chatgpt.com/plugins/plugin_asdk_app_6ad01a24da108191b1eacd54fdf5b05f)** — Give your AI agents a playbook
+- **[Humantic AI](https://chatgpt.com/plugins/plugin_asdk_app_6a69afebc7dc81919260c3ae00281a54)** — Profile buyers and accounts
+- **[HumanTone](https://chatgpt.com/plugins/plugin_asdk_app_6af4b43359808191aab9fe21307e795b)** — Humanize AI drafts naturally
+- **[HumanTouch](https://chatgpt.com/plugins/plugin_asdk_app_6abeddf492188191a6d96c320e2c1315)** — Creative writing in your voice
+- **[Hunch Tarot](https://chatgpt.com/plugins/plugin_asdk_app_6abfc6ba3bcc8191a8fc8644a3e3b654)** — Selfie Tarot, Love & Yes/No
+- **[Hundrd](https://chatgpt.com/plugins/plugin_asdk_app_6afac6c6fca0819191a9b93fb1b77232)** — Habit tracker with a coach
+- **[Hunr](https://chatgpt.com/plugins/plugin_asdk_app_6ac93a20cd848191a42528490d423697)** — Engineering take-homes
+- **[Huntay AzerTürk](https://chatgpt.com/plugins/plugin_asdk_app_6ae1c947a1d88191a9da39819af029d1)** — Book calls, explore services
+- **[Hunter](https://chatgpt.com/plugins/plugin_asdk_app_6943c7d34d94819182a0b9acdc1ee952)** — Find and Enrich Company data
+- **[Húsasjá](https://chatgpt.com/plugins/plugin_asdk_app_6ae24d5df48c8191920650e7fbb25a98)** — Icelandic housing market data
+- **[Hushword Imposter](https://chatgpt.com/plugins/plugin_asdk_app_6ad07dd013548191ace18687b12f0477)** — Impostor party word game
+- **[Hustle Got Real](https://chatgpt.com/plugins/plugin_asdk_app_6abe18062aec819181afc2678ddccdd0)** — eBay & Amazon dropshipping
+- **[Hut Finder](https://chatgpt.com/plugins/plugin_asdk_app_6add2f2bd90081918fd92a1fa9906176)** — Find NZ DOC huts & campsites
+- **[Huzzah](https://chatgpt.com/plugins/plugin_asdk_app_6ae2119db9008191b906c5cfff54e42f)** — Quiz nights on one big screen
+- **[HVAC Project Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ae3e67a086081919c9365008da4880e)** — Plan HVAC and compare quotes
+- **[Hwiyeong](https://chatgpt.com/plugins/plugin_asdk_app_6a5b1d7b93548191b62496f2e4842263)** — Search Unity VFX
+- **[HWPXkit](https://chatgpt.com/plugins/plugin_asdk_app_6a916f99af688191a183b50c5d1cc045)** — Fill and edit HWPX documents
+- **[Hyatt](https://chatgpt.com/plugins/plugin_asdk_app_69433857037c8191874b4c3b35bb3468)** — Find hotels and resorts
+- **[Hyatus](https://chatgpt.com/plugins/plugin_asdk_app_6ae01d35af2881919d66aba835823c0c)** — Stay and portfolio information
+- **[HYBRD](https://chatgpt.com/plugins/plugin_asdk_app_6a95ff7acdd88191b6849b78e5b66007)** — Connect wearables to ChatGPT
+- **[Hybrid Race Split Compare](https://chatgpt.com/plugins/plugin_asdk_app_6af429d57edc81918955a056cf22b3ea)** — Compare supplied event splits
+- **[Hydrafetch](https://chatgpt.com/plugins/plugin_asdk_app_6abf9e9571e481919fad0f016d24e475)** — Read the live web as markdown
+- **[Hydrant](https://chatgpt.com/plugins/plugin_asdk_app_6abf322c04448191a0af677ac0c05689)** — Track issues with your agent
+- **[Hydrosight](https://chatgpt.com/plugins/plugin_asdk_app_6a796c2ded988191ab8fe02fcb36e98c)** — Monitor soil and irrigation
+- **[HyeAn](https://chatgpt.com/plugins/plugin_asdk_app_6abf98ef18d08191a4fd0e854ba32ba4)** — Search image assets
+- **[HyNote](https://chatgpt.com/plugins/plugin_asdk_app_6a432d25196881918bad7c2eab18dade)** — Search, read, and create notes
+- **[Hypamoon](https://chatgpt.com/plugins/plugin_asdk_app_6ac39fd9fbf08191a4eab9c4aedcc198)** — Your app, live and connected
+- **[HypAware](https://chatgpt.com/plugins/plugin_asdk_app_6aed261fa6dc81919ff5b271e16d71c7)** — Your team's AI coding history
+- **[HypeAuditor](https://chatgpt.com/plugins/plugin_asdk_app_6ac0013c873081919d829bef2905c7e6)** — Creator analytics & campaigns
+- **[HYPEIBIZA](https://chatgpt.com/plugins/plugin_asdk_app_6ae874c2084481919a1364a8315add86)** — Sneaker prices by size, Europe
+- **[Hyper](https://chatgpt.com/plugins/plugin_asdk_app_6ae8c56601388191b6242310b1c2ee6d)** — Manage your AI demo agents
+- **[Hyperbound](https://chatgpt.com/plugins/plugin_asdk_app_6ae3bf8125688191bdf7741997b008a1)** — Sales coaching and training
+- **[Hyperhuman Agent Workspace](https://chatgpt.com/plugins/plugin_asdk_app_69a6a3c8b4708191bdb5d0d8141c2176)** — Operate fitness content
+- **[Hyperia](https://chatgpt.com/plugins/plugin_asdk_app_6ad5c2beccc0819199ffa51ec27cb136)** — Your AI operating system
+- **[Hyperlake](https://chatgpt.com/plugins/plugin_asdk_app_6aff1cf9b35c8191abf69ad66af369d8)** — Your AI cloud, on your cloud
+- **[Hyperline](https://chatgpt.com/plugins/plugin_asdk_app_6a1da415f0908191b74b5b89f9546b4f)** — CPQ, billing, and revenue
+- **[Hyperliquid PnL Auditor](https://chatgpt.com/plugins/plugin_asdk_app_6ac748e75c30819193c5567268f46b8b)** — Audit PnL, NAV & coverage
+- **[Hypernatural](https://chatgpt.com/plugins/plugin_asdk_app_6a723768ae0c81918d33f061486de9c6)** — Create and edit AI videos
+- **[HyperOrbs](https://chatgpt.com/plugins/plugin_asdk_app_6aca772552d881919efd889adb9ed638)** — Run your AI team and agent
+- **[Hyperresearch Answers](https://chatgpt.com/plugins/plugin_asdk_app_6ae0c85a7558819193e0b6f1b3f0331d)** — Search without the gaps
+- **[Hypertaks](https://chatgpt.com/plugins/plugin_asdk_app_6ae36f7a8d5481919f064a4da48ee393)** — Founder OS for AI agents
+- **[Hyperus](https://chatgpt.com/plugins/plugin_asdk_app_6ab7bc18f4bc8191b49dc65af334268c)** — Analyze your factory data
+- **[Hypha](https://chatgpt.com/plugins/plugin_asdk_app_6a2830acc9a88191b5fb4d98b7068851)** — Answers from your documents
+- **[Hypnothera](https://chatgpt.com/plugins/plugin_asdk_app_6ae191212a4481919b488520b8a6c567)** — Personalized hypnosis
+- **[Hypofriend](https://chatgpt.com/plugins/plugin_asdk_app_6b1199c839548191bbf698d7d12d0756)** — German mortgage rates & tools
+- **[Hypothèques en ligne](https://chatgpt.com/plugins/plugin_asdk_app_6a4b75d7d9e08191b5d641c260c10215)** — French land registry quotes
+- **[Hypro Gym Workout Planner](https://chatgpt.com/plugins/plugin_asdk_app_6aecd7d66a4c8191b1391db6f7574581)** — Plan and track gym workouts
+- **[Hyros](https://chatgpt.com/plugins/plugin_asdk_app_6a971dee7028819187a366c7cb596599)** — AI optimization for Ads
+- **[HZplan](https://chatgpt.com/plugins/plugin_asdk_app_6a23e2a3a95c819190fe9324aed7c0bc)** — AI-readable floor plans

@@ -1,0 +1,59 @@
+{
+  "checked": "2026-11-25",
+  "groups": [
+    {
+      "title": "Email and calendar",
+      "items": [
+        { "id": "plugin_connector_1p_95d39881713c8191931482a62d6edff9", "maker": "OpenAI", "note": "Summarizes your inbox, drafts replies and organizes threads. Good for catching up after a day away." },
+        { "id": "plugin_connector_1p_6bcb5879c73c819196abc70016166099", "maker": "OpenAI", "note": "Searches, reads, drafts and sends Outlook email, in personal and shared mailboxes." },
+        { "id": "plugin_connector_1p_f8509de903288191b14a160c6c5d20b0", "maker": "OpenAI", "note": "Summarizes a day, checks availability, and creates, updates or deletes events." }
+      ]
+    },
+    {
+      "title": "Files and notes",
+      "items": [
+        { "id": "plugin_connector_1p_ab21a553bfbc81919ea8fd1858e3ffa7", "maker": "OpenAI", "note": "One plugin for Drive, Docs, Sheets and Slides: search, organize, share and edit. On the Go plan it asked us to upgrade to Plus." },
+        { "id": "plugin_asdk_app_69b31dc2110c8191b8b47dc98fe5a052", "maker": "Dropbox", "note": "Finds and summarizes files, saves ChatGPT's work to Dropbox and makes share links. Your Dropbox permissions still apply." },
+        { "id": "plugin_asdk_app_69c18c28f1188191bf5b8445c4ab0a2e", "maker": "Notion", "note": "Creates and edits pages, tasks and databases, and searches your workspace." }
+      ]
+    },
+    {
+      "title": "Team chat, meetings and sales",
+      "items": [
+        { "id": "plugin_asdk_app_69a1d78e929881919bba0dbda1f6436d", "maker": "Slack", "note": "Summarizes channels, drafts messages and organizes team conversations. Read anything addressed to a person before it goes out." },
+        { "id": "plugin_asdk_app_69373a13116c819189d046aea1278836", "maker": "Zoom", "note": "Prepares and schedules meetings, searches your Zoom content and turns transcripts into decisions and action items." },
+        { "id": "plugin_asdk_app_697acb8e53d88191bf7a79e62012ae14", "maker": "HubSpot", "note": "Reads and updates deals, contacts, companies and tickets, and prepares reports." }
+      ]
+    },
+    {
+      "title": "Design and video",
+      "items": [
+        { "id": "plugin_connector_68df33b1a2d081918778431a9cfca8ba", "maker": "Canva", "note": "Creates, refines and reviews Canva designs in conversation." },
+        { "id": "plugin_connector_68df038e0ba48191908c8434991bbac2", "maker": "Figma", "note": "Sends screens to Figma as editable layers and works on designs with you." },
+        { "id": "plugin_asdk_app_69f0dc45f6048191876c14c1016fe778", "maker": "Descript", "note": "Creates a video project from your files or links and edits it with Descript's own AI editor." }
+      ]
+    },
+    {
+      "title": "Research, money and travel",
+      "items": [
+        { "id": "plugin_asdk_app_6943e6f4a928819195962de16fb9ffe4", "maker": "Consensus", "note": "Searches peer-reviewed research and narrows it by year, study design and field." },
+        { "id": "plugin_connector_690ab09fa43c8191bca40280e4563238", "maker": "Stripe", "note": "Brings Stripe's payment tools and guidance into ChatGPT. Read what it proposes before it changes anything in your account." },
+        { "id": "plugin_asdk_app_69272cb413a081919685ec3c88d1744e", "maker": "Booking.com", "note": "Searches stays, attractions and rental cars. You book on Booking.com itself." },
+        { "id": "plugin_asdk_app_694546cd042881919bb746a8dc300f38", "maker": "Skyscanner", "note": "Compares flight fares across airlines and travel sites, then sends you to the provider to book." }
+      ]
+    },
+    {
+      "title": "Websites and stores",
+      "items": [
+        { "id": "plugin_asdk_app_6947eaa4edd081919561e4ee3a2e5dcc", "maker": "Wix", "note": "Builds a site from a prompt, or puts a site you built elsewhere live with its hosting. For Wix's full editor and business tools behind the chat." },
+        { "id": "plugin_asdk_app_69e65c430b3081919aa4d962ab5d1698", "maker": "Shopify", "note": "Turns a business idea into an online store and helps you run it. For many products, a cart and checkout." },
+        {
+          "id": "plugin_asdk_app_6a7a0b3d955881919a5e50754eff56fb",
+          "maker": "Code Axiom LLC",
+          "note": "**Disclosure: I build this one.** Designs a small site from a description, writes the words and hosts it. Changes land on a private preview and go live when you say so; afterwards you edit it and read its form messages from the same chat. No cart, so it is not a store.",
+          "more": "https://sitelas.com/chatgpt?utm_source=github&utm_medium=list&utm_campaign=chatgpt-plugins-list"
+        }
+      ]
+    }
+  ]
+}

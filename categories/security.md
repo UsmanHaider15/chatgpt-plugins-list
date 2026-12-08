@@ -1,0 +1,184 @@
+# Security plugins for ChatGPT
+
+178 plugins in the **Security** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Malwarebytes](https://chatgpt.com/plugins/plugin_asdk_app_6943d1778c8c81918f4c9ddf4849ca41)** — Verify links, domains, phones.
+- **[PrivacyHawk](https://chatgpt.com/plugins/plugin_asdk_app_69ac8cc11bf48191816e305e37953f06)** — Protect your personal data
+- **[Daybreak](https://chatgpt.com/plugins/plugin_connector_1p_6317a32dbf5c81919acd66de6722daf5)** — Find and fix vulnerabilities
+- **[AJAXX Data Scrubber](https://chatgpt.com/plugins/plugin_asdk_app_698d2bdf0eb08191890a55606150ecc2)** — Remove exposed personal data
+- **[Bitdefender](https://chatgpt.com/plugins/plugin_asdk_app_6a9fda75d4188191a6e27100ffefd446)** — Digital security tools
+- **[Soluvery](https://chatgpt.com/plugins/plugin_asdk_app_69c6417ce320819192d4b9edf3daf4ce)** — Audit Google Drive Permissions
+- **[Ansvar Gateway](https://chatgpt.com/plugins/plugin_asdk_app_6a6109bb0d3081919f5cd03b3085e944)** — Laws, Security and Compliance
+- **[ToolCheck by M8ven](https://chatgpt.com/plugins/plugin_asdk_app_6a14919550ec819187b03a34c1e2c8f3)** — Is this MCP safe to connect?
+- **[Radar Lite](https://chatgpt.com/plugins/plugin_asdk_app_69d4ed7b2b1c8191a0ba97ee80d3b4db)** — Domain security with Red Sift
+- **[CertScore.ai Privacy Scanner](https://chatgpt.com/plugins/plugin_asdk_app_6a8359df23ac8191b557db3e6296b892)** — GDPR, cookies & trackers
+- **[IsThisSpam](https://chatgpt.com/plugins/plugin_asdk_app_6a97ec2b72fc8191a8486f4890f93dc6)** — Check scam signals
+- **[Neura Relay MCP](https://chatgpt.com/plugins/plugin_asdk_app_69ff65c6614c8191832cc977c582a40b)** — Govern agent actions
+- **[Is It Legit by M8ven](https://chatgpt.com/plugins/plugin_asdk_app_69d31de2c5c88191863aad8eca5a7e7d)** — Know who you are buying from
+- **[Jacana Scam Check](https://chatgpt.com/plugins/plugin_asdk_app_69862663ae0081919c2db759f75c14d4)** — Check if it's a scam
+- **[AccessOwl](https://chatgpt.com/plugins/plugin_asdk_app_694756a8563c8191b79b13723b98ec67)** — Find and get apps in your org
+- **[ProofX](https://chatgpt.com/plugins/plugin_asdk_app_6999b01e27848191b089311e21048f3e)** — Protect and verify content
+- **[CookieYes](https://chatgpt.com/plugins/plugin_asdk_app_6a8d3232085881919ec49a290a0392a0)** — Web privacy & cookie consent
+- **[SmartphoneKey](https://chatgpt.com/plugins/plugin_asdk_app_69e95d545bb48191985e5873db121d5b)** — Manage lock residents
+- **[RelayShield Scam Checks](https://chatgpt.com/plugins/plugin_asdk_app_6abb1a5d9bcc8191a2c68a7324c7307b)** — Free scam checks for links
+- **[Guardio](https://chatgpt.com/plugins/plugin_asdk_app_6abd1d9ed5f481918b7d80cbca1d6031)** — Check links and data leaks
+- **[Decionis](https://chatgpt.com/plugins/plugin_asdk_app_6a80320b4aec8191ba59af3c4665cf1d)** — Execution Authority
+- **[Orca Security](https://chatgpt.com/plugins/plugin_asdk_app_6a79cf1668bc81919b7c5fffd14675f8)** — Fix code, cloud & AI risks.
+- **[Bastion](https://chatgpt.com/plugins/plugin_asdk_app_69de45400e3881919e42ad9f174aff5b)** — Manage security and compliance
+- **[AttackerView](https://chatgpt.com/plugins/plugin_asdk_app_6abe75318fe081919da453720c9899fb)** — Website security check
+- **[Safeguard](https://chatgpt.com/plugins/plugin_asdk_app_6a26c2110a40819196c8c8fcc0d29ae9)** — Secure software supply chain
+- **[Above Security](https://chatgpt.com/plugins/plugin_asdk_app_6a54f7589a18819194670b479e14137c)** — Investigate insider threats
+- **[LeakData.io](https://chatgpt.com/plugins/plugin_asdk_app_6a679a2771648191a133ec7977c547ec)** — What data leaked?
+- **[Scamchecker.nl](https://chatgpt.com/plugins/plugin_asdk_app_6abe8878df288191b9ce14f458594683)** — Check messages for scams
+- **[BlindOracle Agent Trust](https://chatgpt.com/plugins/plugin_asdk_app_6ac30b9f29088191bc149bfb25e81f65)** — Check an AI agent's record
+- **[Is This AI Agent Safe?](https://chatgpt.com/plugins/plugin_asdk_app_6abfb96a8634819198453ac640a5b22d)** — Safety verdicts on AI agents
+- **[Fraud Blocker](https://chatgpt.com/plugins/plugin_asdk_app_6abef87b1a9481918927a0cdda77aac1)** — Instant email verification
+- **[Palisade](https://chatgpt.com/plugins/plugin_asdk_app_6a8b9b2f9d5081918094d97967bbe843)** — Monitor email deliverability
+- **[RegSentry](https://chatgpt.com/plugins/plugin_asdk_app_6abfd6483d1c81919c2f92c63590a6f9)** — Check website tracking
+- **[Security Advisory Scout](https://chatgpt.com/plugins/plugin_asdk_app_6ace40136f7881918ab2bd8ce3a62faf)** — Evidence-first CVE triage
+- **[ScamCheck](https://chatgpt.com/plugins/plugin_asdk_app_6acd4ec585008191b2a493b5307413a7)** — Spot scam, link & domain risks
+- **[Have I Been Squatted](https://chatgpt.com/plugins/plugin_asdk_app_6ac7600721288191a699e00a9023ba6d)** — Catch attacker infrastructure
+- **[DMARCwise](https://chatgpt.com/plugins/plugin_asdk_app_6abfbc9d1e6c8191a756470fc47aad6d)** — Monitor email authentication
+- **[CVE Risk Check](https://chatgpt.com/plugins/plugin_asdk_app_6ac270bba9b48191a54808e45417444b)** — CVE and dependency triage
+- **[Diopter AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac1e2761fb88191a0d567b288f96d9a)** — Detect AI images, video, audio
+- **[Mailphantom](https://chatgpt.com/plugins/plugin_asdk_app_6ad8915675388191a0df2c80be01af49)** — Reusable private email aliases
+- **[Cloudaware Service Graph](https://chatgpt.com/plugins/plugin_asdk_app_6abc000a7b5c81919488c30845ed1dec)** — Live multi-cloud inventory
+- **[UK Data Removal Tool](https://chatgpt.com/plugins/plugin_asdk_app_6aca1311f00481919662c2f75ad9e2df)** — Get off UK data broker lists
+- **[Drata](https://chatgpt.com/plugins/plugin_asdk_app_6ad6985191688191855364009929ab72)** — Manage compliance in Drata
+- **[PersProtect](https://chatgpt.com/plugins/plugin_asdk_app_6ad0d401f3a481919ffcad047bad4bfc)** — Your privacy, made clear
+- **[Etugen](https://chatgpt.com/plugins/plugin_asdk_app_6adc55ab2f748191b51e371ecd021f50)** — Threat intelligence & hunting
+- **[ArrowMem](https://chatgpt.com/plugins/plugin_asdk_app_6ac4716cb7388191ac60d3264997dfee)** — Check and secure your local AI
+- **[PasskeyBridge](https://chatgpt.com/plugins/plugin_asdk_app_6ad6638e85348191bff318a985e7fc93)** — Identity alerts and audit logs
+- **[Anomity](https://chatgpt.com/plugins/plugin_asdk_app_6ae5e201c4988191a85b01ab398ac178)** — AI tool risk across devices
+- **[AgentGuards](https://chatgpt.com/plugins/plugin_asdk_app_6ad5d8f54ea881918aea2081f5ccc067)** — Security scans for AI agents
+- **[DHVANI](https://chatgpt.com/plugins/plugin_asdk_app_6ada54ba8b6c8191918ddf42dad012c4)** — Find an AI voice deepfake
+- **[VPNDetection](https://chatgpt.com/plugins/plugin_asdk_app_6accd4f290588191a74086b26d749253)** — Detect VPNs, proxies and Tor
+- **[ScanMalware](https://chatgpt.com/plugins/plugin_asdk_app_6ac75bbd39c08191ae95c30ac42638e0)** — Phishing URL scans and pivots
+- **[Suped](https://chatgpt.com/plugins/plugin_asdk_app_6ac45c4c07148191b1a11c40e0c0b820)** — DMARC, SPF & DKIM Agent
+- **[Streamingo Face Blur](https://chatgpt.com/plugins/plugin_asdk_app_6a828cbffdcc8191819a5bf43e29f403)** — Blur faces in videos & images
+- **[Umanitek Guardian](https://chatgpt.com/plugins/plugin_asdk_app_6ae33113d13881919e48c325043009c6)** — Stop deepfakes & impersonation
+- **[SentryFi](https://chatgpt.com/plugins/plugin_asdk_app_6aea3207b044819191d2a2428fa1f54b)** — Who is on my Wi-Fi? Risk check
+- **[EncryptSSL](https://chatgpt.com/plugins/plugin_asdk_app_6ae376125ce08191973fefab9159c7c5)** — Manage SSL certificates
+- **[Previdian](https://chatgpt.com/plugins/plugin_asdk_app_6ace629c5dc481918ccdcd8223e2eb8f)** — Early exploitation warning
+- **[FiraCrypto](https://chatgpt.com/plugins/plugin_asdk_app_6ae60d9056ac8191a26aeec6629a41c2)** — Check token and address risks
+- **[Brandefense Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6ae739b56a70819189b2cdfe49b8ff2d)** — Domain risk and CVE lookups
+- **[VisionEdge AIScan](https://chatgpt.com/plugins/plugin_asdk_app_6af613dd5da881919a31ce59c0dd6816)** — Security checks for AI code
+- **[Semgrep](https://chatgpt.com/plugins/plugin_asdk_app_6aee327d76f481918497c9cc2e76986b)** — Find, triage, and fix issues
+- **[Custodis](https://chatgpt.com/plugins/plugin_asdk_app_6abe5bbe16888191a3e8963066e140a9)** — Hide details before ChatGPT
+- **[ISMS Copilot](https://chatgpt.com/plugins/plugin_asdk_app_6aec7d6e36d08191bceff4b029d8af55)** — Compliance and GRC specialist
+- **[PureVPN](https://chatgpt.com/plugins/plugin_asdk_app_6acfa17b5d808191b10f999f2c1fd4a9)** — Stream and Browse Securely
+- **[Infisical Skills](https://chatgpt.com/plugins/plugin_asdk_app_6afcb5c35bd881919bfe4299ce6da79d)** — Work with Infisical
+- **[Legion Security](https://chatgpt.com/plugins/plugin_asdk_app_6adf005d489c819186f868977db3f353)** — Read Legion security data
+- **[Oneleet](https://chatgpt.com/plugins/plugin_asdk_app_6ada3ebab8bc8191aa219e270bf127e2)** — Security and compliance
+- **[SniffPup](https://chatgpt.com/plugins/plugin_asdk_app_6ae8c0a81b6c8191b8ffa968ae4cab40)** — Security scan for your web app
+- **[Domain Mail Check](https://chatgpt.com/plugins/plugin_asdk_app_6ac27377617081918d37c37574c12b1c)** — Mail delivery and DNS check
+- **[Relvato Security Monitoring](https://chatgpt.com/plugins/plugin_asdk_app_6adf1c083cf88191911e7486156ceab0)** — WordPress security monitoring
+- **[Escudo Compara](https://chatgpt.com/plugins/plugin_asdk_app_6af9d6ed0dc4819199eda01323659ab8)** — Compare VPN, passwords, AV
+- **[Black Cat Security Checks](https://chatgpt.com/plugins/plugin_asdk_app_6b0096aa79988191a1ee070b0f63a451)** — SaaS security checks and fixes
+- **[Wolfia](https://chatgpt.com/plugins/plugin_asdk_app_6af29c763d388191a1e342e46b52c6cd)** — Unblock deals stuck in review
+- **[Metadata Scrubber](https://chatgpt.com/plugins/plugin_asdk_app_6ae516ae35888191931c0861f70e1ac8)** — Strip embedded photo metadata
+- **[IP Origin Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0998820064819180c2522ba4c06669)** — IP location, owner and abuse
+- **[WhisperGraph](https://chatgpt.com/plugins/plugin_asdk_app_6b04d6c357e481919e7fc5d579b84c34)** — Investigate domains, IPs, ASNs
+- **[Authentication Flow Review](https://chatgpt.com/plugins/plugin_asdk_app_6b074544fef88191b7f64cdee221af4e)** — Review sign-in and recovery
+- **[CyberDetails](https://chatgpt.com/plugins/plugin_asdk_app_6b0acf52f0348191bbab78204378fef0)** — Check software for known CVEs
+- **[Genea](https://chatgpt.com/plugins/plugin_asdk_app_6b0819187bc881918d538d73bdf454fd)** — Manage doors, users and access
+- **[Password Policy Auditor](https://chatgpt.com/plugins/plugin_asdk_app_6b07237fd2f08191b1336cbbf9725fce)** — Review password settings
+- **[SSH Key Fingerprint](https://chatgpt.com/plugins/plugin_asdk_app_6b0735f6ac148191b0a8b4324d624bd2)** — Compare SSH public key IDs
+- **[Unix Permissions Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b077eb2d9b48191a088429e718e823c)** — Decode octal and rwx modes
+- **[Backup Restore Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b071ed8280c8191ae38b3c2f8f38b18)** — Estimate backup restore time
+- **[CAA Record Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b076d9962508191b833c9a24163b4e1)** — Check DNS CAA issuer rules
+- **[File Checksum Verifier](https://chatgpt.com/plugins/plugin_asdk_app_6b0707ce25188191b3e380608c69216d)** — Compare SHA-2 file checksums
+- **[npm Package Provenance Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0882892aa481919e8aaa793beddd45)** — Check npm release provenance
+- **[Secure Code Review Checklist](https://chatgpt.com/plugins/plugin_asdk_app_6b063f554490819187415bb3db74fce3)** — Review code changes for risk
+- **[URL Cleaner](https://chatgpt.com/plugins/plugin_asdk_app_6b07e14495248191b27f342f0635fe82)** — Remove link tracking
+- **[Cookie Security Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b07a2ea2c90819195f9e434d5929fcd)** — Review cookie attributes
+- **[Cookie Security Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b07345e23408191b7a010d975a7daa5)** — Review cookie attributes
+- **[Cookie Security Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b06b539206c819190179e2d55985d4c)** — Review HTTP cookie attributes
+- **[CSP Header Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b066715586481918993f06914bc274c)** — Build a CSP response header
+- **[DMARC Record Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b06f51dfa0881919a72d9c58a9e444d)** — Review DMARC TXT settings
+- **[Extension Permission Review](https://chatgpt.com/plugins/plugin_asdk_app_6b074838059881918d4ed9fce5245cea)** — Review browser permissions
+- **[Image Metadata Remover](https://chatgpt.com/plugins/plugin_asdk_app_6b07e994f01c8191a35acefd4b4ed464)** — Remove EXIF and GPS tags
+- **[LintCove JS Security Review](https://chatgpt.com/plugins/plugin_asdk_app_6b08151925248191b66740e384a236ac)** — Review JavaScript locally
+- **[NovaMX](https://chatgpt.com/plugins/plugin_asdk_app_6b0d8c5305988191806809532184e866)** — DNS, mail security and guides
+- **[PineLatch Password Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b0813180cf48191aac5f9a4d37cd482)** — Generate passwords locally
+- **[Security Header Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b05a444471c8191a1386ff9a93a04c7)** — Review HTTP response headers
+- **[Security.txt Validator](https://chatgpt.com/plugins/plugin_asdk_app_6b07291b05d08191b506ce8cbf419f6e)** — Review security.txt fields
+- **[Email Header Analyzer](https://chatgpt.com/plugins/plugin_asdk_app_6b07ddec712c8191a19f31a3e1748fe0)** — Read SPF, DKIM and DMARC
+- **[Referrer Policy Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b07972296dc8191924a2c6bb919227f)** — Compare referrer exposure
+- **[Repository Security Score](https://chatgpt.com/plugins/plugin_asdk_app_6b0875bfe5588191b833c62ce778e867)** — Check open source practices
+- **[Security Header Analyzer](https://chatgpt.com/plugins/plugin_asdk_app_6b06fa5c38808191aa9d31fa8b1575ad)** — Review HTTP security headers
+- **[Muster](https://chatgpt.com/plugins/plugin_asdk_app_6afb9e05e398819185ed49566827be5d)** — Review your security findings
+- **[Passkey Rollout Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b0756033bb08191b666fe91006a3eda)** — Plan a passkey rollout
+- **[Password Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b065377a4c08191932154bfc187db2f)** — Generate passwords locally
+- **[Actera](https://chatgpt.com/plugins/plugin_asdk_app_6af1f0c4deb881919ee4aae8235f41f1)** — Runtime controls for AI agents
+- **[breachedvia](https://chatgpt.com/plugins/plugin_asdk_app_6b0ed60609348191b7b59e2afb9a477f)** — US breach notices by vendor
+- **[URL Safety Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b129f04394c819192552bad0e56fd62)** — Check links for public reports
+- **[SRI Hash Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b0731386370819182e2cebfdd3bc5e8)** — Create web integrity hashes
+- **[COSE Algorithm Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0cc54f94f48191af29c8337bceeb78)** — Find COSE algorithm IDs
+- **[Lumethic Photo Verification](https://chatgpt.com/plugins/plugin_asdk_app_6ae05d6c5a3481919cf546031d3f8d90)** — Verify photo authenticity
+- **[DNSSEC Delegation Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0c5e5fd2a081919354af01b85472a5)** — Compare DS and DNSKEY records
+- **[StyxView](https://chatgpt.com/plugins/plugin_asdk_app_6af3df9f455c819197fde68be26f577e)** — External digital risk insights
+- **[Passkey Feature Matrix](https://chatgpt.com/plugins/plugin_asdk_app_6b0f7cc6dc948191b7b3a3633f98ad57)** — Compare passkey API support
+- **[npm License Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0bda1108fc8191bffadd6cb2e3bafa)** — Check npm version licenses
+- **[Domain Registration Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11f29fcc0081918483f1f508955b83)** — Check domain registry status
+- **[Security.txt Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b0672f85bc48191918ea59b06859351)** — Draft a security contact file
+- **[Passkey Readiness Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b063c6cea04819185e032e317d6d055)** — Review your passkey rollout
+- **[RepoSignal OSS Maintenance](https://chatgpt.com/plugins/plugin_asdk_app_6b11bbe9292c819184881f14b6dc6bca)** — Check public repo maintenance
+- **[DNSSEC Algorithm Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b103a7e4db48191be8c2fa9e7e51a83)** — IANA DNSSEC and DS codes
+- **[Passphrase Entropy Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0717d7c2e481919dd8935f676b963f)** — Estimate random word entropy
+- **[SPF Record Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b06bf84ea3c819190982824b14459ef)** — Check SPF TXT settings
+- **[Apiiro](https://chatgpt.com/plugins/plugin_asdk_app_6af97352a63c8191a6f3eec1e7372667)** — Find & fix code security risks
+- **[Screenata](https://chatgpt.com/plugins/plugin_asdk_app_6abf1aa2c6a0819190e085c4e13201ac)** — SOC 2, HIPAA & ISO readiness
+- **[npm Provenance Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0d9c7d700c8191befe1e99469b2b15)** — Compare npm release records
+- **[Subimage](https://chatgpt.com/plugins/plugin_asdk_app_6b0d21e477ac8191b44612eacc96a30f)** — Security graph for your cloud
+- **[Key Rotation Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b07729f107881918ee7bd418772c302)** — Plan dates for key rotation
+- **[PIX SEGURO](https://chatgpt.com/plugins/plugin_asdk_app_6acad1c988288191b0a502aefcb65235)** — Orientação contra golpes
+- **[Action Tag Commit Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b10359389288191b47826f07ad9f7cd)** — Find full GitHub commit SHAs
+- **[TOTP Test Vector Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b066d9b69b88191a9b4aaeb2105e948)** — Check public TOTP vectors
+- **[PyPI SHA256 Check](https://chatgpt.com/plugins/plugin_asdk_app_6b1037a7a1cc8191b72e93e80b6e2974)** — Compare package file digests
+- **[TengriSys](https://chatgpt.com/plugins/plugin_asdk_app_6b0b2577660c819187698fdc71c07353)** — SOC 2 and ISO 27001 readiness
+- **[CORS Header Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b07a09020e48191918834ec07768b04)** — Check CORS response sharing
+- **[SSH Fingerprint Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b0675e1e6b881919cec509c144cf3c9)** — Check SSH public fingerprints
+- **[Certificate Expiry Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b0661fb80cc8191b103c5541320c57a)** — Read PEM validity dates
+- **[nebty](https://chatgpt.com/plugins/plugin_asdk_app_6ad0ca4a583c819181de1bf6d8e68863)** — Stop brand impersonation
+- **[Security Headers Checker](https://chatgpt.com/plugins/plugin_asdk_app_6b07bfc84dfc8191910c428fa7a86b10)** — Review HTTP header settings
+- **[CSP Policy Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b0740c0919481918ea3d0853009b675)** — Draft CSP response headers
+- **[Repository Policy Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b12b19e15948191a2997244eaccebae)** — Find public repo policies
+- **[SupportAtlas Software EOL](https://chatgpt.com/plugins/plugin_asdk_app_6b11ad4092c48191b6cdc02eae8648b2)** — Find software support dates
+- **[CIDR Overlap Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0778d11f9c81918271c4e807a22795)** — Compare IPv4 and IPv6 ranges
+- **[Dependency Security Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0834015be08191875d1c75d507f032)** — Compare dependency advisories
+- **[SRI Hash Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b065a03ad6081918e124936d399a676)** — Generate browser SRI hashes
+- **[TLS Cipher Suite Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b1051a5eeac81919eb694ab75bc6d88)** — Check IANA TLS registry flags
+- **[PyPI Attestation Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0c806c58748191be9d84840d2461f1)** — Inspect PyPI file attestations
+- **[ASVS Control Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b10545738348191983d0c0525f71118)** — Find ASVS 5.0.0 requirements
+- **[800-53 Control Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0caaff18f88191aa9044884656c960)** — Find NIST controls & baselines
+- **[Breeze](https://chatgpt.com/plugins/plugin_asdk_app_6a7dd0b7d3008191a892a481af10b413)** — Explore security posture
+- **[DNS CAA Record Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b102c36ff0881919c4ddb97ec1b5f71)** — Check certificate DNS records
+- **[Software Support Status](https://chatgpt.com/plugins/plugin_asdk_app_6b0db76d1b6c81919ab638371269cfd6)** — Check software lifecycle
+- **[Passkey Support Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0d8cd41ffc81919d83469ad482042d)** — Compare passkey support
+- **[CT Log Status Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0ca1472cd4819199595ab4624cd4f0)** — Find public CT log status
+- **[Software Support Date Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0855fbdae0819182396cb8b65bd87f)** — Check end-of-support dates
+- **[npm Package Signature Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0c740501d881918949847a3882afbe)** — Verify npm registry signatures
+- **[TLS Cipher Suite Reference](https://chatgpt.com/plugins/plugin_asdk_app_6b0dd5aac9088191ad105f5319396ed9)** — Compare TLS cipher suites
+- **[CSF 2.0 Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0d8318a8ac8191932327767686d85a)** — Find NIST security outcomes
+- **[Cyber Intelligence House](https://chatgpt.com/plugins/plugin_asdk_app_6afb16f119bc81919b29221028dee3e1)** — Research cyber exposure
+- **[Security Journey](https://chatgpt.com/plugins/plugin_asdk_app_6ac40ae193608191bfd641bb7da5ab64)** — AI and secure code training
+- **[DNSSEC Algorithm Status](https://chatgpt.com/plugins/plugin_asdk_app_6b0dbc1d84b081918a8c3ed44b161305)** — Check IANA DNSSEC guidance
+- **[Tool Permission Review](https://chatgpt.com/plugins/plugin_asdk_app_6b073ab87b00819188d062ff1e50bb85)** — Check MCP tool declarations
+- **[Seal Security](https://chatgpt.com/plugins/plugin_asdk_app_6b02f40d24cc8191b8f87e05b13e40dc)** — Remediation for the AI era
+- **[Repository Security Policy](https://chatgpt.com/plugins/plugin_asdk_app_6b0c02ebee2c8191807d6926ac1700cf)** — GitHub security policy lookup
+- **[FedRAMP Service Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b113aff013081919e0cd95d000772bd)** — Find FedRAMP cloud services
+- **[CVE Remediation Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0bd2faed4c81919633c3a726c6b060)** — Find CISA remediation dates
+- **[TLS Extension Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0cc2092e2481918a6f7cf1a324d947)** — Find IANA handshake extensions
+- **[Checksum Verifier](https://chatgpt.com/plugins/plugin_asdk_app_6b07a88bfb148191aef13e88b66872ed)** — Compare SHA digests
+- **[Log Redaction Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b067d12a7dc81918ea37508e2603406)** — Plan log field redaction
+- **[HashFir Checksum Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0807349eec8191a8bd1af28a1828a6)** — Calculate and compare hashes
+- **[SPDX License Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b107f2c45bc8191b2e7175ee75601dc)** — Check SBOM license IDs
+- **[Application Security Checklist](https://chatgpt.com/plugins/plugin_asdk_app_6b0c442fd8c481919d5f525935b0b3bc)** — Find defensive ASVS checks
+- **[Dependency Score Comparison](https://chatgpt.com/plugins/plugin_asdk_app_6b0daa3eade481918f96c428c2ca86fd)** — Compare dependency scores
+- **[File Checksum Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b064cd3f2ac819196a36feb4b1fe62d)** — Verify SHA-256 checksums
+- **[OIDC Discovery Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11c96cee1c8191b6bf15154526f3d2)** — Compare OIDC issuer metadata
+- **[Unicode Lookalike Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0c8fa97a688191ade25ec1ef22eafa)** — Compare similar-looking labels
+- **[GitHub Actions Pin Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0c6b62456c8191a8e5f3357f4f9273)** — Check workflow dependency pins

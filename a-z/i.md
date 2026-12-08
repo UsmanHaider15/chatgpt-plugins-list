@@ -1,0 +1,516 @@
+# ChatGPT plugins: I
+
+510 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[I Can Math](https://chatgpt.com/plugins/plugin_asdk_app_6b0124b609d88191906bd1517d12779d)** — Play a daily dice puzzle
+- **[I Do Crew](https://chatgpt.com/plugins/plugin_asdk_app_6ac3da19bc70819192a95a0789be3f0a)** — Read your wedding plans
+- **[I Love Walking](https://chatgpt.com/plugins/plugin_asdk_app_6ae86c4dae4c81919e822ac3d8181bb1)** — Walking tours, local guides
+- **[I Told You](https://chatgpt.com/plugins/plugin_asdk_app_6adf21ef37208191aa70a320d7c31831)** — Chores, shopping and messages
+- **[I Wish](https://chatgpt.com/plugins/plugin_asdk_app_6adbd8d12e9481919d2d7c06f42be2cd)** — Find wishes and offers
+- **[i-net PDFC](https://chatgpt.com/plugins/plugin_asdk_app_6acce46c9a188191965ebe9a2ee00a81)** — Compare PDFs with i-net PDFC
+- **[i-Planner](https://chatgpt.com/plugins/plugin_asdk_app_6ac7a1bea96c8191bc1f9d289bc53e45)** — Your i-Planner workspace
+- **[I.ALFRED](https://chatgpt.com/plugins/plugin_asdk_app_6aebd4b415208191803d503fe463b6e7)** — XPANSION course companion
+- **[i7OS](https://chatgpt.com/plugins/plugin_asdk_app_6abbb1e926188191b67e4ed4bbd493e9)** — Create and manage brand assets
+- **[IA camba](https://chatgpt.com/plugins/plugin_asdk_app_6b11b22daef48191914551ccbfd32014)** — Traductor al habla camba
+- **[iAgendou](https://chatgpt.com/plugins/plugin_asdk_app_6ad1dbecd94881919457101c49651d35)** — Agenda e financeiro no ChatGPT
+- **[IAJUS](https://chatgpt.com/plugins/plugin_asdk_app_6a876536e4bc81918b012c71f6887315)** — Brazilian legal research
+- **[IAJUS - Jurisprudência PT](https://chatgpt.com/plugins/plugin_asdk_app_6ace26009e648191b6f1dee521d494a6)** — Portuguese legal research
+- **[iAM360](https://chatgpt.com/plugins/plugin_asdk_app_6ae6715e2a648191a05e6a1dea03448e)** — Your fitness in conversation
+- **[IAMenu · Restaurant Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6afb356bf61c81918f4b4e551bdcf300)** — Edit menus, prices & photos
+- **[iampro.io](https://chatgpt.com/plugins/plugin_asdk_app_6af5a2d29efc8191889b4ce416224a11)** — Job search and pro page
+- **[iaNumber](https://chatgpt.com/plugins/plugin_asdk_app_6af338dfac608191a72dc7af69de6300)** — Your WhatsApp AI assistant
+- **[iArchi](https://chatgpt.com/plugins/plugin_asdk_app_6ad3c70f1f508191833f4b73e78b4e5a)** — Architecture for agents
+- **[iAsig](https://chatgpt.com/plugins/plugin_asdk_app_6ac8b702b93881919b2db80e8146d184)** — Moldovan insurance, vignettes
+- **[IBAN Format Desk](https://chatgpt.com/plugins/plugin_asdk_app_6af7f173594c8191bdced1e9a107278e)** — IBAN Format Desk
+- **[IBAN-Test](https://chatgpt.com/plugins/plugin_asdk_app_6b0731fae3908191abaf65d05a1488a8)** — Validate IBANs and BICs
+- **[Iberá Experience](https://chatgpt.com/plugins/plugin_asdk_app_6b1024ebe5cc8191bfc690e2ca7ca732)** — Iberá Wetlands travel guide
+- **[Iberia](https://chatgpt.com/plugins/plugin_asdk_app_6a182c6f2bf481919272e9af644f209e)** — Explore your next trip
+- **[IBI SMART](https://chatgpt.com/plugins/plugin_asdk_app_69f1dab2f27081918fd0b3c14519b66b)** — IBI
+- **[IbiPoint — prepaid data eSIMs](https://chatgpt.com/plugins/plugin_asdk_app_6a23a60d6d488191bc49ed8fd8cfbcc7)** — 200+ Countries data eSIMs
+- **[iBlueText](https://chatgpt.com/plugins/plugin_asdk_app_6ade90299b788191a94d82c488ef6aae)** — iMessage, SMS & WhatsApp
+- **[iBluSend](https://chatgpt.com/plugins/plugin_asdk_app_6a8e766af7248191bfcfcbf15f3c78ed)** — iMessage and SMS for your CRM
+- **[iBody](https://chatgpt.com/plugins/plugin_asdk_app_6a94849276e08191b2ba2fabc4aa46e7)** — Find gyms & classes in Poland
+- **[Icanpreneur](https://chatgpt.com/plugins/plugin_asdk_app_6ae319bb7b84819186a7f1d877f7b3cf)** — Talk to your Buyer Persona
+- **[Icarus](https://chatgpt.com/plugins/plugin_asdk_app_6af7b566dd5c8191a174796ef095c881)** — Product photos, ads and video
+- **[Icebreaker](https://chatgpt.com/plugins/plugin_asdk_app_69fb97f35d08819181973c6151b2cd75)** — Search across your networks
+- **[Iceflower](https://chatgpt.com/plugins/plugin_asdk_app_6a6dd7cedf5481918b01fb86407d6335)** — Brand & customer analytics
+- **[Icelook](https://chatgpt.com/plugins/plugin_asdk_app_6a7a5ec817c48191b918826ec1f2bbed)** — Manage beauty appointments
+- **[IcePanel](https://chatgpt.com/plugins/plugin_asdk_app_6aebb033be8c819192c93ebc38821cac)** — Design software architecture
+- **[iCloud Calendar](https://chatgpt.com/plugins/plugin_connector_6a99cb684648819088fe4d6a0e373614)** — Read and manage iCloud events
+- **[iCloud Mail](https://chatgpt.com/plugins/plugin_connector_6a99cb6846448190875813bf1e8e5504)** — Read and manage iCloud email
+- **[Icon Export Kit](https://chatgpt.com/plugins/plugin_asdk_app_6ae84b5a0c1c8191ac19c605c497664a)** — Deliver web icon file families
+- **[Icon Generator](https://chatgpt.com/plugins/plugin_asdk_app_6b02c963ed708191b485da9e67c2c0b6)** — Simple SVG icons and sizes
+- **[Iconosquare Social Media](https://chatgpt.com/plugins/plugin_asdk_app_6adb02b8a14881919ec45113f0eb3ceb)** — Social analytics & draft posts
+- **[IconWiz](https://chatgpt.com/plugins/plugin_asdk_app_6affff0ea9ec8191bdce26b4f48b2bc4)** — Create art from your words.
+- **[ID Card Maker by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14fa4749c8819193b783067b7254fa)** — Design event & staff badges
+- **[IDC Quanta](https://chatgpt.com/plugins/plugin_asdk_app_6ace6b533c808191a18e829457bafb87)** — IDC research and tech sourcing
+- **[Idea To Prototype Beta](https://chatgpt.com/plugins/plugin_asdk_app_6a340a8e49b8819192e0fcca74e82e5d)** — Plan prototypes from ideas
+- **[idea.ai](https://chatgpt.com/plugins/plugin_asdk_app_6aee1baa4d8c8191aad5148cb8dd31fe)** — Video, images, audio and 3D
+- **[Ideaflow](https://chatgpt.com/plugins/plugin_asdk_app_6a6c52a8e1688191bf2eb06d0d345c49)** — Find and manage your notes
+- **[Ideagents](https://chatgpt.com/plugins/plugin_asdk_app_6ae61b8b13a08191a7aa99d9268f20ba)** — Develop ideas into clear plans
+- **[IdeaKiller](https://chatgpt.com/plugins/plugin_asdk_app_6ac8880412d481919deee98cf5937c4c)** — Validate startup ideas
+- **[idealista](https://chatgpt.com/plugins/plugin_asdk_app_6996f481ed0c8191852f9c34c6a97d44)** — Find properties to buy or rent
+- **[IdealJob](https://chatgpt.com/plugins/plugin_asdk_app_6af89c22c2f08191b8b6289d812e49f1)** — Find open jobs and internships
+- **[Ideals](https://chatgpt.com/plugins/plugin_asdk_app_69ef8d8082c08191bfa97afe1cf1a361)** — Search, manage, update VDR
+- **[IdeaToMade: DIY Manufacturing](https://chatgpt.com/plugins/plugin_asdk_app_6af25031a1ec8191ae031c54f16fc06a)** — 3D printing, CAD & CNC files.
+- **[Idemind](https://chatgpt.com/plugins/plugin_asdk_app_6ac4ee723d148191b316b839cfb71c02)** — Design with project memory
+- **[identiGO](https://chatgpt.com/plugins/plugin_asdk_app_6b0bf1681bf08191a522b47654b1fa5a)** — Client records and tasks
+- **[Identik](https://chatgpt.com/plugins/plugin_asdk_app_6ac3ba54056c819181083053d1320adf)** — Documents and signatures
+- **[Idiolect AI: Write Like Me](https://chatgpt.com/plugins/plugin_asdk_app_6addd37438808191b9598e55d51fd798)** — Make AI writing sound like you
+- **[IDK](https://chatgpt.com/plugins/plugin_asdk_app_6af92d751dd48191b6a8b428494b5c56)** — Answers from survey data
+- **[IdkRx](https://chatgpt.com/plugins/plugin_asdk_app_6abf0a3944bc81918dd34a519eddca0e)** — The Rx Availability Layer
+- **[idle.am](https://chatgpt.com/plugins/plugin_asdk_app_6ab021edb0348191990a7a29532b8781)** — Play your idle MMO character
+- **[IDrive e2](https://chatgpt.com/plugins/plugin_asdk_app_6a684cf455908191a0aa7efef6cd1e1b)** — Manage IDrive e2 storage
+- **[IDYORA](https://chatgpt.com/plugins/plugin_asdk_app_6abf9d5c630481918b71080826d04ef0)** — Indian recipes and calories
+- **[IELTS Practice by LEAP](https://chatgpt.com/plugins/plugin_asdk_app_6affbc05de3081919531cadbdb6b59c2)** — IELTS practice and band scores
+- **[IESDesk](https://chatgpt.com/plugins/plugin_asdk_app_6af7448156748191b59b2ae209437ae1)** — View and edit IES/LDT files
+- **[ievent.ro](https://chatgpt.com/plugins/plugin_asdk_app_6ad6081491488191b2dd582512da07dd)** — Găsește locații și furnizori
+- **[ieVolt](https://chatgpt.com/plugins/plugin_asdk_app_6af28ec8e28c8191829490be378323e0)** — Find EV chargers near you
+- **[ifact](https://chatgpt.com/plugins/plugin_asdk_app_6af0a14e4df0819196caf57652a384dd)** — Design with agents on a canvas
+- **[IFG](https://chatgpt.com/plugins/plugin_asdk_app_6a3ed75340f481918077b38ed53f59d8)** — Official tax texts, dated
+- **[iFixit](https://chatgpt.com/plugins/plugin_asdk_app_6ae39b6184808191b54c213ba09143ec)** — Repair and track your devices
+- **[Ifreelance](https://chatgpt.com/plugins/plugin_asdk_app_6adf4445ba0c81918897b47f887364f6)** — Explore UAE freelance options
+- **[Iftar Invitations](https://chatgpt.com/plugins/plugin_asdk_app_6af63559007c819182a275469491d332)** — Invites to your iftar dinner
+- **[iFusion](https://chatgpt.com/plugins/plugin_asdk_app_6acf0d907c0c8191ab4e7ffc45c3d7a6)** — Restaurant reports and records
+- **[IG60](https://chatgpt.com/plugins/plugin_asdk_app_6ae5951c570481918e300e42ebd54329)** — Your IG60 store in ChatGPT
+- **[iGenie Buddy™](https://chatgpt.com/plugins/plugin_asdk_app_6af0a6b47ea881918c651b84f3a6d753)** — Discover with iGenie Buddy
+- **[Igly Canvas](https://chatgpt.com/plugins/plugin_asdk_app_6ae4924d954c81918aaa89887852e84f)** — Design templates and diagrams
+- **[Ignition](https://chatgpt.com/plugins/plugin_asdk_app_6a28cc1510688191a9b19d0c29b23a4b)** — Manage client work
+- **[iHandyman](https://chatgpt.com/plugins/plugin_asdk_app_6acf0e4655288191896cf12b6840de02)** — Find available local handymen
+- **[iHandyman Business](https://chatgpt.com/plugins/plugin_asdk_app_6ac6db1da3bc8191ab5457c247c94507)** — Manage your handyman profile
+- **[IHate.ai Humanaizer](https://chatgpt.com/plugins/plugin_asdk_app_6a4ce756c15c81918c3cf913626fb944)** — Humanize, detect, format
+- **[iHatePosting](https://chatgpt.com/plugins/plugin_asdk_app_6adce9902d948191a8279bbf8682c926)** — Schedule social posts
+- **[IHG Hotels & Resorts](https://chatgpt.com/plugins/plugin_asdk_app_69fce3fd9d548191ada96b149653941d)** — Search 7,000+ hotels worldwide
+- **[IIDX DP Coach](https://chatgpt.com/plugins/plugin_asdk_app_6ac69e1f20c48191b064e3d10bb0e560)** — IIDX DP·SP 실력 분석·연습곡 추천
+- **[iitjobs](https://chatgpt.com/plugins/plugin_asdk_app_6aa02db7de608191b228f4f4936283cf)** — Find IT jobs worldwide
+- **[iKnow Blockchain](https://chatgpt.com/plugins/plugin_asdk_app_6affec5dff848191b2ecb9ddc914f993)** — Learn and compare blockchains
+- **[Ikuzo: Map Editor for Travel](https://chatgpt.com/plugins/plugin_asdk_app_6ac828e63598819182463dd03c589ee3)** — Plan trips, save your places
+- **[IKyardim Hesaplamalar](https://chatgpt.com/plugins/plugin_asdk_app_6af3b0b28c008191a19863b5fb9db3a8)** — Maaş, tazminat, SGK hesapları
+- **[iLands.io](https://chatgpt.com/plugins/plugin_asdk_app_6a509e86b6808191857c89fef7232cd4)** — ניתוח ובדיקת השקעות בקרקע
+- **[iLang](https://chatgpt.com/plugins/plugin_asdk_app_6ae70b0a14648191ab2bf830144c873d)** — The native language of AI
+- **[iLegis.AI](https://chatgpt.com/plugins/plugin_asdk_app_6adf8a8418e08191b43f3c3784a376b7)** — iLegis AI Legal Assistant
+- **[ILEVIA](https://chatgpt.com/plugins/plugin_asdk_app_6a72c643d4ec8191b8e753fc35fdda62)** — Control your ILEVIA smart home
+- **[ilMenu](https://chatgpt.com/plugins/plugin_asdk_app_6ad8a03c401c8191a2470a6ea28014fe)** — Manage your restaurant menu
+- **[iLoveAudioVideo](https://chatgpt.com/plugins/plugin_asdk_app_6ad8f8950d588191a5aaacc63b9e8b45)** — Transcribe on your own device
+- **[iLovePDF](https://chatgpt.com/plugins/plugin_asdk_app_6a845baf5fb88191a0ddd23a38550254)** — Manage, convert, optimize PDFs
+- **[iluva](https://chatgpt.com/plugins/plugin_asdk_app_6ad09d9d5ddc8191bfe2c846a56c0e01)** — Knowledge migration guidance
+- **[Image Background Remover](https://chatgpt.com/plugins/plugin_asdk_app_6b044891dfa8819181380e98c62d7826)** — Remove an image background
+- **[Image Color Match](https://chatgpt.com/plugins/plugin_asdk_app_6b05997f5b288191860f50e85ea2f44d)** — Match a reference image
+- **[Image Compression Kit](https://chatgpt.com/plugins/plugin_asdk_app_6ae54b4cfd58819187b51bb58630d78a)** — Compare real image file sizes
+- **[Image Cropper](https://chatgpt.com/plugins/plugin_asdk_app_6b081c1846648191a39ef571b0f531e6)** — Crop at exact pixels
+- **[Image Depth Map](https://chatgpt.com/plugins/plugin_asdk_app_6b12361914b88191bef1d8e3f11fff16)** — Relative depth from one photo
+- **[Image DPI Converter](https://chatgpt.com/plugins/plugin_asdk_app_6b09607c97bc8191b470336275d3e968)** — Set JPG and PNG print DPI
+- **[Image Enhancer](https://chatgpt.com/plugins/plugin_asdk_app_6aecbdaa0d208191aa3bad7a039c1234)** — Sharper, cleaner photos
+- **[Image Extender by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14cab4f1108191b5645dae94b15891)** — Expand & outpaint image edges
+- **[Image Generator](https://chatgpt.com/plugins/plugin_asdk_app_6ae31717b7c881918840121746eb29b4)** — Photos, art and illustrations
+- **[Image Metadata Remover](https://chatgpt.com/plugins/plugin_asdk_app_6b07e994f01c8191a35acefd4b4ed464)** — Remove EXIF and GPS tags
+- **[Image Ratio Batch Audit](https://chatgpt.com/plugins/plugin_asdk_app_6b04252b6d5c8191a48c9dd622b30c1f)** — Check image aspect ratios
+- **[Image Safety Review](https://chatgpt.com/plugins/plugin_asdk_app_6b12a413526081918604b567a33d6f83)** — Review product listing photos
+- **[Image Splitter](https://chatgpt.com/plugins/plugin_asdk_app_6b08ca9626188191ba635bf627ed3ef9)** — Split images into tiles
+- **[Image to 3D](https://chatgpt.com/plugins/plugin_asdk_app_6af1cc23d21881918bb95a34cffbad54)** — Photo or text to 3D model
+- **[Image to Image](https://chatgpt.com/plugins/plugin_asdk_app_6b0af21f96bc8191829b2205064ac2f1)** — Edit and transform images
+- **[Image to Image by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14ccd8b86c819184a6842dac32db97)** — Transform images by reference
+- **[Image to PDF Converter](https://chatgpt.com/plugins/plugin_asdk_app_6b07d7a3b6c481918495eb234f26a76c)** — Combine images into a PDF
+- **[Image to Video](https://chatgpt.com/plugins/plugin_asdk_app_6ae3177231a88191a8b4ab33d8a21d68)** — Animate your images
+- **[Image to Video](https://chatgpt.com/plugins/plugin_asdk_app_6b0af1f79c9881919f3d5fe16cb005bb)** — Animate images into video
+- **[Image to Video by RunComfy](https://chatgpt.com/plugins/plugin_asdk_app_6aec34d3f948819190ebf893693e7936)** — Animate photos and products
+- **[Image Translator](https://chatgpt.com/plugins/plugin_asdk_app_6aecd325e68081918a1aa68b912db3cf)** — Translate text in your images
+- **[Image Translator](https://chatgpt.com/plugins/plugin_asdk_app_6b0f29017ba08191bf16d4b9cb28b62e)** — Translate text in pictures
+- **[Image Upscaler](https://chatgpt.com/plugins/plugin_asdk_app_6ae317d52bfc819190ca58d3902dface)** — Sharper, larger images
+- **[Image Upscaler](https://chatgpt.com/plugins/plugin_asdk_app_6b0af23719a88191b18c5f2a9812f0c4)** — Upscale images to 2K and 4K
+- **[Image Upscaler](https://chatgpt.com/plugins/plugin_asdk_app_6afda0dd56088191a776279726da3d3a)** — Upscale images up to 4x
+- **[imageat](https://chatgpt.com/plugins/plugin_asdk_app_6ac97f2e5da08191be39f53ce3568d03)** — AI videos and photo edits
+- **[Imagen for Real Estate](https://chatgpt.com/plugins/plugin_asdk_app_6af2c22ecdd48191bcf6779c43685e41)** — AI editing for listing photos
+- **[Images & Video](https://chatgpt.com/plugins/plugin_asdk_app_6ab7a1c806648191b57eabe2bd5f3fb9)** — Create from text prompts
+- **[Imagina RPG](https://chatgpt.com/plugins/plugin_asdk_app_6a9d688ffabc8191b11c998d8e324b07)** — Imagina RPG authoring helper
+- **[ImagineArt](https://chatgpt.com/plugins/plugin_asdk_app_6a97af93ebc88191961039f177688fa9)** — Generate images, video, music
+- **[iManage Work](https://chatgpt.com/plugins/plugin_asdk_app_6a7c5d8a6c508191893a34347001ed1c)** — Governed knowledge. AI ready.
+- **[IMAP by Loopthink](https://chatgpt.com/plugins/plugin_asdk_app_6b015eadf3688191b26fa2ad7c1f39bf)** — Ask your team mailbox
+- **[IMEB - Eva Buchholz](https://chatgpt.com/plugins/plugin_asdk_app_6a2920eb8a588191b9c6330a603e94b4)** — Real estate expert for Munich
+- **[IMEI Checker by Kelpom](https://chatgpt.com/plugins/plugin_asdk_app_6a3d3f6367748191a2b064ddb41a7cea)** — Identify any phone by its IMEI
+- **[IMEILookup](https://chatgpt.com/plugins/plugin_asdk_app_6ad6835f9e9881919b5f2c48a490b962)** — IMEI & serial number checks
+- **[Immo der VR Bank Rhein-Neckar](https://chatgpt.com/plugins/plugin_asdk_app_6a3bb5ee42608191b874ef0a781354b6)** — Properties in the Rhine-Neckar
+- **[Immobiliare.it](https://chatgpt.com/plugins/plugin_asdk_app_69dcbe3a6f308191a189f62097c977c9)** — The N.1 for selling and buying
+- **[Immobilien Franzen](https://chatgpt.com/plugins/plugin_asdk_app_6a1f0bc182c08191a82909a085365203)** — Eifel and Trier Properties
+- **[Immobilien immoprofessional](https://chatgpt.com/plugins/plugin_asdk_app_6a20232ebb58819192ed31f53977422a)** — Find real estate across EU
+- **[ImmoFluss](https://chatgpt.com/plugins/plugin_asdk_app_6adb06b858348191b51bb5f635ccef6a)** — Manage your rental properties
+- **[Immopal](https://chatgpt.com/plugins/plugin_asdk_app_6aecf3746fc48191a2150826155998f4)** — Kapitalanlagen prüfen
+- **[Immopix](https://chatgpt.com/plugins/plugin_asdk_app_6a948144b3508191b8ad48ea756f6fd2)** — Enhance real estate photos
+- **[Immoprobe](https://chatgpt.com/plugins/plugin_asdk_app_6acfe268209881919e32ea8bb54f5f67)** — Immobilien-Rendite & Cashflow
+- **[imotesa.bg](https://chatgpt.com/plugins/plugin_asdk_app_6aacfff7b32881919dd687b0a5b33da3)** — Explore Bulgarian real estate
+- **[Imóveis Magiko IA](https://chatgpt.com/plugins/plugin_asdk_app_6a3b147142388191bc2f893b2d3d526a)** — Encontre imóveis com IA
+- **[ImoVertical](https://chatgpt.com/plugins/plugin_asdk_app_6a78c78ce61c81918c8795f184054f0f)** — Check a French property
+- **[Imovirtual](https://chatgpt.com/plugins/plugin_asdk_app_6981e6ceb0c48191868bff15712b2348)** — Find real estate in Portugal
+- **[Impact by XenGolf](https://chatgpt.com/plugins/plugin_asdk_app_6b008ea1d3d481919e1ec0e347f75a7f)** — Ask about your golf club
+- **[Impact Economic Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6ac621cfe1988191b7b292df4de0c3ac)** — Economic releases & reactions
+- **[impactlake](https://chatgpt.com/plugins/plugin_asdk_app_6ae35cd11d7c81918ac97d8fc963bb76)** — Explore and manage your impact
+- **[Impala](https://chatgpt.com/plugins/plugin_asdk_app_6a8c7c22d4188191b3619be5f9efd60f)** — Nonprofit & Foundation Data
+- **[Implisense](https://chatgpt.com/plugins/plugin_asdk_app_6abfb03ef28481919f2deacb283e699a)** — Data on 2.3M German companies
+- **[Import Tariff Trends](https://chatgpt.com/plugins/plugin_asdk_app_6b0d94edd2bc8191aa05ad80d426722c)** — Compare past tariff averages
+- **[ImportYeti](https://chatgpt.com/plugins/plugin_asdk_app_6ab67eb502508191a4656c0f7eb48dce)** — US and Mexico shipment records
+- **[Impostor Party® Games](https://chatgpt.com/plugins/plugin_asdk_app_6ad1e0da9f38819190165011f8b2fc1a)** — Party game of words & bluffing
+- **[ImpressionistArt](https://chatgpt.com/plugins/plugin_asdk_app_6b0003cc6b988191af69b9da877a12a8)** — Create art from your words.
+- **[Imprest](https://chatgpt.com/plugins/plugin_asdk_app_6ae7f32528088191a99991e357465002)** — Your books, in ChatGPT
+- **[Impreza Host](https://chatgpt.com/plugins/plugin_asdk_app_6a95bf45d8848191a7b0e8ee04637e4e)** — Deploy apps, manage servers
+- **[imprimeur.paris](https://chatgpt.com/plugins/plugin_asdk_app_6ae85397bb508191951d00a9d22e4143)** — Paris printers & copy shops
+- **[Imprint Travel](https://chatgpt.com/plugins/plugin_asdk_app_6af1ccc0e0148191b200500d7accb88f)** — Save trip plans to Imprint
+- **[Impro AI](https://chatgpt.com/plugins/plugin_asdk_app_6af4b04f73448191a9ebf4ad7a709022)** — Practice improv with AI
+- **[Improvado AI Agent](https://chatgpt.com/plugins/plugin_asdk_app_6a03a83c004c81919cfb2ddb5dc605f3)** — Google Ads, Meta & GA4 reports
+- **[Improve Nutrition](https://chatgpt.com/plugins/plugin_asdk_app_6ad693046b048191a61316036e991cfe)** — Rich nutrition data
+- **[Impulse](https://chatgpt.com/plugins/plugin_asdk_app_6ae6685bd07c81919a53ea6d680d612f)** — Event registration & RSVPs
+- **[imWeather](https://chatgpt.com/plugins/plugin_asdk_app_6af20447a5488191bad1450fff494640)** — Weather, radar, UV & AQI
+- **[In Loving Memory](https://chatgpt.com/plugins/plugin_asdk_app_6af37cc975b48191bb6784d3ce552238)** — Memorial cards and programs
+- **[In Parallel](https://chatgpt.com/plugins/plugin_asdk_app_6ae30103c3308191a93c21ee5df1851c)** — Meetings, decisions and plans
+- **[In Practise](https://chatgpt.com/plugins/plugin_asdk_app_6a5fe4f8dc9881919a2a3083453ade58)** — Primary research for investors
+- **[In Someone Else's Shoes](https://chatgpt.com/plugins/plugin_asdk_app_6adb80a9d888819180ed884c28ee1c1c)** — Live through financial history
+- **[in-boxed](https://chatgpt.com/plugins/plugin_asdk_app_6b0d6e958a848191bdd62659af69871b)** — Manual inbox cleanup plans
+- **[IN-STORE](https://chatgpt.com/plugins/plugin_asdk_app_6ae28f9e7de081919043b6d08673a49d)** — Run your IN-STORE marketing
+- **[Inawo](https://chatgpt.com/plugins/plugin_asdk_app_6af4208714f48191981d4257816b1b15)** — Plan and manage your wedding
+- **[inblog](https://chatgpt.com/plugins/plugin_asdk_app_6a70011aad888191a16b54fe094a0512)** — Write and publish blog posts
+- **[Inbound Content Patterns](https://chatgpt.com/plugins/plugin_asdk_app_6ac0c0d09dfc81919688101f83f0b0fc)** — Research LinkedIn post angles
+- **[Inbox Monster](https://chatgpt.com/plugins/plugin_asdk_app_6a95db7b4ae48191b62cc582b1da6af6)** — Monitor email deliverability
+- **[InboxFamily](https://chatgpt.com/plugins/plugin_asdk_app_6ac3b4cd00048191a6e154ee7b90bc11)** — Family email, from your chat
+- **[InboxMCP](https://chatgpt.com/plugins/plugin_asdk_app_6abefe6d7c54819185790265bb748685)** — QQ, 163, Outlook & IMAP email
+- **[InboxTrue](https://chatgpt.com/plugins/plugin_asdk_app_6acff95f67f881919f447b6187971b7e)** — Check if email addresses exist
+- **[Incapto](https://chatgpt.com/plugins/plugin_asdk_app_6a99480574588191af5409b8b940bef7)** — Manage your Incapto account
+- **[Incarn](https://chatgpt.com/plugins/plugin_asdk_app_6a8afd5306748191882d0fcfa02a03b4)** — Animate old family photos
+- **[Incarna](https://chatgpt.com/plugins/plugin_asdk_app_6ad79128ac848191a7fdd63f747435b4)** — Turn your plan into a workout
+- **[Incentive](https://chatgpt.com/plugins/plugin_asdk_app_6afe761474d481918d125f5fa49bd69e)** — Plan a cash sales promotion
+- **[Inception Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6ad8b6a744888191bd163e1674c01aec)** — Market flows and factors
+- **[incident.io](https://chatgpt.com/plugins/plugin_asdk_app_6ac3f2cb2b608191b91136b4cf737358)** — Use incident.io in your agent
+- **[IncidentMTL](https://chatgpt.com/plugins/plugin_asdk_app_6af060f7eeec8191b729adf451fbbda6)** — Montréal crime, by area
+- **[Incontrol.INSPECT](https://chatgpt.com/plugins/plugin_asdk_app_6ad9fec961088191af51edb5927086e3)** — Forms, drafts and documents
+- **[IncorpFlow Copilot](https://chatgpt.com/plugins/plugin_asdk_app_6a1d38c4f36081919f1b1e1af310f74d)** — Singapore CSP Ops Assistant
+- **[INCREMNT Training](https://chatgpt.com/plugins/plugin_asdk_app_6a76ca9c0ee081918d96cbe17fbc2014)** — Understand and plan training
+- **[Indeed Job Search](https://chatgpt.com/plugins/plugin_asdk_app_6982856578088191a6cf4a963662adf0)** — Find jobs tailored for you
+- **[Inderes](https://chatgpt.com/plugins/plugin_asdk_app_6adb7b3019e881919b7cbd54ce2e2b57)** — Find Nordic equity research
+- **[Index · Movie diary](https://chatgpt.com/plugins/plugin_asdk_app_6acc668078388191a2c47531ab58f994)** — Your private movie diary
+- **[Index Energia](https://chatgpt.com/plugins/plugin_asdk_app_6aa74ba052348191b279a6b65a13b1d5)** — Explore Brazilian energy data
+- **[Index Network](https://chatgpt.com/plugins/plugin_asdk_app_6ac83fbcbe088191a4b895b608aa315f)** — Find the right people
+- **[IndexCyborg](https://chatgpt.com/plugins/plugin_asdk_app_6af0de2498408191a46115abd6d2abdb)** — Get your website indexed
+- **[IndexGlow](https://chatgpt.com/plugins/plugin_asdk_app_6ab95ed3eab48191913a8e2c06a1e144)** — Organic search insights
+- **[IndexGrid Commercial Intent](https://chatgpt.com/plugins/plugin_asdk_app_6ac48f16f3e481919e9e98d020524362)** — Enquire with cited businesses
+- **[Indi Andaz](https://chatgpt.com/plugins/plugin_asdk_app_6ac4ee4a28b4819191eec99cf30a8bc1)** — Ask about shop performance
+- **[India Toll Checker](https://chatgpt.com/plugins/plugin_asdk_app_6af5ab6be088819193a016f4a9b37581)** — Estimate tolls across India
+- **[IndicadoresChilenos](https://chatgpt.com/plugins/plugin_asdk_app_6ab424f09510819184c67efe86fa44e6)** — Indicadores económicos CL
+- **[IndieCRM](https://chatgpt.com/plugins/plugin_asdk_app_6aecf6a445a08191b31e8bdbd7f61102)** — Deals, contacts, and research
+- **[inDM](https://chatgpt.com/plugins/plugin_asdk_app_6abe300bac5c81918a7109d5b4068344)** — Instagram comment-to-DM
+- **[Inductive](https://chatgpt.com/plugins/plugin_asdk_app_6a5f875215108191ae5d449352363219)** — State-of-the-art ADMET models
+- **[Indus Labs](https://chatgpt.com/plugins/plugin_asdk_app_6adb20db7d1881918402df6260c707a2)** — Build and tune voice agents
+- **[INEEMA](https://chatgpt.com/plugins/plugin_asdk_app_6b105cbb008c81918bf1b31c73f852ef)** — Smart irrigation for farms
+- **[Inex One](https://chatgpt.com/plugins/plugin_asdk_app_6ad6454812c88191aab7666fc143cc59)** — Search your expert calls
+- **[INFASO Services](https://chatgpt.com/plugins/plugin_asdk_app_6af98f064dc48191a5dbb3c4c0c1d843)** — Explore INFASO services
+- **[InferGauge](https://chatgpt.com/plugins/plugin_asdk_app_6ae2276f551c8191a35d7a2413d54f1f)** — Load test your AI endpoints
+- **[Infinite Audience](https://chatgpt.com/plugins/plugin_asdk_app_6ae7992bc8848191b3d6676e3a2d4ae6)** — Explore audience intelligence
+- **[Infinite State](https://chatgpt.com/plugins/plugin_asdk_app_6abe71189cdc81919315e2e0f9cd931a)** — Wellness meditation sessions
+- **[InfiniteWatch](https://chatgpt.com/plugins/plugin_asdk_app_6aaa45d7a7f08191bcaf2ec91b757132)** — Operations observability
+- **[Infinity Explainer](https://chatgpt.com/plugins/plugin_asdk_app_6b02952f9bc88191afcd017764b77ffd)** — Explore ideas on a canvas
+- **[Infisical Skills](https://chatgpt.com/plugins/plugin_asdk_app_6afcb5c35bd881919bfe4299ce6da79d)** — Work with Infisical
+- **[Inflearn](https://chatgpt.com/plugins/plugin_asdk_app_6a60947c82c8819191097ba682d36c68)** — Your lecture knowledge vault
+- **[inFlow Inventory](https://chatgpt.com/plugins/plugin_asdk_app_6af1d36fcc1c8191a47c2bd7e0e6b03c)** — Manage your inventory & orders
+- **[Inflowave](https://chatgpt.com/plugins/plugin_asdk_app_6ad2559626a88191bc69174bcd9b8562)** — Your leads, inbox and pipeline
+- **[Influee](https://chatgpt.com/plugins/plugin_asdk_app_6ac408510df88191b0f587bc12dabed9)** — Manage UGC creator campaigns
+- **[Influencer Gift Form](https://chatgpt.com/plugins/plugin_asdk_app_6aebff358934819193e82847daa8d2b7)** — Gift links for creators
+- **[Influencer Hero](https://chatgpt.com/plugins/plugin_asdk_app_6a688e43e01c819196eb2cac27785e20)** — Influencer outreach & CRM
+- **[Influencers Club](https://chatgpt.com/plugins/plugin_asdk_app_6a7f1d4e9f388191ab1e0f00bf041b2b)** — Find and analyze creators
+- **[InflueXpert](https://chatgpt.com/plugins/plugin_asdk_app_6acfaace65808191939a867ca387c696)** — Trova i creator per il brand
+- **[Influship](https://chatgpt.com/plugins/plugin_asdk_app_6ac009a8e4f08191bc2627cb9c42414b)** — Find creators & influencers
+- **[Inflynite Flights](https://chatgpt.com/plugins/plugin_asdk_app_6ae85a1f50a08191b2c54afc867d618e)** — Search India flight fares
+- **[Inflyu](https://chatgpt.com/plugins/plugin_asdk_app_6abbd00789248191a536d209d5170712)** — Edit your videos in ChatGPT
+- **[Infobip](https://chatgpt.com/plugins/plugin_asdk_app_6ad71b5ece088191810b4d7cafcfd505)** — Send messages & track metrics
+- **[InfoFranquicias](https://chatgpt.com/plugins/plugin_asdk_app_6a54d32bf1648191ab4c6b1adab2555e)** — Busca franquicias en ChatGPT
+- **[Infograph](https://chatgpt.com/plugins/plugin_asdk_app_6b044b86c2c88191a75270ff6ca28974)** — Your company's data analyst
+- **[Infographic Artist](https://chatgpt.com/plugins/plugin_asdk_app_6a695eda913881919ef52582023f0ca2)** — Principes et critique visuelle
+- **[Infographic Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b0f2984988c8191bd820b03aae10866)** — Facts as infographics
+- **[Infographic Maker by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14e2228ce4819189e8dda358f5ea56)** — Charts, timelines & stat cards
+- **[InfoGrunt](https://chatgpt.com/plugins/plugin_asdk_app_6ab1530e98a0819186483c82b7142be0)** — Sprawdź działkę w Polsce
+- **[Infojobs Brasil](https://chatgpt.com/plugins/plugin_asdk_app_6a04298104988191839e5512d77ad957)** — Emprego no Infojobs Brasil
+- **[Infolegale](https://chatgpt.com/plugins/plugin_asdk_app_6accd73bfaac8191a160098c96573e45)** — Company data & risk indicators
+- **[Infoparcelle](https://chatgpt.com/plugins/plugin_asdk_app_6a86e894071c8191839bf93ff4393053)** — French cadastre & sale prices
+- **[InfoRadek](https://chatgpt.com/plugins/plugin_asdk_app_6aa7a5f66ea4819192aa01af27c600e3)** — Manage InfoRadek tasks
+- **[InfoTech-CRM](https://chatgpt.com/plugins/plugin_asdk_app_6ad59b3d690c8191ac43330173f99923)** — CRM leads, deals and tickets
+- **[Infrabase](https://chatgpt.com/plugins/plugin_asdk_app_6abfcf6b316c8191a01c0ffcc6cc1e3e)** — AI infra directory and prices
+- **[Infracost](https://chatgpt.com/plugins/plugin_asdk_app_6acf4895512c8191b5fb5a19844de197)** — FinOps context for your agents
+- **[InfraNest](https://chatgpt.com/plugins/plugin_asdk_app_6af5e043264c81919a7d737a04de07cf)** — Your infrastructure, on call
+- **[InfraNodus](https://chatgpt.com/plugins/plugin_asdk_app_6ae63868f408819192babc43cdbcefdd)** — Knowledge graphs and gaps
+- **[INFRO](https://chatgpt.com/plugins/plugin_asdk_app_6aca882b23308191a59d3162c8eb09b5)** — AI spend, routes and keys
+- **[InfyNote](https://chatgpt.com/plugins/plugin_asdk_app_6abe87caf7a48191912a718377936730)** — Your team's threads and tasks
+- **[Ingest Labs](https://chatgpt.com/plugins/plugin_asdk_app_6a83d22b8af881918961525e760b0278)** — Marketing analytics MCP
+- **[InHouse Technology](https://chatgpt.com/plugins/plugin_asdk_app_6af6eeb03f7c819189accd1003b24c6f)** — Management layer for teams
+- **[Inistate](https://chatgpt.com/plugins/plugin_asdk_app_69f9ad1e0abc819193c9f1bbfe8ed040)** — Make & run business workflows
+- **[initdesk](https://chatgpt.com/plugins/plugin_asdk_app_6ad650d8a14c8191b30e40dbe02d267c)** — Manage customer support
+- **[Ink](https://chatgpt.com/plugins/plugin_asdk_app_6aea2b6b2f30819197c9492d9f2d5a83)** — Deslop without losing the plot
+- **[Inkbox](https://chatgpt.com/plugins/plugin_asdk_app_6a6bc49c188481918455b61154ce3963)** — Email/phone/iMessage/WhatsApp
+- **[InkDraft](https://chatgpt.com/plugins/plugin_asdk_app_6ae34d8caa948191816c18e00c6b4457)** — Check your handwritten work
+- **[Inkdrop](https://chatgpt.com/plugins/plugin_asdk_app_6ab4b56a106c81918567c8fff00593cc)** — Turn artwork into products
+- **[Inkfree](https://chatgpt.com/plugins/plugin_asdk_app_6ae981a612b8819192604d80e83bc2e4)** — Send and track e-signatures
+- **[Inki: AI Writing Editor](https://chatgpt.com/plugins/plugin_asdk_app_6acede220be881918be35208e247fff7)** — Draft a novel, book, document
+- **[Inkle](https://chatgpt.com/plugins/plugin_asdk_app_6a02b48d1de881918c31e6339cba0db6)** — Access your Inkle finance data
+- **[Inkly](https://chatgpt.com/plugins/plugin_asdk_app_6af5216e44808191afc159ebc5bb88b2)** — Automate eSignature workflows
+- **[Inkrify](https://chatgpt.com/plugins/plugin_asdk_app_6abd154ec040819181d4d79e0ab31f46)** — Turn your ideas into books
+- **[Inkroost: Comic & Manga Maker](https://chatgpt.com/plugins/plugin_asdk_app_6a95ead4b76081918743264bdfbfb543)** — Webtoons, manhwa & anime
+- **[InkwashArtist](https://chatgpt.com/plugins/plugin_asdk_app_6b000bc7984481918ff360f0812c2b25)** — Create art from your words.
+- **[Inline](https://chatgpt.com/plugins/plugin_asdk_app_6a660963e7b481918e10c08dd1e0430f)** — Work chats in ChatGPT
+- **[InMinutes](https://chatgpt.com/plugins/plugin_asdk_app_6af0a36ff824819190e060bb1087dec8)** — Manage your business website
+- **[Inmobiliaria Aljarafe Teja2](https://chatgpt.com/plugins/plugin_asdk_app_6ac95470538c81918bed9d5b1c3d2744)** — Property sales in Spain
+- **[Inner Lens](https://chatgpt.com/plugins/plugin_asdk_app_6a932278a9f481919512c774ad64c358)** — Bazi, Ziwei & Liuyao readings
+- **[Inner Sanctum SAGE](https://chatgpt.com/plugins/plugin_asdk_app_6a99f442d5008191bcda4d6176318fef)** — Fantasy football decisions
+- **[innernet](https://chatgpt.com/plugins/plugin_asdk_app_6a9d801edf548191b5c343c572185c8f)** — one memory for every AI tool
+- **[Inngest](https://chatgpt.com/plugins/plugin_asdk_app_6abe99ad4764819183b795f0d74e5216)** — Debug Inngest Cloud workflows.
+- **[Innguma](https://chatgpt.com/plugins/plugin_asdk_app_6ae09e7b64948191b62b32b6837c6b6b)** — Competitive intelligence
+- **[InnoSupps](https://chatgpt.com/plugins/plugin_asdk_app_69f4f17f56948191900667c6f298a59d)** — Personalized supplement
+- **[Innovist](https://chatgpt.com/plugins/plugin_asdk_app_69afee443ea081918ae3d085d2ca1534)** — Clean Transparent Science
+- **[Inntally](https://chatgpt.com/plugins/plugin_asdk_app_6a81bc5a01608191ae2ff2e7ae0bf0dd)** — Check stock, bookings and P&L
+- **[INPAY 业务助手](https://chatgpt.com/plugins/plugin_asdk_app_6aece358f960819184b267dc2a1ee04f)** — Order checks and reference FX
+- **[Inrō](https://chatgpt.com/plugins/plugin_asdk_app_69c271d2784c8191923c03bb20e80263)** — Instagram automation and DMs
+- **[InsertChat - AI Receptionist](https://chatgpt.com/plugins/plugin_asdk_app_6abf6c10b7548191976c533246f67e0b)** — AI chatbot & AI phone agent
+- **[Insider Trades](https://chatgpt.com/plugins/plugin_asdk_app_6af9091baf588191ab1a2ef0880b4dcc)** — Track insider buys and sells
+- **[InsiderCat](https://chatgpt.com/plugins/plugin_asdk_app_6acd554a4bbc81918efcb60d795597ab)** — Track political stock trades
+- **[Insight Timer](https://chatgpt.com/plugins/plugin_asdk_app_6985455f9ad48191954c37eddafc782d)** — Meditation and Sleep Library
+- **[Insight7 Speaking Coach](https://chatgpt.com/plugins/plugin_asdk_app_6acd4168f6808191ba2603e618f4b466)** — Speaking warm-ups with scores
+- **[InsightfulPipe](https://chatgpt.com/plugins/plugin_asdk_app_6a8ebd56a408819189228d0b24cde31a)** — Use Google Ads, Meta, TikTok
+- **[InsightSignal](https://chatgpt.com/plugins/plugin_asdk_app_6a14cb48a90081918ef75f9cd8bd6365)** — Verified company intelligence
+- **[Insite](https://chatgpt.com/plugins/plugin_asdk_app_6afd8259323c819195059537be792610)** — Your construction site data
+- **[inSitu Sales](https://chatgpt.com/plugins/plugin_asdk_app_6a7ca3b899bc81918a6ab1af007a82d6)** — Run wholesale sales operations
+- **[inSmart](https://chatgpt.com/plugins/plugin_asdk_app_6ae0f09675c88191b30d099283527d07)** — Restaurant menu & catalog
+- **[Insolvenzmonitor](https://chatgpt.com/plugins/plugin_asdk_app_6ae877989d408191856dfbf508b55910)** — German insolvency notices
+- **[Insourcia](https://chatgpt.com/plugins/plugin_asdk_app_6aa97f8056408191aadc4a4f0738919e)** — Private Markets Intelligence
+- **[Inspiration by VASA](https://chatgpt.com/plugins/plugin_asdk_app_6ad868b031bc819195666634b3a924e4)** — Find design inspiration
+- **[Inspire by KGL](https://chatgpt.com/plugins/plugin_asdk_app_6acb2c7bf4c8819193707da2cf8a81e0)** — One verified line a day
+- **[InspoAI](https://chatgpt.com/plugins/plugin_asdk_app_6ae363a4b4048191be23ea992efd78da)** — Design screens and shaders
+- **[Insta Website Builder](https://chatgpt.com/plugins/plugin_asdk_app_69fe1a6d07648191b4763a0c4a813594)** — Create website instantly
+- **[Instafan](https://chatgpt.com/plugins/plugin_asdk_app_6a99c97eba8881918a9171161d8a8316)** — Plan trips with friends
+- **[Instagram & TikTok by 1Social](https://chatgpt.com/plugins/plugin_asdk_app_6a6eeddc84a08191af3e632007e03ba3)** — Post to Facebook, LinkedIn, X
+- **[Instagram by ConnectChats](https://chatgpt.com/plugins/plugin_asdk_app_6b11b0b59a708191868d04ab43f7ccdd)** — Summarize and reply to chats
+- **[Instagram by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6a572fb267d88191b53eed4e605710eb)** — Manage & analyze Instagram
+- **[Instagram Public by Windsor.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ad09a75a9e48191ac875fa789402177)** — Analyze public Instagram data
+- **[Instagrocer](https://chatgpt.com/plugins/plugin_asdk_app_6a454b2d99148191bd408d60aaed163b)** — Save on groceries and more
+- **[Instamart](https://chatgpt.com/plugins/plugin_asdk_app_6ac4a11bbd3481918ec1ccd4e2c2b169)** — get groceries and more in mins
+- **[Instant](https://chatgpt.com/plugins/plugin_asdk_app_6ab70b1720748191bcfd401a52975db0)** — Domain search and name ideas
+- **[Instant DSCR Term Sheet](https://chatgpt.com/plugins/plugin_asdk_app_6abba61bf6ec81918780077419899485)** — Term sheets for DSCR loans
+- **[Instant Website](https://chatgpt.com/plugins/plugin_asdk_app_694ae02d15d4819184a0dd83b23fffb7)** — Build websites in seconds
+- **[Instantboard](https://chatgpt.com/plugins/plugin_asdk_app_6abd7a05028c81918b4873ea1a2dd3da)** — Manage cards and columns
+- **[Instantly.ai](https://chatgpt.com/plugins/plugin_asdk_app_6a0c111db3e081918e05f333267f98ef)** — Find leads Instantly
+- **[Instao - Marchés publics](https://chatgpt.com/plugins/plugin_asdk_app_6abd6e00ee1c819191080c91026b8304)** — Trouvez et préparez vos offres
+- **[InstaPods](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d2929ab481919f0f3c64bc4b0ecc)** — Deploy and manage your apps
+- **[Instatus](https://chatgpt.com/plugins/plugin_asdk_app_6ae8f86e4e308191b7eb60b37d0e357a)** — Status pages and incidents
+- **[Instavar Video Templates](https://chatgpt.com/plugins/plugin_asdk_app_6a6b1dfc6aa08191a2ea114f5560b7d3)** — For use with Remotion
+- **[Instinct MSP Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6ac8ff58786c81918a0119eba5b567f9)** — MSP market intelligence
+- **[instingo - Schritte Challenge](https://chatgpt.com/plugins/plugin_asdk_app_6a2eafd2d4bc8191abac485e43831411)** — Schritte Challenge für Teams
+- **[instore](https://chatgpt.com/plugins/plugin_asdk_app_6aece24f0488819199551cd2a6834ee1)** — Live in-store stock near you
+- **[Instrumentals by Abracadabrax](https://chatgpt.com/plugins/plugin_asdk_app_6ae3219545848191b04216e7b676ef67)** — Instrumental music on demand
+- **[Instrumentl](https://chatgpt.com/plugins/plugin_asdk_app_6a6b9b76fa78819187d0e58b56fa6d20)** — Find, win, and manage grants
+- **[InsumerAPI](https://chatgpt.com/plugins/plugin_asdk_app_6ac02f0983b0819189bdf9074149a9bb)** — Wallet auth for AI agents
+- **[Insurance GPT](https://chatgpt.com/plugins/plugin_asdk_app_69aad7b5a4b8819190e174c77a58ff3f)** — Innovation Meets Insurance
+- **[InsuranceMarket.ae](https://chatgpt.com/plugins/plugin_asdk_app_6ac6375bc7e88191bac4471803000100)** — Car Insurance UAE
+- **[Insuraviews](https://chatgpt.com/plugins/plugin_asdk_app_6ae94489e8d8819199c31e7be7d34e20)** — Search insurance filings
+- **[InsurConnect](https://chatgpt.com/plugins/plugin_asdk_app_6a45356288848191b37d050335cd839d)** — Find licensed insurance agents
+- **[InsurWatch](https://chatgpt.com/plugins/plugin_asdk_app_6adc12150fd481918546cc04b87e4225)** — Compare car insurance prices
+- **[Intake – Client Docs](https://chatgpt.com/plugins/plugin_asdk_app_6ac92858ecd8819191a2cd698939b98f)** — Collect client docs and forms
+- **[Intakra](https://chatgpt.com/plugins/plugin_asdk_app_6abfd6d36fa881919105bcb36257a64b)** — Find accounts worth a look
+- **[Intapp Celeste](https://chatgpt.com/plugins/plugin_templated_apps_6a892d6c4df08191bd32d876917d1912)** — Automate firm workflows
+- **[Integra](https://chatgpt.com/plugins/plugin_asdk_app_6aee5b099968819192f47482605ac92f)** — AI agents for calls and chat
+- **[Integration Helper by RV](https://chatgpt.com/plugins/plugin_asdk_app_6acf10ea9c3c81919aa5d2dc8d22e24e)** — SAP integration AI assistant
+- **[IntelCue](https://chatgpt.com/plugins/plugin_asdk_app_6a6dc91907c08191b8634b76a0f844b1)** — Track markets and competitors
+- **[InteliDress](https://chatgpt.com/plugins/plugin_asdk_app_6ad62d01beec8191a387069cfbc97791)** — Style outfits from your closet
+- **[Intelli](https://chatgpt.com/plugins/plugin_asdk_app_6abd397e157c8191b8d23121d78383f3)** — Manage customer engagement
+- **[Intelligo](https://chatgpt.com/plugins/plugin_asdk_app_6a29789ca628819184deddfa6379f8c6)** — Due Diligence Analysis
+- **[IntelliGoal](https://chatgpt.com/plugins/plugin_asdk_app_6abeebd21a44819190ce891c352d29e8)** — Match evidence, made clear
+- **[Intelligro](https://chatgpt.com/plugins/plugin_asdk_app_6ae01276283481918d0b33bff57227c2)** — Workforce decision engine
+- **[Intellist](https://chatgpt.com/plugins/plugin_asdk_app_6abae4413e3081918405ceab7eafccca)** — Find anything in your home
+- **[Intellistrata](https://chatgpt.com/plugins/plugin_asdk_app_6a55df0728f081919ea4075fd792a748)** — Manage strata information
+- **[IntelliTailor Size Finder](https://chatgpt.com/plugins/plugin_asdk_app_6aff637df7f8819197794996cb490ac1)** — Clothing size finder
+- **[Intellzia](https://chatgpt.com/plugins/plugin_asdk_app_6b0eb7627bcc819199f42c22676eb6c2)** — Explore Intellzia modules
+- **[IntellziaOne](https://chatgpt.com/plugins/plugin_asdk_app_6ade55e3ad0481919aa65f4621ad3249)** — Use your Intellzia modules
+- **[Intensive Lessons](https://chatgpt.com/plugins/plugin_asdk_app_6af8bcbe66a8819192e0235184d66de4)** — Live UK driving course prices
+- **[Intentwise](https://chatgpt.com/plugins/plugin_asdk_app_6a8d9bbb9684819195fcc416c1137c1f)** — Analyze, manage ads and retail
+- **[Interactify Beta](https://chatgpt.com/plugins/plugin_asdk_app_6ac0233b46d0819181f3cbf88e7e3d14)** — H5P activities in ChatGPT
+- **[Interactive Brokers (IBKR)](https://chatgpt.com/plugins/plugin_asdk_app_69bc11db874881918718abaca20b68ce)** — Analyze global markets
+- **[Interestnaut](https://chatgpt.com/plugins/plugin_asdk_app_6a8246417f0c8191acf85a7f6cac08c2)** — Find what to watch, read, play
+- **[Interior Company](https://chatgpt.com/plugins/plugin_asdk_app_6a7ead58b7388191ae4d48a3d09018ce)** — Design Your Home with AI
+- **[Interior Design](https://chatgpt.com/plugins/plugin_asdk_app_6aecbd26df2c8191a2d34e35c0c27639)** — Redesign any room in a style
+- **[InterMIND](https://chatgpt.com/plugins/plugin_asdk_app_6ae6f61bffc08191b5a99ae7b0de99f3)** — Meetings, recaps, chats, files
+- **[Intermittent Demand Forecast](https://chatgpt.com/plugins/plugin_asdk_app_6af8dcff00748191bfc9e47f9e854fd7)** — Intermittent Demand Forecast
+- **[Intern](https://chatgpt.com/plugins/plugin_asdk_app_6aa859e991fc81919adbe66355256273)** — Build private team sites
+- **[International Date Lab](https://chatgpt.com/plugins/plugin_asdk_app_6af174ce23048191891b70cd6960f0dd)** — International Date Lab
+- **[International Postcode Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b12a97793d48191839d8f57da5869a2)** — Look up postal code areas
+- **[International School Fees](https://chatgpt.com/plugins/plugin_asdk_app_6acff53e4a948191933d375ccf6064c3)** — International school fees
+- **[InternationalCall.co](https://chatgpt.com/plugins/plugin_asdk_app_6affd728f990819186970fd62a2d5c5c)** — Dial any country correctly
+- **[Internet Computer (ICP)](https://chatgpt.com/plugins/plugin_asdk_app_6acc9f589e548191a4ffa5a30842ac2d)** — Chat with your ICP apps
+- **[InternetData](https://chatgpt.com/plugins/plugin_asdk_app_6acf4061581c8191a113796b35d99bae)** — Look up IPs, ASNs and domains
+- **[Internshala](https://chatgpt.com/plugins/plugin_asdk_app_695f41bcf9c48191936f395f1be1ee08)** — Find internships & jobs
+- **[IntervalCoach](https://chatgpt.com/plugins/plugin_asdk_app_6a840aef28e0819183576d59093a1883)** — Plan and adjust your training
+- **[Interview Feedback Extractor](https://chatgpt.com/plugins/plugin_asdk_app_6a1fdd66c9fc81919bf49f27278aa5f6)** — Extract feedback fields
+- **[Interview Prep DB](https://chatgpt.com/plugins/plugin_asdk_app_6ad91b3581048191aec964f4b033521a)** — Real SWE interview questions
+- **[Interview STAR Evidence](https://chatgpt.com/plugins/plugin_asdk_app_6ad20ea0ce548191979f59898770b510)** — Build a clear interview story
+- **[Interview Trix](https://chatgpt.com/plugins/plugin_asdk_app_6a958ce566248191845ad01d7943d356)** — Build Resumes and Interviews
+- **[Interview100x](https://chatgpt.com/plugins/plugin_asdk_app_6ae150fc75988191bb2f30b58da3e3b9)** — Plan and practise interviews
+- **[Interviewa](https://chatgpt.com/plugins/plugin_asdk_app_6ae1bef501d881919cedd8b59ab6544a)** — Hiring and interview practice
+- **[intervl](https://chatgpt.com/plugins/plugin_asdk_app_6acfa52093888191b8da3867cb242b96)** — Plan workouts. Ride them.
+- **[Intevie](https://chatgpt.com/plugins/plugin_asdk_app_698bfe3e1d248191a34d4085a79e145e)** — Manage hiring workflows
+- **[Intrasistema](https://chatgpt.com/plugins/plugin_asdk_app_6ad550e2c5248191b55a4d2a02211a7b)** — Gestión y Productividad ERP
+- **[Intrix](https://chatgpt.com/plugins/plugin_asdk_app_6af9521f1fe88191af14a573e055ffe6)** — Draft and track company tasks
+- **[Intro Maker by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14e30ec2f48191b716260af849ec7d)** — Create video intros in chat
+- **[Intropic](https://chatgpt.com/plugins/plugin_asdk_app_6a918d3c4ed881919107b0851181aef5)** — Access Intropic products
+- **[Introw PRM](https://chatgpt.com/plugins/plugin_asdk_app_69f48b88c8e081918d23136b35a0b9eb)** — #1 AI Partner Portal
+- **[Introwise](https://chatgpt.com/plugins/plugin_asdk_app_6adf77b96c108191b7e8ca24a430385d)** — Manage sessions & clients
+- **[Intuizi](https://chatgpt.com/plugins/plugin_asdk_app_6ab5004a37dc81918472cf526729e745)** — Build and activate audiences
+- **[Invent](https://chatgpt.com/plugins/plugin_asdk_app_6abca58771988191bdd223caead83a8d)** — Your customer inbox, in chat
+- **[Inventory App Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b11a28af8bc81919b2bf948bac35692)** — Inventory and reorder planner
+- **[Inventory Flow](https://chatgpt.com/plugins/plugin_asdk_app_6b103565cbfc819182729f84aebaa4b5)** — Manage van and store stock
+- **[Inventory Reorder Planner](https://chatgpt.com/plugins/plugin_asdk_app_6b05ac0ab8888191ae0eddc059a0bf91)** — Estimate inventory reorder
+- **[Inventory Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6b02c9777464819182ad9660a2bb5d3e)** — Stock levels and reordering
+- **[Inventory Turnover Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b06f84c6fd0819181c3d54abcdc0747)** — Inventory turns & days on hand
+- **[invest-like](https://chatgpt.com/plugins/plugin_asdk_app_6aef66e3b7a4819181bd247b8d5a547c)** — Stocks explained simply
+- **[Investboard](https://chatgpt.com/plugins/plugin_asdk_app_6acd243688888191a3eda79bea1ca0d0)** — Second brain for investing
+- **[InvestmentIQ](https://chatgpt.com/plugins/plugin_asdk_app_69d0102fb7e88191a96ca4811f80327d)** — Plan, Project & Grow Wealth
+- **[InvestmentIQ](https://chatgpt.com/plugins/plugin_asdk_app_6ae75e70c1d881918b1ca5a00f7cbbe0)** — Plan, Project & Grow Wealth
+- **[Investminder](https://chatgpt.com/plugins/plugin_asdk_app_6af2a22db0a481919e52dc5ef314d5f2)** — Stock Research & Backtesting
+- **[InvestorLists](https://chatgpt.com/plugins/plugin_asdk_app_6ad99bde538c8191b5ddffb9558d89a8)** — Find investors for your round
+- **[InvestorPA](https://chatgpt.com/plugins/plugin_asdk_app_6ad15fc4c5808191a3f3ca01d1cbab19)** — ASX announcements and events
+- **[Investorstack](https://chatgpt.com/plugins/plugin_asdk_app_6b0a71c79f208191a919e0443e54422e)** — Indian and US stock research
+- **[Investra](https://chatgpt.com/plugins/plugin_asdk_app_69f30f8bfa6881919a553653ec86f9cd)** — Find and analyze properties
+- **[INVIAN VEKTOR](https://chatgpt.com/plugins/plugin_asdk_app_6aef9669e6a4819186bb2c4c9c70425e)** — Planeje mídia OOH no Brasil
+- **[INVICTUS: Bible Study & Faith](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d633d574819183e033e8ca8594ce)** — Christian guidance & support
+- **[invideo](https://chatgpt.com/plugins/plugin_asdk_app_6943c531f50c8191b40bcd2ca978c780)** — Edit videos & motion graphics
+- **[invinoveritas](https://chatgpt.com/plugins/plugin_asdk_app_6a163d939968819198315647797d30b3)** — Second opinion before you act
+- **[invisit](https://chatgpt.com/plugins/plugin_asdk_app_6aebaaed4aa88191af0b5caaddf2c74f)** — Privacy-friendly web analytics
+- **[Invitation Maker by Monipix](https://chatgpt.com/plugins/plugin_asdk_app_6b14e13439408191bcdf9c2abc7a08de)** — Custom event invitation cards
+- **[Invitations by MegaScenes](https://chatgpt.com/plugins/plugin_asdk_app_6ae3199ddbb88191bae6d53daa462954)** — Invitations and cards
+- **[Invitazo](https://chatgpt.com/plugins/plugin_asdk_app_6acff85e0300819197c2e9f8460d0ac0)** — Digital invitations
+- **[InviteBatch](https://chatgpt.com/plugins/plugin_asdk_app_6af899d4ce208191a0f8846f40f9d8d1)** — Print and post invitations
+- **[Invited](https://chatgpt.com/plugins/plugin_asdk_app_6ad28dc7ae04819198719af470f2f599)** — Your AI profile
+- **[InviteKit Calendar Files](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d4f1b9648191994bb562731aab89)** — .ics files & calendar links
+- **[Invitio](https://chatgpt.com/plugins/plugin_asdk_app_6aea0f93299c819197ee5105bc5fba3b)** — Check RSVPs for your events
+- **[Inviton](https://chatgpt.com/plugins/plugin_asdk_app_697a3574a13c8191bbcd8463f03e91d3)** — Discover real-world events
+- **[Invo Plus](https://chatgpt.com/plugins/plugin_asdk_app_6aba3140e9e48191b13f30c5621f51cf)** — Manage products and pages
+- **[Invoa](https://chatgpt.com/plugins/plugin_asdk_app_6ad433b6c1e88191b8dbeb99f78486a0)** — Invoicing & LHDN e-invoices
+- **[Invoice Discount Window](https://chatgpt.com/plugins/plugin_asdk_app_6af801ad32908191868faeb6cb66aa63)** — Invoice Discount Window
+- **[Invoice Due Date Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b070986b5d48191bf65b19153271e45)** — Calculate invoice deadlines
+- **[Invoice Generator](https://chatgpt.com/plugins/plugin_asdk_app_6afc35add66c8191b06a12b600dedd2d)** — Invoices with the math done
+- **[Invoice Generator by FieldHive](https://chatgpt.com/plugins/plugin_asdk_app_6ac525c0863481919695d00687fb6a89)** — Invoice template, tax and PDF
+- **[Invoice Line Reconciliation](https://chatgpt.com/plugins/plugin_asdk_app_6ad1f34b92348191a873ff56ae35763e)** — Check invoice line totals
+- **[Invoice Master](https://chatgpt.com/plugins/plugin_asdk_app_6af3682b43808191a14c66688e8decc9)** — Review invoices and payments
+- **[Invoice Table](https://chatgpt.com/plugins/plugin_asdk_app_6acbe0a95eac8191aef6f34ab7222a4f)** — Review invoices and export CSV
+- **[InvoiceCraft AI](https://chatgpt.com/plugins/plugin_asdk_app_69f60c0bac548191b9782333ea1cbe2e)** — Create service invoices
+- **[InvoiceIQ by Analytos Labs](https://chatgpt.com/plugins/plugin_asdk_app_6a9fc977245081919f6d259f6dfd555c)** — AI AP & AR invoice automation
+- **[InvoiceParser Pro](https://chatgpt.com/plugins/plugin_asdk_app_6ac8f14a399c8191a1f4bf85d88855c1)** — Invoice to Excel, math checked
+- **[InvoicePig](https://chatgpt.com/plugins/plugin_asdk_app_6ad096211b4c81918e1fbd059dfba11e)** — Generate invoice PDFs
+- **[InvoiceVista Invoice Maker](https://chatgpt.com/plugins/plugin_asdk_app_6abf9b92429081918d72aeb25daf55d8)** — Invoice revenue and aging
+- **[InvoicifyAI](https://chatgpt.com/plugins/plugin_asdk_app_6abdd2cc785481918e0ba75823665356)** — Invoices, CRM & AI calls
+- **[Invoicing.plus](https://chatgpt.com/plugins/plugin_asdk_app_6adf9ccf7b108191b35883a4eb2a8648)** — Consultez votre activité
+- **[Invoisata](https://chatgpt.com/plugins/plugin_asdk_app_6ac7b99d09d48191862132a0d8aebd8a)** — Create invoices by chatting
+- **[invoiso](https://chatgpt.com/plugins/plugin_asdk_app_6ac33abef47c81918a0b708d3cba2c08)** — Invoicing and bookkeeping
+- **[Invoist](https://chatgpt.com/plugins/plugin_asdk_app_6ac12e472b1081918c31e5019b6841e4)** — Draft invoices from your work
+- **[involve.me](https://chatgpt.com/plugins/plugin_asdk_app_6af1d278ce5c81919e6a88bf24f6f051)** — Lead Capture, AI CRM & Emails
+- **[IOConnex Document Converter](https://chatgpt.com/plugins/plugin_asdk_app_6ad943ea6cc881919f7e9e2f02bb7ef4)** — Convert PDFs, images & sheets
+- **[IOConnex Price Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6ad950e2a43c819192136fbbe1104903)** — Live prices & affiliate links
+- **[IOConnex Web Search](https://chatgpt.com/plugins/plugin_asdk_app_6ad9241c1cc8819183bda5ed88c69a3c)** — Web search and clean page text
+- **[IOL invertironline](https://chatgpt.com/plugins/plugin_asdk_app_6a207f00eed0819181227b2ea257ff0b)** — Trade Argentine investments
+- **[Ionian & Aegean Holidays](https://chatgpt.com/plugins/plugin_asdk_app_69f20172f20c819194e829ef847c9d11)** — Find Greek island holidays
+- **[ioreum Saju · 이오름 사주](https://chatgpt.com/plugins/plugin_asdk_app_6abd2f4ab4f88191a550f684f101daf1)** — Saju charts · 사주 만세력·토정비결
+- **[IP Author](https://chatgpt.com/plugins/plugin_asdk_app_6acdeed3e32881919c3e323d1707f755)** — Patent search and analysis
+- **[IP Origin Check](https://chatgpt.com/plugins/plugin_asdk_app_6b0998820064819180c2522ba4c06669)** — IP location, owner and abuse
+- **[iPaper.ai](https://chatgpt.com/plugins/plugin_asdk_app_6af99ea2ee888191bef586b53da64867)** — Explore interactive research
+- **[IPGeolocation.io](https://chatgpt.com/plugins/plugin_asdk_app_6afc2913b1108191afc897369753ac7a)** — IP Geolocation & Threat Intel
+- **[iPify](https://chatgpt.com/plugins/plugin_asdk_app_6a9171441c08819198c4f48bf5a9b2e3)** — Patent & design cost simulator
+- **[IPinfo](https://chatgpt.com/plugins/plugin_asdk_app_6ae327ae8e3481918b207ad663e4615a)** — IP geolocation and privacy
+- **[iPlanner](https://chatgpt.com/plugins/plugin_asdk_app_6adf072133d88191a294a9e7ab6220fc)** — Design your house from chat
+- **[iPlugin 2048: Sliding Puzzle](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ad5c4b988191890de787c696814a)** — Merge tiles and get 2048 hints
+- **[iPlugin Checkers: Star Board](https://chatgpt.com/plugins/plugin_asdk_app_6adda915c2c08191b86a9faad4b25e5b)** — Play 1v1 Chinese checkers
+- **[iPlugin Chess: Chess Coach](https://chatgpt.com/plugins/plugin_asdk_app_6adb1e238e2c81919a6d695b22605499)** — Play chess and train endgames
+- **[iPlugin Crossword: Puzzle Lab](https://chatgpt.com/plugins/plugin_asdk_app_6ae07f1632d4819184515fd0931d3074)** — Make and solve crosswords
+- **[iPlugin Gomoku: Five in a Row](https://chatgpt.com/plugins/plugin_asdk_app_6adab427991c81918e55c7fe9d9a629c)** — Play five in a row vs ChatGPT
+- **[iPlugin Junqi: Military Chess](https://chatgpt.com/plugins/plugin_asdk_app_6addd60e9f50819198f626d29df87476)** — Play face-up Chinese Junqi
+- **[iPlugin Reader: Web Novels](https://chatgpt.com/plugins/plugin_asdk_app_6afda83d8cd88191bae6f411e140132f)** — Read web novels from sources
+- **[iPlugin Stocks: Market Tracker](https://chatgpt.com/plugins/plugin_asdk_app_6afda9a0166c8191a646215cb418b59e)** — Track stocks, ETFs, and news
+- **[iPlugin Weiqi: Go Board Game](https://chatgpt.com/plugins/plugin_asdk_app_6addfd15be588191bd2fbb97cd6cd297)** — Play 19×19 Go against ChatGPT
+- **[iPlugin Xiangqi: Chinese Chess](https://chatgpt.com/plugins/plugin_asdk_app_6b0589617ad8819182f9aa45f3db9d57)** — Play and analyze Chinese chess
+- **[IPOInsider](https://chatgpt.com/plugins/plugin_asdk_app_6ab68848daa081918d90e99879353167)** — IPO market data
+- **[IPRally](https://chatgpt.com/plugins/plugin_asdk_app_6abfa623ec188191ad59d2016ca78f5e)** — Search and analyze patents
+- **[IPRwise](https://chatgpt.com/plugins/plugin_asdk_app_6add4fdcfe108191b262e938b47ad7a1)** — Sourced IP rules and attorneys
+- **[IPscreener](https://chatgpt.com/plugins/plugin_asdk_app_6acf995e625481918ee00ebd0cab3754)** — Patent and 3GPP search
+- **[IQ Score](https://chatgpt.com/plugins/plugin_asdk_app_6ac655468af08191a18fe5ac571ef27f)** — Beyond yield. Check quality.
+- **[IQ Sell My Car](https://chatgpt.com/plugins/plugin_asdk_app_6a62b10073ec819199be3554af80408d)** — Value and sell your car
+- **[IQLand](https://chatgpt.com/plugins/plugin_asdk_app_6a3bfcb949948191a2016f5cd5235b59)** — Real-estate dev intelligence
+- **[iqobi](https://chatgpt.com/plugins/plugin_asdk_app_6ae239d2993c8191938b7505e06e6c8a)** — Deploy apps to iqobi
+- **[IQRush](https://chatgpt.com/plugins/plugin_asdk_app_6a70e2487aac8191b2403901fefc4c74)** — Measure AI search visibility
+- **[iQuota](https://chatgpt.com/plugins/plugin_asdk_app_6ae4649370048191bbe0d2aeec9af81f)** — Book independent hotels direct
+- **[IRCODE](https://chatgpt.com/plugins/plugin_asdk_app_6ac436e459c8819189c318c838d9d1fa)** — Identify and register images
+- **[iReside](https://chatgpt.com/plugins/plugin_asdk_app_6af3bc3ca204819188e289ab8a72b0f6)** — Residency & visa day tracker
+- **[Ireum — your name in Korean](https://chatgpt.com/plugins/plugin_asdk_app_6afb2c52d97c81919f786f7c2b273a15)** — Hangul spelling & Korean names
+- **[iRide360](https://chatgpt.com/plugins/plugin_asdk_app_6aff9150ef5c8191b0f59c0abf50e604)** — Book LA chauffeur rides
+- **[IRIS AI](https://chatgpt.com/plugins/plugin_asdk_app_6a26f50be0a4819192d2b41a57d790a4)** — Fetch Iris data outside IRIS
+- **[Irish Legal Assistant](https://chatgpt.com/plugins/plugin_asdk_app_6addd2d4fe608191a2e8fe628bd75048)** — Irish law research, not advice
+- **[Irish Tax Hub](https://chatgpt.com/plugins/plugin_asdk_app_6a8930848280819191e64b9edb841d41)** — Irish tax tools and guidance
+- **[IRM365](https://chatgpt.com/plugins/plugin_asdk_app_6ace0b943bd881918ec65b1db2b39c08)** — Your real-estate CRM in chat
+- **[Iron Fit You](https://chatgpt.com/plugins/plugin_asdk_app_6afc170485b88191b9203c4effd67dd2)** — Workout & activity history
+- **[Ironclad Contracts](https://chatgpt.com/plugins/plugin_asdk_app_69f0f2e2c7708191b18a9940856fa450)** — Contract Search + obligations
+- **[IronGenie](https://chatgpt.com/plugins/plugin_asdk_app_6ac076f535f48191b7088c2f9d6008eb)** — Plan and log your training
+- **[Ironwork](https://chatgpt.com/plugins/plugin_asdk_app_6af789f438b0819190e4b271d8769fb9)** — Your strength training log
+- **[iryo](https://chatgpt.com/plugins/plugin_asdk_app_6acc8bd9ad348191827abe07336ed33d)** — High-speed trains in Spain
+- **[is it DNS?](https://chatgpt.com/plugins/plugin_asdk_app_6ace1029a7b881918c4dfe83ab893fdf)** — Live DNS checks, public seats
+- **[Is It Down? Availability Check](https://chatgpt.com/plugins/plugin_asdk_app_6a4d0a2713b8819190c1b0859af479d8)** — Detect website outage status
+- **[Is It Legit by M8ven](https://chatgpt.com/plugins/plugin_asdk_app_69d31de2c5c88191863aad8eca5a7e7d)** — Know who you are buying from
+- **[Is It Safe To Travel?](https://chatgpt.com/plugins/plugin_asdk_app_695b033d7c888191a792484bc36b35ef)** — Check official travel advice
+- **[Is This AI Agent Safe?](https://chatgpt.com/plugins/plugin_asdk_app_6abfb96a8634819198453ac640a5b22d)** — Safety verdicts on AI agents
+- **[isango!](https://chatgpt.com/plugins/plugin_asdk_app_69d60e34d5188191b0c97f43f6fb2b01)** — Discover tours and activities
+- **[ISBN ISSN ORCID Validator](https://chatgpt.com/plugins/plugin_asdk_app_6b07913998c481918f036ce706c8a049)** — Check research ID digits
+- **[ISBN Validator](https://chatgpt.com/plugins/plugin_asdk_app_6b06691c0bf48191aa7b97c556d5b639)** — Check and convert ISBNs
+- **[iscabox](https://chatgpt.com/plugins/plugin_asdk_app_6af9f0c456c8819189d60674888df754)** — Fishing guides in Brazil
+- **[iScanner](https://chatgpt.com/plugins/plugin_asdk_app_6945225ed2ac8191af0797f089642e79)** — Scan & make PDF files
+- **[ISG3 - Credit Mastery](https://chatgpt.com/plugins/plugin_asdk_app_6ae1019f333c8191af1ce38e0fa04a81)** — Explore classes and trainers
+- **[isGenAI](https://chatgpt.com/plugins/plugin_asdk_app_6ad9205e82f48191b18a43bf8a3e331c)** — Check content for AI evidence
+- **[Ishigaki Ferries & Islands](https://chatgpt.com/plugins/plugin_asdk_app_6af0138fc89c8191a08ee5c5e73a0f22)** — Island hopping day planner
+- **[iShoppi](https://chatgpt.com/plugins/plugin_asdk_app_6ad127d029808191b3b08c51ecb3d367)** — Create your online store
+- **[ISI Markets](https://chatgpt.com/plugins/plugin_asdk_app_6ae0a624cee4819186b818c05fdf2e61)** — Global data and intelligence
+- **[ISMS Copilot](https://chatgpt.com/plugins/plugin_asdk_app_6aec7d6e36d08191bceff4b029d8af55)** — Compliance and GRC specialist
+- **[Isoligne](https://chatgpt.com/plugins/plugin_asdk_app_6abfd990c3c8819184bbde832dc72250)** — Verified company data
+- **[Isometric](https://chatgpt.com/plugins/plugin_asdk_app_6aa029cdfb988191acc771f518d6fddd)** — Work with Certify and Registry
+- **[Isotope Count Correction](https://chatgpt.com/plugins/plugin_asdk_app_6af7af8efdb481919766d67032299f35)** — Isotope Count Correction
+- **[Israir](https://chatgpt.com/plugins/plugin_asdk_app_6a00c08cf99081918e9e35635beb69af)** — Find flights and vacations
+- **[ISS Pass Times](https://chatgpt.com/plugins/plugin_asdk_app_6b11eeb7ca6881919dc9022776d52a3c)** — Upcoming ISS overpasses
+- **[IssueBadge](https://chatgpt.com/plugins/plugin_asdk_app_6ac9b9756f24819193137ed384235413)** — Issue certificates by chat
+- **[IsThisSpam](https://chatgpt.com/plugins/plugin_asdk_app_6a97ec2b72fc8191a8486f4890f93dc6)** — Check scam signals
+- **[ISZ 仕訳AI (Shiwake AI)](https://chatgpt.com/plugins/plugin_asdk_app_6af852458b0c8191914f91cc8568d34a)** — 日本の税務・会計の計算ツール
+- **[Italic](https://chatgpt.com/plugins/plugin_asdk_app_6ac53c0590448191b7d1d4b8f194d0d8)** — Your Italic library in ChatGPT
+- **[italki language learning](https://chatgpt.com/plugins/plugin_asdk_app_6948af96247c81919904f9478c34334f)** — Find tutors, classes & tests
+- **[Itau Beneficios](https://chatgpt.com/plugins/plugin_asdk_app_6a67c80860bc819190da0c261ccf33cc)** — Tus experiencias y descuentos
+- **[ITB Scholar](https://chatgpt.com/plugins/plugin_asdk_app_6af6cb9047a88191bfeec20d20356412)** — Discover ITB research
+- **[Itcons.app Work Reports](https://chatgpt.com/plugins/plugin_asdk_app_69e608274ea4819184d0815dbfd3e657)** — view your work reports
+- **[item](https://chatgpt.com/plugins/plugin_asdk_app_6a59217663bc8191a9f4c742e98b4326)** — Search, analyze, manage CRM
+- **[iter0](https://chatgpt.com/plugins/plugin_asdk_app_6ac2c11cf34c8191b0c9ae98bf57cdea)** — AI site & business builder
+- **[Iterate](https://chatgpt.com/plugins/plugin_asdk_app_6ab15200ea7881918d13d3d0f1c9ab9d)** — Create surveys, find insights
+- **[Itha](https://chatgpt.com/plugins/plugin_asdk_app_6abe35ff86c081918451acbf71899b33)** — Industrial & robotics vendors
+- **[Ithaca Travel](https://chatgpt.com/plugins/plugin_asdk_app_6adc28de61f8819185e70892a1d2238e)** — Book hotels direct, pay less
+- **[Ithildim](https://chatgpt.com/plugins/plugin_asdk_app_6adb55009c048191a12fcc90b728e6d1)** — Agent-Readiness Scan for shops
+- **[Ithy Research Library](https://chatgpt.com/plugins/plugin_asdk_app_6adef7c1496c8191a60dcc2ed1ce8aae)** — Explanations with sources
+- **[ITIN.com](https://chatgpt.com/plugins/plugin_asdk_app_6aebd0c93bec8191bbf05d6ca445bc73)** — Check if you need an ITIN
+- **[itinovo CRM](https://chatgpt.com/plugins/plugin_asdk_app_6ae5fd2892b081918a6c3011b4ca9251)** — The travel agency CRM
+- **[itmly](https://chatgpt.com/plugins/plugin_asdk_app_6aff8d6385948191a41b027c5e10f325)** — Your catalogue, in the chat.
+- **[itsMong](https://chatgpt.com/plugins/plugin_asdk_app_6b017ae70c348191bc4e37ba40ec27d3)** — Discover meaning in music
+- **[itsmysite.ai](https://chatgpt.com/plugins/plugin_asdk_app_6b0b48d634408191a999a7ff4dc54cf4)** — Build and host personal sites
+- **[iubenda: Privacy compliance](https://chatgpt.com/plugins/plugin_asdk_app_6a62159630d881919ab1101759de4943)** — Policies, terms, cookie banner
+- **[IURA](https://chatgpt.com/plugins/plugin_asdk_app_6ae2e690c2748191bcf1f8189f4e19cd)** — Legal research across Europe
+- **[iusLink](https://chatgpt.com/plugins/plugin_asdk_app_6ad48489adb48191ba2de1e576902ccf)** — Swiss statutes and case law
+- **[Ivon](https://chatgpt.com/plugins/plugin_asdk_app_6a719e57bc588191b23f121169433524)** — Rent Beach Baby Outdoor Party
+- **[IVP.ai](https://chatgpt.com/plugins/plugin_asdk_app_6aee10b0d9a0819180079eecf048be81)** — Ask your IVP.ai data anything
+- **[iwafu Events](https://chatgpt.com/plugins/plugin_asdk_app_6ad229be2614819194735f96038c515c)** — Discover events in Japan
+- **[iwantmyname Domain Search](https://chatgpt.com/plugins/plugin_asdk_app_6ac51d4a265481918941736047ee6e4c)** — Check domain name availability
+- **[IXA.RO - Comparator de preturi](https://chatgpt.com/plugins/plugin_asdk_app_6acf1e1dd0d48191be593ffba433c710)** — Compare prices in Romania
+- **[ixigo](https://chatgpt.com/plugins/plugin_asdk_app_69cbdba270288191b7815a464959de9f)** — Find Flights, Hotels and more
+- **[Ixpenz](https://chatgpt.com/plugins/plugin_asdk_app_6acbd17ecfec8191823e224ed9529d72)** — Household money notebooks
+- **[iZap](https://chatgpt.com/plugins/plugin_asdk_app_6ada4d2c35f08191a9d0b6954a73dbaa)** — Manage your WhatsApp business
+- **[iZap](https://chatgpt.com/plugins/plugin_asdk_app_6a259d81ab048191b479aaddf47d0276)** — Manage your WhatsApp business
+- **[Izborna mapa BiH](https://chatgpt.com/plugins/plugin_asdk_app_6ac6cc427d5481918855c0067b5972d0)** — BiH election results, mapped
+- **[IZeat](https://chatgpt.com/plugins/plugin_asdk_app_6ad21f70bd548191b7bb3c7e180e8771)** — Calorie tracker you talk to
+- **[Izifete](https://chatgpt.com/plugins/plugin_asdk_app_6a7380d05fac8191b6082b0a30b278fc)** — Find event vendors nearby
+- **[izmigo: İzmir Taksi Uygulaması](https://chatgpt.com/plugins/plugin_asdk_app_6af0bb5364c08191b8ad6a99f4fdee66)** — İzmir taksi ve ücret tahmini
+- **[iZop](https://chatgpt.com/plugins/plugin_asdk_app_6ac85cb3ec00819192f40ad78808c024)** — Social media workspace
+- **[IZOProfil.com](https://chatgpt.com/plugins/plugin_asdk_app_6ae8cdb12f148191a34caa52f27a5e43)** — Building materials catalog
+- **[IZOProfil.eu](https://chatgpt.com/plugins/plugin_asdk_app_6ae8cbbbd4f4819189a6d042de736214)** — Building materials catalog
+- **[IZOProfil.net](https://chatgpt.com/plugins/plugin_asdk_app_6ae8ceca1a848191a871bebf54d4c05e)** — Building materials catalog
+- **[IZOProfil.org](https://chatgpt.com/plugins/plugin_asdk_app_6ae8ce4953f8819195396fae8fab7a53)** — Building materials catalog
+- **[IZOProfil.pl](https://chatgpt.com/plugins/plugin_asdk_app_6ae8cb58980c8191bd91075e7a969868)** — Building materials catalog

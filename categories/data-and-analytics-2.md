@@ -1,0 +1,118 @@
+# Data & Analytics plugins for ChatGPT (1001–1110)
+
+1,110 plugins in the **Data & Analytics** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category) · Pages: [1](data-and-analytics.md) · **2**
+
+- **[Adzviser Pipedrive](https://chatgpt.com/plugins/plugin_asdk_app_6abf4b437d08819180f51fc1c867f8ab)** — Talk to your Pipedrive data
+- **[SolarScope](https://chatgpt.com/plugins/plugin_asdk_app_6ad503a4afd481918a5b83a5ffe7278a)** — Screen US sites for solar
+- **[blü](https://chatgpt.com/plugins/plugin_asdk_app_6adb91dd95d0819199cc8f4912174d6e)** — Campaign status and results
+- **[方睿科技 FUNRAISE TW REAL ESTATE](https://chatgpt.com/plugins/plugin_asdk_app_6aee724a986481919a95516df77b930b)** — Taiwan real estate data
+- **[Nevvi](https://chatgpt.com/plugins/plugin_asdk_app_6afb948ee824819182b6e716cb9b76e2)** — Medicare market intelligence
+- **[GovClipping](https://chatgpt.com/plugins/plugin_asdk_app_6af9bd80ea588191952b9e9889e03f05)** — Institutional monitoring
+- **[GovBot Weather, Water & Floods](https://chatgpt.com/plugins/plugin_asdk_app_6b0737f750b08191addc29cc4ee0bcd3)** — Weather and water evidence
+- **[GovBot Data Catalogs & Stats](https://chatgpt.com/plugins/plugin_asdk_app_6b02fce337288191b3b40c8260ed7e04)** — Public data research briefs
+- **[Adworkin](https://chatgpt.com/plugins/plugin_asdk_app_6b0ab28661e48191975737eee0ba52a3)** — Store sales and ad analytics
+- **[England Planning Constraints](https://chatgpt.com/plugins/plugin_asdk_app_6b11d286cd58819197303469416dec3c)** — Find public planning records
+- **[Convert Experiences](https://chatgpt.com/plugins/plugin_asdk_app_6aee0362be808191aacbf9e07c9af94d)** — Plan and analyze A/B tests
+- **[Fospha \[North & South America\]](https://chatgpt.com/plugins/plugin_asdk_app_6ad5cba5fb748191be4370524313db68)** — Ask, answer, act on your data.
+- **[CSV Data Profiler](https://chatgpt.com/plugins/plugin_asdk_app_6b059d55a8ac81919c3804e75b6441a8)** — Check CSV quality and ranges
+- **[Adzviser The Trade Desk](https://chatgpt.com/plugins/plugin_asdk_app_6adfd83abecc8191813f5f0c8e03af38)** — Talk to your TTD data
+- **[Nesika Price Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6ac4fba018c881919ff16417ede0a531)** — Track competitor prices
+- **[Roiva](https://chatgpt.com/plugins/plugin_asdk_app_6aecd23b06b08191b03d268d93967728)** — AI initiative costs and ROI
+- **[CiteLadder](https://chatgpt.com/plugins/plugin_asdk_app_6b04f8e29ee481919d3827248811c8f4)** — AI search visibility analytics
+- **[Earlflow](https://chatgpt.com/plugins/plugin_asdk_app_6ab4fe980b58819186582088e566f2bf)** — Analyze store profit and ads
+- **[Promvia](https://chatgpt.com/plugins/plugin_asdk_app_6ae77088781881919bc4fa61e639e946)** — AI search visibility tracking
+- **[Country Trade Indicators](https://chatgpt.com/plugins/plugin_asdk_app_6b0dda8795d08191a4faeb67915a4a27)** — Compare country trade data
+- **[Microstat](https://chatgpt.com/plugins/plugin_asdk_app_6a8afe41762c8191b94a36f6267181b5)** — Social media stats and posts
+- **[Causilo](https://chatgpt.com/plugins/plugin_asdk_app_6afe59dbe6a08191a7f79e89da7761de)** — Predict new rows from examples
+- **[AEO Checker](https://chatgpt.com/plugins/plugin_asdk_app_6afe249fb6848191880e0ec69d643e52)** — Check pages for answer engines
+- **[Grocery Price History](https://chatgpt.com/plugins/plugin_asdk_app_6b0877bba2e88191be1c79b5a376a9fe)** — Compare recorded prices
+- **[ClosedLoop AI](https://chatgpt.com/plugins/plugin_asdk_app_6adad89860b881918553fa7ca235cb64)** — Know what to build next
+- **[Kitabh - منصة كتابة](https://chatgpt.com/plugins/plugin_asdk_app_6adb446480908191995fa8f8c485820e)** — Your newsletter, in numbers
+- **[Vehicle Fuel Economy Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b1194412a3881919fcd16c05a516ebc)** — Compare official MPG ratings
+- **[Adzviser X Ads](https://chatgpt.com/plugins/plugin_asdk_app_6ae01cdf08148191b398d838c26c1302)** — Talk to your X Ads data
+- **[Daily Command](https://chatgpt.com/plugins/plugin_asdk_app_6a563d3b76d48191813a111ffd7b5e0a)** — Daily Command
+- **[Henneth](https://chatgpt.com/plugins/plugin_asdk_app_6ac5e86356b08191a8b94e0a3af1f53c)** — Your brand’s LLM layer
+- **[Fundraise Up for Organizations](https://chatgpt.com/plugins/plugin_asdk_app_6ac65f5d798481918e01e0acb1ea51f1)** — Fundraising insights
+- **[Adzviser MNTN](https://chatgpt.com/plugins/plugin_asdk_app_6abde614f118819192b0e27dc2d5e1e2)** — Talk to your MNTN CTV data
+- **[Tennsa OS](https://chatgpt.com/plugins/plugin_asdk_app_6af35303b79c819195ba1aec0edbfc2e)** — Your daily business briefing
+- **[Pug](https://chatgpt.com/plugins/plugin_asdk_app_6af72bdabb608191b3fcd1b20baa12bc)** — Ask your product analytics
+- **[Verso](https://chatgpt.com/plugins/plugin_asdk_app_6ac5fac7c7f48191a455c29dc7f44c4a)** — AI customer research insights
+- **[Pushrank](https://chatgpt.com/plugins/plugin_asdk_app_6acd23af3a0c8191948474a5b21861a7)** — Analyze your SEO opportunities
+- **[Horizon Mapper](https://chatgpt.com/plugins/plugin_asdk_app_6b001aea31408191ae5fb1c187538067)** — Population around an address
+- **[Adynamite](https://chatgpt.com/plugins/plugin_asdk_app_6ace623793008191b7919f74c165cd59)** — Marketing analytics and ads
+- **[SightShark](https://chatgpt.com/plugins/plugin_asdk_app_6b07db0288e48191862aee0199f8b769)** — Agency ad and marketing data
+- **[데이터와통찰](https://chatgpt.com/plugins/plugin_asdk_app_6b0f85a415d88191aafeadbfaceb4465)** — 한국 공공데이터를 AI에 연결
+- **[Doitforme Shift](https://chatgpt.com/plugins/plugin_asdk_app_6adb372105ec8191a6990fd9312f5caa)** — Google Ads, Meta Ads, GA4, GTM
+- **[ancoreMind](https://chatgpt.com/plugins/plugin_asdk_app_6afbfd97b264819180b1fcd8ec3e9619)** — Ask and build in Qlik apps
+- **[Mktly](https://chatgpt.com/plugins/plugin_asdk_app_6ac7618f16608191aac973687771d948)** — Google marketing data in chat
+- **[OptimizeGEO](https://chatgpt.com/plugins/plugin_asdk_app_6b04a47b4fe48191bcaa6ab61320706a)** — Read GEO dashboard insights
+- **[Norg.AI Retrievability AEO GEO](https://chatgpt.com/plugins/plugin_asdk_app_6ad81f35d2ac81919d7f401df99b1030)** — Make your website AI-readable
+- **[WhyIQ Insights](https://chatgpt.com/plugins/plugin_asdk_app_6b0edbece9bc8191bcc4b81bf13dc23c)** — AI visibility & CRO analytics
+- **[OrthoGraph Cloud](https://chatgpt.com/plugins/plugin_asdk_app_6b0f339393b48191b970710917bd8948)** — Analyze your building data
+- **[Bispoke for Amazon Sales & Ads](https://chatgpt.com/plugins/plugin_asdk_app_6afd6638f674819184cf730af48f6380)** — Seller Central, Vendor Central
+- **[Semantika](https://chatgpt.com/plugins/plugin_asdk_app_6ac91cf126a88191b7678024b67787a9)** — Monitor brand visibility in AI
+- **[Voris - Human & AI Analytics](https://chatgpt.com/plugins/plugin_asdk_app_6a70ad3d28dc8191a5d74a5133a0fe60)** — Full Insights Your Dashboards
+- **[中央社新聞 CNA TAIWAN NEWS](https://chatgpt.com/plugins/plugin_asdk_app_6a86bb362da0819196ad522b5a73ce3b)** — Taiwan CNA news
+- **[KRBase](https://chatgpt.com/plugins/plugin_asdk_app_6af2cd7c0424819183b2572a2f006dcf)** — Polish company registries
+- **[SearchRank AI Reranker](https://chatgpt.com/plugins/plugin_asdk_app_6b11a661314c8191894717e6ba682773)** — Rank passages by relevance
+- **[UK Electricity Tariff Rates](https://chatgpt.com/plugins/plugin_asdk_app_6b11dd35861c8191bebe8ac3f822295d)** — Read public Octopus rates
+- **[CivicAtlas Disaster Records](https://chatgpt.com/plugins/plugin_asdk_app_6b11ba71b26481918f5480bdef9f437e)** — Find US disaster declarations
+- **[eSIMCompare](https://chatgpt.com/plugins/plugin_asdk_app_6b07a671dedc819195e20b18c3348f44)** — Compare travel eSIM plans
+- **[CSV Column Profiler](https://chatgpt.com/plugins/plugin_asdk_app_6b072a166b148191b8eec9a631327b88)** — Summarize columns in CSV
+- **[Click Clarity AI](https://chatgpt.com/plugins/plugin_asdk_app_6b0471a7d3f08191b54cd1478fae87da)** — Ads and analytics data
+- **[Laurence](https://chatgpt.com/plugins/plugin_asdk_app_6af3bee116fc8191821b46739c952de8)** — Your Amazon ads and sales
+- **[DBHub](https://chatgpt.com/plugins/plugin_asdk_app_6ae1cb4b9e9081919207d48ea2e044b9)** — Analyze your e-commerce data
+- **[Feedbaq](https://chatgpt.com/plugins/plugin_asdk_app_6abd6cf6a55c8191bd281de4ffa0fc69)** — Collect and analyze feedback
+- **[GrowSEB](https://chatgpt.com/plugins/plugin_asdk_app_6af14281c948819181250c9c818f40fd)** — SEO rankings, audits and more
+- **[Reva Intel](https://chatgpt.com/plugins/plugin_asdk_app_6aee1c011eb8819188617b9794a43b9b)** — Vacation rental BI & revenue
+- **[TenderGraph](https://chatgpt.com/plugins/plugin_asdk_app_6aedade7eb4c81918047bed142cae696)** — Find public-sector tenders
+- **[KissMyPost Audience Research](https://chatgpt.com/plugins/plugin_asdk_app_6ae9b3bfccf48191af5886bdaa5cc48a)** — Reddit & subreddit analytics
+- **[Soradar](https://chatgpt.com/plugins/plugin_asdk_app_6ae37a9ebf20819198d4120047339600)** — Public social media data
+- **[WeProfit](https://chatgpt.com/plugins/plugin_asdk_app_6ac8398efe208191891895e386fc40b7)** — Store profit and ad analytics
+- **[Adzviser Pinterest Ads](https://chatgpt.com/plugins/plugin_asdk_app_6ae009047f5c819186bd986b3e4b53d9)** — Talk to Pinterest Ads data
+- **[TrafficBud](https://chatgpt.com/plugins/plugin_asdk_app_6ada275db30c8191888278a24149a24e)** — SEO and AI-visibility audits
+- **[Segwise](https://chatgpt.com/plugins/plugin_asdk_app_6ac52077e6288191addc25b9c48c3ff9)** — Analyze and generate ads
+- **[Builbi](https://chatgpt.com/plugins/plugin_asdk_app_6adbbd2c01988191a2b29ac205e4d9c4)** — Fairfield County real estate
+- **[Adyntel](https://chatgpt.com/plugins/plugin_asdk_app_6aeba5c1e3188191aa2f036e5937befe)** — Ads any company is running
+- **[Generative Engine Optimization](https://chatgpt.com/plugins/plugin_asdk_app_6afad47aaa248191a896b2c0e024728a)** — Get quoted by AI assistants
+- **[Pathmonk](https://chatgpt.com/plugins/plugin_asdk_app_6af5b7e005c48191897b74221eea059d)** — Website analytics and uplift
+- **[Credible](https://chatgpt.com/plugins/plugin_asdk_app_6af40e4c018481919fcbb87f18d8c0a5)** — The AI Analytics Engine
+- **[FirmenData](https://chatgpt.com/plugins/plugin_asdk_app_6af44a6d8dd08191ad51c29fea1e2deb)** — DE, AT and CH company data
+- **[Chartbrew](https://chatgpt.com/plugins/plugin_asdk_app_6ae99c7a16908191931a52f0510df2b6)** — Explore data and create charts
+- **[Nova for Amazon](https://chatgpt.com/plugins/plugin_asdk_app_6ad6067bd360819187a6b26d333e8adf)** — Your Amazon P&L and ads data
+- **[Adzviser Search Console](https://chatgpt.com/plugins/plugin_asdk_app_6abd954a4e3c8191985245f32d9fd913)** — Talk to your Google SEO data
+- **[Tume AI](https://chatgpt.com/plugins/plugin_asdk_app_6ac7f99232d4819188dc51fbaf0a8bf9)** — Find energy markets data
+- **[Adzviser Google My Business](https://chatgpt.com/plugins/plugin_asdk_app_6ae009f23f308191b4aee5b43e0214a8)** — Talk to Business Profile data
+- **[ThoughtMetric](https://chatgpt.com/plugins/plugin_asdk_app_6ad666499ac881919f8856ed4cd0318b)** — Marketing attribution insights
+- **[Adzviser Omnisend](https://chatgpt.com/plugins/plugin_asdk_app_6adfe883fe5c8191a7882598db2a4537)** — Talk to your Omnisend data
+- **[Attest](https://chatgpt.com/plugins/plugin_asdk_app_6ae0bf5fdf64819192a6d39bd6257dca)** — Query your Attest research
+- **[Dinn Pharma Stock](https://chatgpt.com/plugins/plugin_asdk_app_6abd29bdb5208191ba26bda3cadc6a9a)** — Real-time stock availability
+- **[DataSelf](https://chatgpt.com/plugins/plugin_asdk_app_6abeaae4be90819191efd21818ecda67)** — Explore your business data
+- **[Adzviser Marketo](https://chatgpt.com/plugins/plugin_asdk_app_6abf51bfc0148191b969420c9448f1ee)** — Talk to your Marketo data
+- **[Adzviser BigCommerce](https://chatgpt.com/plugins/plugin_asdk_app_6ae0018f0dd48191a0d072b0ab6d3c5e)** — Talk to your BigCommerce data
+- **[Infinite Audience](https://chatgpt.com/plugins/plugin_asdk_app_6ae7992bc8848191b3d6676e3a2d4ae6)** — Explore audience intelligence
+- **[barocline](https://chatgpt.com/plugins/plugin_asdk_app_6af4aa32880c8191b0199575f2fab970)** — Weather and climate answers
+- **[KOL Roster](https://chatgpt.com/plugins/plugin_asdk_app_6b0b0a91a7408191a323c4c8c709913e)** — Diabetes and metabolic KOLs
+- **[AdAce for Google Ads and Meta](https://chatgpt.com/plugins/plugin_asdk_app_6abcdcb6c2c08191a3c25dadefbe653a)** — Compare campaign spend and CPA
+- **[ClickMagick](https://chatgpt.com/plugins/plugin_asdk_app_6af222e4b0988191bb2fff81e5fb8493)** — Ask about ads in plain English
+- **[Odyssey Signal](https://chatgpt.com/plugins/plugin_asdk_app_6af357df9b9c8191888e1ba937bb05c2)** — Your brand tracking data
+- **[Noibu](https://chatgpt.com/plugins/plugin_asdk_app_6ada68616590819197685ef0b29787d2)** — Ecommerce insights and fixes
+- **[Adzviser Campaign Manager 360](https://chatgpt.com/plugins/plugin_asdk_app_6ae0179178b08191a2d2e64d70984207)** — Talk to your CM360 data
+- **[Cite42](https://chatgpt.com/plugins/plugin_asdk_app_6ac415667b1481918bdc4f420d4ad54f)** — AI visibility and SEO data
+- **[Optimal Sports Projections](https://chatgpt.com/plugins/plugin_asdk_app_6abe8b2e7c6c8191ac85f1c7b513740b)** — Stats & fantasy projections
+- **[TrueWatch](https://chatgpt.com/plugins/plugin_asdk_app_6ae1616a99e08191a4cb4cd4986f6757)** — Query observability data
+- **[Serpel](https://chatgpt.com/plugins/plugin_asdk_app_6acadba455548191b8171f050fa13f61)** — SEO rankings and audits
+- **[Lucen](https://chatgpt.com/plugins/plugin_asdk_app_6abd6c806df88191af6651382390fd12)** — Marketing Data, Ready
+- **[Flarito](https://chatgpt.com/plugins/plugin_asdk_app_6ae2411b40cc8191b701ca1b5d006d78)** — Creator analytics and SEO
+- **[Brand UP](https://chatgpt.com/plugins/plugin_asdk_app_6ad9a496b1348191a4feea7a1488d76f)** — Analyze AI search visibility
+- **[Onda: хиты конкурентов](https://chatgpt.com/plugins/plugin_asdk_app_6aeb81dd1b7c819181b65e7757a05dd2)** — Ролики, которые выстрелили
+- **[US Public Water System Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b11d88755288191a53c9df2d8865ec7)** — Look up EPA water system IDs
+- **[European Accommodation Nights](https://chatgpt.com/plugins/plugin_asdk_app_6b0df3ebed08819199c7d01bb9a155c8)** — Compare monthly tourist nights
+- **[GovBot Public Record Briefs](https://chatgpt.com/plugins/plugin_asdk_app_6af9ac752ce88191b35ab3e1cac39ffd)** — Dated records with evidence
+- **[World Bank Project Finder](https://chatgpt.com/plugins/plugin_asdk_app_6b11df56730c81919dc3b321ae893f33)** — Find World Bank projects
+- **[kwrds.ai Search Volume Checker](https://chatgpt.com/plugins/plugin_asdk_app_6aff408b519c81918d8c059839cb98fe)** — Search volume by keyword
+- **[Sigma](https://chatgpt.com/plugins/plugin_templated_apps_6a9b05b3b5e0819197d074e79dfc2e8d)** — Build and explore your data
+
+Pages: [1](data-and-analytics.md) · **2**

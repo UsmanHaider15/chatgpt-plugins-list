@@ -1,0 +1,155 @@
+# ChatGPT plugins: names in other scripts
+
+149 entries, A to Z. Snapshot: 8 December 2026.
+
+[← README](../README.md) · [0-9](0-9.md) · [A (1)](a-1.md) · [A (2)](a-2.md) · [B](b.md) · [C (1)](c-1.md) · [C (2)](c-2.md) · [D](d.md) · [E](e.md) · [F](f.md) · [G](g.md) · [H](h.md) · [I](i.md) · [J](j.md) · [K](k.md) · [L](l.md) · [M](m.md) · [N](n.md) · [O](o.md) · [P (1)](p-1.md) · [P (2)](p-2.md) · [Q](q.md) · [R](r.md) · [S (1)](s-1.md) · [S (2)](s-2.md) · [T](t.md) · [U](u.md) · [V](v.md) · [W](w.md) · [X](x.md) · [Y](y.md) · [Z](z.md) · [Other](other.md)
+
+- **[(주)대성주방 MES](https://chatgpt.com/plugins/plugin_asdk_app_6adb240966b4819190b31039e33512fb)** — (주)대성주방 MES 데이터를 권한에 맞게 조회합니다.
+- **[(주)한산테크 MES](https://chatgpt.com/plugins/plugin_asdk_app_6adb4b2ecd848191bcec9e81921bf23b)** — (주)한산테크 MES 데이터를 권한에 맞게 조회합니다.
+- **[\[cafeteria\]](https://chatgpt.com/plugins/plugin_asdk_app_6ac4462efc348191904cb83f2512125e)** — Gen Next consumer insights
+- **[@imqueue](https://chatgpt.com/plugins/plugin_asdk_app_6a6f945292888191a7d77db4893f8520)** — Search docs, scaffold code
+- **[&Open](https://chatgpt.com/plugins/plugin_asdk_app_6afe39862fb48191b0edcded24e4021b)** — Manage campaign gifts
+- **[#memory](https://chatgpt.com/plugins/plugin_asdk_app_6ac4738acb6c81918bd5e5f033ed87e9)** — Recall for you and your agent
+- **[% Arabica UAE](https://chatgpt.com/plugins/plugin_asdk_app_698cee7c18848191b0568392d52f01ed)** — Order % Arabica coffee UAE
+- **[🪞MIRRORBOT™](https://chatgpt.com/plugins/plugin_asdk_app_6ab93cfb9b608191850f091d615b686f)** — Etsy demand pattern analysis
+- **[$nipp](https://chatgpt.com/plugins/plugin_asdk_app_6a672a39d7708191a7b22fff8cbc6c4e)** — Find Deals. Earn Rewards.
+- **[äkkilähdöt.fi](https://chatgpt.com/plugins/plugin_asdk_app_6ae47ee954c8819193f2c042a695f433)** — Äkkilähdöt ja pakettimatkat
+- **[Árverésindex](https://chatgpt.com/plugins/plugin_asdk_app_6af8a247451881918664200ae6eb83d0)** — Hungarian property auctions
+- **[ČESKÉREALITY.cz](https://chatgpt.com/plugins/plugin_asdk_app_6b0ee87f6c6c8191a09cac68a19fdc8c)** — Hledejte reality v ChatGPT.
+- **[Čtení Faktur](https://chatgpt.com/plugins/plugin_asdk_app_6ae1d2d9354c819182322a6e034352c1)** — Czech invoices and statements
+- **[Écran Papier](https://chatgpt.com/plugins/plugin_asdk_app_6ae39e4e4490819190e21d42ee950eed)** — Pilote tes écrans e-paper
+- **[İçtihad AI](https://chatgpt.com/plugins/plugin_asdk_app_6ae2a92660f081919defe749a2b4bf83)** — Turkish case law and statutes
+- **[İhracat Cep Asistanı](https://chatgpt.com/plugins/plugin_asdk_app_6aa1b1cff3608191b61b88970592e894)** — Ihracat & ihracat tools
+- **[İsveç Ehliyet](https://chatgpt.com/plugins/plugin_asdk_app_6ac95b2efc3481919ba80b55926697d7)** — Türkçe ehliyet teori asistanı
+- **[İyi Gelir](https://chatgpt.com/plugins/plugin_asdk_app_6ad088ca101881918f754a0246357885)** — Turkish mutual fund data
+- **[Škrtica](https://chatgpt.com/plugins/plugin_asdk_app_6af4daed6bdc8191973f9d2b591fb7c6)** — Uporedi cijene u BiH
+- **[Οργάνωση ταξιδιού: πρόγραμμα](https://chatgpt.com/plugins/plugin_asdk_app_6af27350646c81919c8cc48c6d3ed826)** — Πολυήμερα ταξίδια, μέρα μέρα
+- **[Брендовий AI Creator](https://chatgpt.com/plugins/plugin_asdk_app_6b102eae20a08191b15b15ff18801d97)** — AI-реклама: сценарії та ідеї
+- **[Диалоги нутрициолога](https://chatgpt.com/plugins/plugin_asdk_app_6ad9e36a07bc8191b6299e8fa3048f42)** — Service dialogue workbook
+- **[ЗУЕСно](https://chatgpt.com/plugins/plugin_asdk_app_6ae771a2377881918d7330ad83633ca1)** — Bulgarian condominium help
+- **[Кредитний помічник CreditKasa](https://chatgpt.com/plugins/plugin_asdk_app_6ae33ee4d8ac81918bd16a6eb5a7942e)** — Розрахунок платежів CreditKasa
+- **[Мастер-сценарист 2.0](https://chatgpt.com/plugins/plugin_asdk_app_6af1b7d9751c81919096f108c002ae39)** — Сценарий, раскадровка, монтаж
+- **[НейроКарусели](https://chatgpt.com/plugins/plugin_asdk_app_6adcee9c7e308191ba1cace4f1431eb5)** — AI-карусели в стиле 2026
+- **[Нейронка Ася](https://chatgpt.com/plugins/plugin_asdk_app_6aba3d58b8088191bdfc8cf10e1121e2)** — Контент и стратегии
+- **[НПА РК — Zañ men tärtıp](https://chatgpt.com/plugins/plugin_asdk_app_6ad8ea047be08191bcceaf03fbfe3916)** — Законы Казахстана
+- **[Планер прогрева Альбины и Нади](https://chatgpt.com/plugins/plugin_asdk_app_6ad3716a829081918f1586d7c79a5263)** — Сценарии и план по дням
+- **[Подорожі: планувальник поїздок](https://chatgpt.com/plugins/plugin_asdk_app_6af27468aa2c819193785146a2e5aec3)** — Маршрут поїздки на кілька днів
+- **[Путешествия: план поездки](https://chatgpt.com/plugins/plugin_asdk_app_6ae11806bacc8191bf548006c9d59523)** — Маршруты на несколько дней
+- **[Реалистимо](https://chatgpt.com/plugins/plugin_asdk_app_6a0ccec2e2cc819184dcad41939f77cb)** — Realestate properties Bulgaria
+- **[Сопровождение клиента](https://chatgpt.com/plugins/plugin_asdk_app_6ad3713213808191b0411f49985cb39f)** — Сопровождение шаг за шагом
+- **[Стратег контента нутрициолога](https://chatgpt.com/plugins/plugin_asdk_app_6ad61f492db08191a7a4acef9354662a)** — Content plans and calendar
+- **[СтэшМи](https://chatgpt.com/plugins/plugin_asdk_app_6ad5d0e42650819197c2c183beacb8d2)** — Your saved posts as lists
+- **[המפצחת](https://chatgpt.com/plugins/plugin_asdk_app_6ace67b2d9788191b9526a964961aa7b)** — לחלץ רעיון ולכתוב בקול שלך
+- **[ושיננתם.AI](https://chatgpt.com/plugins/plugin_asdk_app_6af5a3905a348191b01b36d1577ccd43)** — לימוד ושינון מקורות תורניים
+- **[חשמלינק](https://chatgpt.com/plugins/plugin_asdk_app_6aa583fd0db081919ad974b71b6008d0)** — Compare Israeli power plans
+- **[יועצת הטיפוח של מאיה](https://chatgpt.com/plugins/plugin_asdk_app_6adb72c168ec8191b1d2e0809ed69232)** — המלצות מתוך הסקירות של מאיה
+- **[לדבר עם הנתונים - חשבוניות](https://chatgpt.com/plugins/plugin_asdk_app_6ae633e920a881919099b780ea44fa25)** — תובנות מתוכנת החשבוניות שלך
+- **[מה ציפיות השכר שלך?](https://chatgpt.com/plugins/plugin_asdk_app_6ab532433ef88191860bbd6bbb848788)** — ציפיות שכר לפי סקרי שכר בישראל
+- **[קבלה ובינה - עוזר לכתבי הסולם](https://chatgpt.com/plugins/plugin_asdk_app_6abbe12ff910819185e1bec466c1963f)** — עוזר ללימוד וחיפוש בכתבי הסולם
+- **[רעיונות לפרויקטים - התקבלת!](https://chatgpt.com/plugins/plugin_asdk_app_6ae04e3f656c8191ba72895b90ce2b18)** — רעיונות לפרויקטים למחפשי עבודה
+- **[תכנון טיולים: מסלול טיול מפורט](https://chatgpt.com/plugins/plugin_asdk_app_6af26f70b7c88191872b48562f568690)** — מתכנן טיולים של כמה ימים
+- **[أرشيف الإسلام](https://chatgpt.com/plugins/plugin_asdk_app_6a6b424fe8208191b541adecfae88653)** — Trusted Quranic resources
+- **[ابن عائشة](https://chatgpt.com/plugins/plugin_asdk_app_6ad9afa9827c8191a1d1e98510cbb4a6)** — Arabic scholarly verification
+- **[المكتبة الشاملة](https://chatgpt.com/plugins/plugin_asdk_app_6aaeb4ec80748191a04b419589144fed)** — Search the Shamela library
+- **[تسبيب](https://chatgpt.com/plugins/plugin_asdk_app_6ad24a6884648191bb4601932a5ee5cb)** — مساعد قانوني سعودي
+- **[دلائل: رفيقك الشرعي الذكي](https://chatgpt.com/plugins/plugin_asdk_app_6ad76c7004848191b566f6ed651459fd)** — Explore and verify sources
+- **[رفيق / Rafiq Agent](https://chatgpt.com/plugins/plugin_asdk_app_6adc916c69f881919e8fed8dc2f95a3b)** — جهّز متجرك وأدِره بالمحادثة
+- **[سيبويه](https://chatgpt.com/plugins/plugin_asdk_app_6af35773ff1c8191a4ceebe0de2fe65a)** — إعراب الجمل والتراكيب
+- **[مخطط رحلات سفر: برنامج سياحي](https://chatgpt.com/plugins/plugin_asdk_app_6af271c93fec8191bdb6d0e5096a7c2b)** — تخطيط رحلة لعدة أيام يوما بيوم
+- **[مداني](https://chatgpt.com/plugins/plugin_asdk_app_6ae0752fe7988191869f5edf6eaf32fe)** — متابعة تناسل الإبل في حلالك
+- **[مساعدي — IB Law](https://chatgpt.com/plugins/plugin_asdk_app_6a684b5e7acc8191812b4811c9d7af91)** — Manage your legal practice
+- **[مكتبة الراجحي الذكية](https://chatgpt.com/plugins/plugin_asdk_app_6ae99963ea8c8191b259838db56b7b74)** — بحث في شرح صحيح مسلم وتنزيله
+- **[교보문고](https://chatgpt.com/plugins/plugin_asdk_app_6a83f294921481919050a1a03952072d)** — Discover Books, Find Your Read
+- **[굿웨어몰 GOODWEAR MALL](https://chatgpt.com/plugins/plugin_asdk_app_6acc4c172010819197d6df08944c6829)** — Shop daily fashion&lifestyle
+- **[낭만만세력](https://chatgpt.com/plugins/plugin_asdk_app_6aed3f8d90648191bdd21d3f75f64c62)** — 정확한 만세력으로 보는 내 사주
+- **[더블유쇼핑](https://chatgpt.com/plugins/plugin_asdk_app_6acdbe530dc881919ff5149890dc3dc3)** — 더블유쇼핑 상품 검색 및 맞춤 추천
+- **[더현대Hi](https://chatgpt.com/plugins/plugin_asdk_app_6ac5e27e2a5c8191aef0fa1b4e7e5a39)** — 상품 추천부터 백화점 브랜드 · 팝업 · 혜택 안내까지
+- **[데이터와통찰](https://chatgpt.com/plugins/plugin_asdk_app_6b0f85a415d88191aafeadbfaceb4465)** — 한국 공공데이터를 AI에 연결
+- **[딜팡](https://chatgpt.com/plugins/plugin_asdk_app_6ac5f3dadb78819193f3dd946f2af0d4)** — 골프 상품 검색
+- **[롯데ON](https://chatgpt.com/plugins/plugin_asdk_app_6acf3525cdb88191a28baf2e92b931e9)** — Brand shopping tailored to you
+- **[마리앤코 스몰웨딩 (marieenco)](https://chatgpt.com/plugins/plugin_asdk_app_6aebcce41ae8819182b0105e03bee5af)** — Small wedding planning & costs
+- **[마이스코어봇](https://chatgpt.com/plugins/plugin_asdk_app_69cc70bd58808191b212d4302922fdd2)** — Find sports match records
+- **[무신사](https://chatgpt.com/plugins/plugin_asdk_app_6948b40904d08191b61d4556e40b1ca9)** — Find by style, pick by reviews
+- **[방위사업 법령 도우미](https://chatgpt.com/plugins/plugin_asdk_app_6a9806652a648191886835ee207cfa44)** — 방위사업 관련 공개 법령과 판례 검색
+- **[법령 맞춤](https://chatgpt.com/plugins/plugin_asdk_app_6b0bdabfd1c48191bfd70acff70cdd4f)** — 문서의 근거 법령을 지금 원문과 맞춰 봄
+- **[별자리 운세박사](https://chatgpt.com/plugins/plugin_asdk_app_6a85aabb74f48191a4071b151ac4a9c3)** — Free AI horoscopes & zodiac
+- **[봄이옴 - 사주·작명·궁합·운세·출산혜택](https://chatgpt.com/plugins/plugin_asdk_app_6ae802138de88191b5801164979d0973)** — 아기 사주·작명·택일·궁합·신년운세·출산 혜택을 카드로
+- **[사주팔자 운세박사](https://chatgpt.com/plugins/plugin_asdk_app_69a97eaa96a08191b6d2057172489626)** — 사주팔자, AI로 해석해드릴게요
+- **[상식이](https://chatgpt.com/plugins/plugin_asdk_app_69abefb403248191a8f9a6a8d2a1604a)** — 일반상식, 초등퀴즈, 독서퀴즈를 한 곳에서
+- **[세계로 네개로 (3or4)](https://chatgpt.com/plugins/plugin_asdk_app_6ae0b6e127908191a5d4b43441ae3ff2)** — 짠 일정을 실제로 갈 수 있는 계획으로
+- **[스마트스토어/ BUYMA 원가계산기](https://chatgpt.com/plugins/plugin_asdk_app_6afea263a2788191bdbf3cf9d029f603)** — 한국 도착원가와 일본 BUYMA 조달원가 계산
+- **[아모레몰 AMORE MALL](https://chatgpt.com/plugins/plugin_asdk_app_697ab8ecb004819180d0e574ba5d4ff8)** — 공식 브랜드 쇼핑부터 스마트 뷰티 케어까지
+- **[애드픽](https://chatgpt.com/plugins/plugin_asdk_app_6ad5ad68ed948191aa8280628cc0b60d)** — Affiliate links and insights
+- **[여행 플래너: 여행 일정 짜기](https://chatgpt.com/plugins/plugin_asdk_app_6af26d1a35b881918086822fa9fb36df)** — 며칠간의 여행 계획, 날짜별로 한눈에
+- **[올리브영](https://chatgpt.com/plugins/plugin_asdk_app_6a3b7442a1388191b547e6e406d181ba)** — Discover beauty, Find yours
+- **[요기요](https://chatgpt.com/plugins/plugin_asdk_app_6944c51054388191a007431b1f1b71b2)** — 배달할 때마다 포인트 적립
+- **[우리 조상 중에 장원급제한 사람 있나? (이음보)](https://chatgpt.com/plugins/plugin_asdk_app_6afe61e478948191a8e28bc837abc58b)** — 누구 조상 벼슬이 더 높을까? 족보와 실록으로 확인
+- **[우리동네GS](https://chatgpt.com/plugins/plugin_asdk_app_6a6966c5f55c81919d7657209faff3e5)** — 우리 일상 속 GS를 더 가깝게
+- **[운세냥이 Unsecat](https://chatgpt.com/plugins/plugin_asdk_app_6ad466acd1fc8191acf238ba6a64042a)** — Your Korean saju birth chart
+- **[웨딩플로우](https://chatgpt.com/plugins/plugin_asdk_app_6ad18a19908481919eb34eae41878a47)** — AI 웨딩플래너와 결혼 준비 관리
+- **[유아이볼 (uibowl)](https://chatgpt.com/plugins/plugin_asdk_app_6ad7611f86e48191883432ee27f19120)** — Find UI/UX design references
+- **[유플러스](https://chatgpt.com/plugins/plugin_asdk_app_6a8d1e50c53c8191b697d613a0f17a3b)** — Find Your U+ Nerget Plan
+- **[이랜드몰 ELAND MALL](https://chatgpt.com/plugins/plugin_asdk_app_69eea11ac5a0819182c2955bde08b54c)** — 사는 즐거움이 있는 이랜드 공식 라이프스타일 몰
+- **[이심통](https://chatgpt.com/plugins/plugin_asdk_app_6a280aac4944819181e5724bbd510ad9)** — 여행 USIM 추천
+- **[전자랜드](https://chatgpt.com/plugins/plugin_asdk_app_69d5dfbbaa3c81918a2a63fe6cf4051d)** — 전문가가 고르고, 혜택은 더하고
+- **[주차장 정보 제공 (주만사)](https://chatgpt.com/plugins/plugin_asdk_app_6ad6f9ee1b78819189fb5c0271748ac6)** — 한국 주차장 정보를 제공합니다.
+- **[줍고 Jupgo](https://chatgpt.com/plugins/plugin_asdk_app_6ad95ae34b348191baa6f66c62397885)** — 법원 경매 물건, 사도 되는지 명세서로 먼저 확인
+- **[찌올림 Jjiolim](https://chatgpt.com/plugins/plugin_asdk_app_6afbbcea996c8191824ce2eeca99076b)** — 민물낚시터 정보·낚시 지수·조황
+- **[청연 (청소연구소)](https://chatgpt.com/plugins/plugin_asdk_app_6ace0483dc708191bf0aec15ea75409d)** — 일상에 도움이 필요한 순간, 청연
+- **[카카오 T 공항가자](https://chatgpt.com/plugins/plugin_asdk_app_6a503d52cae08191b2f6e13084a94642)** — 내게 맞는 공항 이동 방법 찾기
+- **[타로 운세박사](https://chatgpt.com/plugins/plugin_asdk_app_6a84603f469c8191b16d55722c695b7f)** — Free AI Tarot, Drawn by You
+- **[탑텐몰 TOPTEN10 MALL](https://chatgpt.com/plugins/plugin_asdk_app_6adc0c8afff48191a4768713b3e9b4ce)** — Shop daily fashion&lifestyle
+- **[투두게더 TodoGether](https://chatgpt.com/plugins/plugin_asdk_app_6ad2c2e193e481918c004fe2dc1477ee)** — Manage your TodoGether tasks
+- **[트래블마트 AI여행플래너](https://chatgpt.com/plugins/plugin_asdk_app_6ac07352084c81918c96bc07751889ef)** — 항공·호텔·투어 검색 및 예약
+- **[티에이치스터디](https://chatgpt.com/plugins/plugin_asdk_app_6a1c1dd908a4819184b43b373c0ccbb8)** — 티에이치스터디 콘텐츠 조회 서비스
+- **[페이북](https://chatgpt.com/plugins/plugin_asdk_app_6a7955d8a1ec8191a6316ccec9f2e09c)** — 제품을 저렴하게,싸게 구매할 수 있는 쇼핑 딥링크 발급
+- **[플러그 (pluuug)](https://chatgpt.com/plugins/plugin_asdk_app_6ae94621601081919983258ab0028ec9)** — 외주·프로젝트 업체용 영업·정산 CRM
+- **[플러그 견적서](https://chatgpt.com/plugins/plugin_asdk_app_6af5502e34908191a2a6a330abae773b)** — 대화로 견적서를 만들고 PDF로 받기
+- **[하나투어](https://chatgpt.com/plugins/plugin_asdk_app_694345da1de08191b7b3e749526986fc)** — Korea’s Premier Travel Partner
+- **[한국AI통신](https://chatgpt.com/plugins/plugin_asdk_app_6ae3f4f3bfbc8191b722866c372d5b11)** — ChatGPT에서 통화 기록 조회와 AI 전화 대행
+- **[한글파일럿](https://chatgpt.com/plugins/plugin_asdk_app_6af09133ef0c8191970de5cf1fc40715)** — 한글 파일을 ChatGPT에서 바로 열고 수정해요
+- **[현대홈쇼핑](https://chatgpt.com/plugins/plugin_asdk_app_6ad8557bbe408191973d06743a5ec515)** — 쇼핑의 즐거움, 상품 추천부터 방송 편성까지
+- **[エルグラム](https://chatgpt.com/plugins/plugin_asdk_app_6a142346ef9c81918a5dde9f77fb742e)** — Access and search saved data.
+- **[カーリル for AI](https://chatgpt.com/plugins/plugin_asdk_app_6abde75a15d8819181964b194a79af13)** — Search Japanese libraries
+- **[こころぐ](https://chatgpt.com/plugins/plugin_asdk_app_6a572835d4648191b2f880de8ca67113)** — 日記をChatGPTで読み返す
+- **[サッカー競技規則道場](https://chatgpt.com/plugins/plugin_asdk_app_6af6c3b7fb0481919342f4c3aa14a8bd)** — 気になる判定を条文と実例で調べる
+- **[サポットさん](https://chatgpt.com/plugins/plugin_asdk_app_6af3ffe7214481918abf82ea12f53bce)** — 全自動タスク管理アプリ
+- **[さぽマル](https://chatgpt.com/plugins/plugin_asdk_app_6a951249aa6081919202f9b67b0b9d44)** — 食事・運動・体重をChatGPTで管理
+- **[ショート動画屋さん 加盟店サポート](https://chatgpt.com/plugins/plugin_asdk_app_6af04d748e8881919b877dda41e70f85)** — 加盟店の立ち上げ・集客・商談を自店の情報で相談
+- **[トゥーンエル](https://chatgpt.com/plugins/plugin_asdk_app_6ae554ec5f948191b0f08ff426fe7a0f)** — Read Japanese work-life manga
+- **[パークマップ](https://chatgpt.com/plugins/plugin_asdk_app_6b044b38b73c8191ab0cfd070834a1d2)** — とべ動物園のトイレや売店の場所を案内
+- **[ハイドロ栽培ガイド CANNA・Dutch Formula](https://chatgpt.com/plugins/plugin_asdk_app_6b0e82f1b68c819196c47421791e80ec)** — CANNA & Dutch Formula guide
+- **[みまもりウェブ](https://chatgpt.com/plugins/plugin_asdk_app_6ab70e04143881918fe143be3aa4c7aa)** — 話して作った記事をみまもりウェブに下書き保存
+- **[みんなの縦型カレンダー](https://chatgpt.com/plugins/plugin_asdk_app_6ada1c9854488191879ca18179048b52)** — 家族や仲間と共有するカレンダー
+- **[ラクワーク SEO記事作成・競合分析](https://chatgpt.com/plugins/plugin_asdk_app_6afbd3f3f14c8191a0d3ed3d0c09630f)** — 競合調査から構成・執筆・編集まで
+- **[ラッコキーワード](https://chatgpt.com/plugins/plugin_asdk_app_6a7ed9d2070c8191b822a7a4e624e28b)** — キーワード/競合分析ツール（SEO・マーケティング調査）
+- **[三橋式マーケティング戦略構築](https://chatgpt.com/plugins/plugin_asdk_app_6b0b808c8010819191cd6d02f581cc68)** — 戦略設計から販促画像づくりまで一気通貫
+- **[中央社新聞 CNA TAIWAN NEWS](https://chatgpt.com/plugins/plugin_asdk_app_6a86bb362da0819196ad522b5a73ce3b)** — Taiwan CNA news
+- **[久保江勝二 技術顧問・面談窓口（PAGS）](https://chatgpt.com/plugins/plugin_asdk_app_6af4035d17e8819186dea04ba242e6d3)** — AIとセキュリティに強いCTO候補の照会と面談
+- **[今天训练](https://chatgpt.com/plugins/plugin_asdk_app_6a990129e0888191bbeb3edf6e133141)** — 健身训练记录与身体趋势分析
+- **[信息广场](https://chatgpt.com/plugins/plugin_asdk_app_6ab5e80250c08191a93b743bd385d7d6)** — Find businesses and posts
+- **[六分鐘英文閱讀教練](https://chatgpt.com/plugins/plugin_asdk_app_6b07d51478a4819186fad44af681a1c4)** — English reading course coach
+- **[六爻](https://chatgpt.com/plugins/plugin_asdk_app_6a8c0a12d5d48191bdbb9c2634d69456)** — 三枚铜钱起卦，观本卦与变卦
+- **[刀-Katana Japan Stock Screener](https://chatgpt.com/plugins/plugin_asdk_app_6af0b70aad8c8191a1d3fbc9c04a6fd0)** — Screen all Japanese stocks
+- **[受験王](https://chatgpt.com/plugins/plugin_asdk_app_6a09b4723c048191855d2080026dbc75)** — Save custom study questions
+- **[史书馆](https://chatgpt.com/plugins/plugin_asdk_app_6aa066d374ac8191a32cecf44faee423)** — 搜索中国历史、古籍资料与原创历史小说
+- **[大米](https://chatgpt.com/plugins/plugin_asdk_app_6ac0dc3f74c08191a5548d3a87f710ca)** — Manage website operations
+- **[好辦 Haoban](https://chatgpt.com/plugins/plugin_asdk_app_6ae08fb677008191adbbca9bb874e296)** — Quotes, invoices and payments
+- **[学童さがし](https://chatgpt.com/plugins/plugin_asdk_app_6abfc81b3c808191afe55e2a55a76f97)** — Find Tokyo childcare
+- **[実習の味方（認証付き）](https://chatgpt.com/plugins/plugin_asdk_app_6ab9b057a94c8191b377af0c039f36bb)** — 許可ユーザー向けの看護実習サポート
+- **[實價AI](https://chatgpt.com/plugins/plugin_asdk_app_6a23db67c3908191817294f3a04edc75)** — 台灣房價行情
+- **[小テストジェネレーター](https://chatgpt.com/plugins/plugin_asdk_app_6a292802fb6c81918da7450713c607d2)** — Study with word lists
+- **[方睿科技 FUNRAISE TW REAL ESTATE](https://chatgpt.com/plugins/plugin_asdk_app_6aee724a986481919a95516df77b930b)** — Taiwan real estate data
+- **[旅さいふ](https://chatgpt.com/plugins/plugin_asdk_app_6ae854bc610081918fc33b8dea281f0d)** — 旅行の支払いと割り勘を会話で記録
+- **[旅マネ](https://chatgpt.com/plugins/plugin_asdk_app_6aef0e39f2308191be6d103ab49fdefb)** — ChatGPTで相談した旅程を旅マネへ
+- **[旅游攻略：旅行计划与行程](https://chatgpt.com/plugins/plugin_asdk_app_6ae118c874188191aae8710188eb516e)** — 多日旅行，行程按天排好
+- **[旅行計画：旅程と旅のしおり作成](https://chatgpt.com/plugins/plugin_asdk_app_6af272f61664819197edab003a1a7f2d)** — 数日間の旅行プランも、日ごとに整理
+- **[日本の外国人雇用・賃金と単価データ](https://chatgpt.com/plugins/plugin_asdk_app_6b0f2ad949b881918d07185b959b53a1)** — 外国人雇用・賃金・派遣単価の統計
+- **[日本の補助金・公的支援検索](https://chatgpt.com/plugins/plugin_asdk_app_6a9b5a9e8f808191831c8655ee2191ae)** — Find Japanese business grants
+- **[时机智算](https://chatgpt.com/plugins/plugin_asdk_app_6af06ecf537881918debc1f29bd8bc0e)** — BaZi, almanac & divination
+- **[映画館ガイド / Eigakan Guide](https://chatgpt.com/plugins/plugin_asdk_app_6abfdc298c20819192a2d44302a6e7a8)** — Japan cinema showtimes
+- **[死神文章與題庫工具](https://chatgpt.com/plugins/plugin_asdk_app_6af17afb549c81919d1afc383aeb3141)** — Bilingual articles & quizzes
+- **[滴答清单: To-Do List & Calendar](https://chatgpt.com/plugins/plugin_asdk_app_6a87b30329908191837da812ccda47b6)** — Reminder, Planner, Countdown
+- **[禾多移動AviviD.ai](https://chatgpt.com/plugins/plugin_asdk_app_6ab495b76d548191b19e2d62fd7969bf)** — Ads, marketing tools & AI apps
+- **[美驾通 Drivolia](https://chatgpt.com/plugins/plugin_asdk_app_6b07605b386881918eb74f692d8b1630)** — Driver's test prep in Chinese
+- **[金老師解題小幫手](https://chatgpt.com/plugins/plugin_asdk_app_6b05256e37848191bbc133ac4c8f7cdf)** — 資管考題解題：選擇題、名詞定義、申論題

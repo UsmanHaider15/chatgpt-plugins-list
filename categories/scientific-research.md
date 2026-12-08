@@ -1,0 +1,90 @@
+# Scientific Research plugins for ChatGPT
+
+84 plugins in the **Scientific Research** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category)
+
+- **[Undermind](https://chatgpt.com/plugins/plugin_asdk_app_6a60df60877081919ad4a8109d27535d)** — Find and read research papers
+- **[Tamarind Bio](https://chatgpt.com/plugins/plugin_asdk_app_6a5fc156fad88191a3977b60131d7391)** — Protein and molecular design
+- **[Inductive](https://chatgpt.com/plugins/plugin_asdk_app_6a5f875215108191ae5d449352363219)** — State-of-the-art ADMET models
+- **[Proto](https://chatgpt.com/plugins/plugin_asdk_app_6a8a0cf734e48191aec4c958de2d145c)** — Biological AI models and tools
+- **[Pendar](https://chatgpt.com/plugins/plugin_asdk_app_6a8399a0bccc819185d57048383c915c)** — The bigger picture of research
+- **[Peptide Critic](https://chatgpt.com/plugins/plugin_asdk_app_6ab30ea179008191a0890554b69274c7)** — Peptide reviews & prices
+- **[Genomic Intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6a73c480231c819181d7440a0e1499c9)** — DNA sequence analysis with AI
+- **[CoChat](https://chatgpt.com/plugins/plugin_asdk_app_6a4520ab8fe8819197fa1eae319595f1)** — Search and verify papers
+- **[PartnerProf - Quanntum Core](https://chatgpt.com/plugins/plugin_asdk_app_6aa7ad131c4c81918373561ab7de3699)** — Assess state feasibility
+- **[PeptidePrices COA Verifier](https://chatgpt.com/plugins/plugin_asdk_app_6a9b571fb30081919e0bcf355d38d2ba)** — Verify peptide COA evidence
+- **[Arca FDA, Trials & PubMed](https://chatgpt.com/plugins/plugin_asdk_app_6ac02eea72c88191b5d5055189e41db6)** — Public FDA and health records
+- **[SciGrant](https://chatgpt.com/plugins/plugin_asdk_app_6ab77d700b148191a79dc4d2df6babb6)** — 公募要領と様式から研究費申請書を項目ごとに作成
+- **[QualiTaTi](https://chatgpt.com/plugins/plugin_asdk_app_6aa5700e34c0819188953778ed6a74f9)** — Run AI interviews and surveys
+- **[Prognyx oncology intelligence](https://chatgpt.com/plugins/plugin_asdk_app_6aba77466b6c81918296fb39d24e0362)** — Compare oncology trials
+- **[HoldsUp](https://chatgpt.com/plugins/plugin_asdk_app_6ab6a0a4ce3c819190fbf61fff8b496b)** — Podcast claims vs the research
+- **[Litmaps](https://chatgpt.com/plugins/plugin_asdk_app_6ac9343e733c8191b52a7c48308b7992)** — Find and map research papers
+- **[Dopamine Club](https://chatgpt.com/plugins/plugin_asdk_app_6abcfe2cea4c8191a7149cdd0277764b)** — Peptide & nootropic research
+- **[Cypris Q](https://chatgpt.com/plugins/plugin_asdk_app_6acea91147788191a7bfcffa0f2726fc)** — R&D answers grounded in data
+- **[SciDraft](https://chatgpt.com/plugins/plugin_asdk_app_6ac749cf50b88191a9100705191f4445)** — 研究資料から科学論文ドラフトを段落ごとに作成
+- **[Selenium](https://chatgpt.com/plugins/plugin_asdk_app_6ab9f74baee0819183f0a726857cab76)** — Plan chemical synthesis routes
+- **[Helical](https://chatgpt.com/plugins/plugin_asdk_app_6abe37bd8c6c8191afaf84a1b31585b4)** — Bio foundation models
+- **[Synapse](https://chatgpt.com/plugins/plugin_asdk_app_6ac50ea5c0108191a1797178b38efeda)** — Research papers, explained
+- **[Oliver's mTOR Atlas](https://chatgpt.com/plugins/plugin_asdk_app_6ac1e624f2808191afb7e3582f0f2d95)** — mTOR research with evidence
+- **[Biosimulant](https://chatgpt.com/plugins/plugin_asdk_app_6aaf5b60db80819199cdaf5299792763)** — Run and revisit experiments
+- **[Kosmico](https://chatgpt.com/plugins/plugin_asdk_app_6ae2921ec0b881919334933352bd9afc)** — Work with your research
+- **[TrialAgents Intel](https://chatgpt.com/plugins/plugin_asdk_app_6ad4f17c0558819186771da7a1bf9434)** — Sites, PIs, CROs & protocols
+- **[Burette Cloud](https://chatgpt.com/plugins/plugin_asdk_app_6afa3cde24e08191bbed70f1ea784dc3)** — Explore molecular structures
+- **[Tara](https://chatgpt.com/plugins/plugin_asdk_app_6afb5b044b9c819184e9869b6f9ccfcc)** — Explore drug-response data
+- **[TrialAgents Pipeline](https://chatgpt.com/plugins/plugin_asdk_app_6b0600f229fc8191a87f1a26ee8caf51)** — Manage your biotech pipeline
+- **[DOI Citation Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b06fe876b2081918b7fa773f1d4a3d2)** — Find citations by DOI
+- **[Linear Regression Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0774bade7881919ecea9b76ea4548d)** — Fit a line to paired data
+- **[Linear Regression Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b064fc2b28c8191a78f75b75b7cf89f)** — Fit a straight line
+- **[Uncertainty Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0719fc70d4819196c0cbb91d8462ff)** — Repeatability and resolution
+- **[Sample Size Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b07c570138881918d63fde6c8e7742a)** — Plan survey sample sizes
+- **[BSC-MedSpaNER AnotReviewer](https://chatgpt.com/plugins/plugin_asdk_app_6afad797ae0481919dd9426bad763732)** — Review clinical annotations
+- **[Dicty Community Resource](https://chatgpt.com/plugins/plugin_asdk_app_6afa544c84888191b8a2e840d2fe3eea)** — Dicty strains and plasmids
+- **[Citation Deduplicator](https://chatgpt.com/plugins/plugin_asdk_app_6b0765a61d8c81918d522517610ed925)** — Find duplicate citations
+- **[Historical Earthquake Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b085f97e9e88191b6c4af9fc4b92e15)** — Find recorded earthquakes
+- **[Significant Figures Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b0770be5c188191aabc000a048fffe9)** — Count and round sig figs
+- **[Significant Figures Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b07a6d8c3b08191bcac800843ba9fda)** — Count and round decimals
+- **[Unit Converter](https://chatgpt.com/plugins/plugin_asdk_app_6b07e4f24b2481919d9a8f59a9465cb3)** — Convert physical measurements
+- **[DOI Metadata Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b06440331cc8191a9bf90192e113d7b)** — Find publication details
+- **[Dataset Release Review](https://chatgpt.com/plugins/plugin_asdk_app_6b0749be51f08191bd7114757e40e705)** — Check dataset release details
+- **[Earthquake Catalog Search](https://chatgpt.com/plugins/plugin_asdk_app_6b0837df13c88191b39cefb391ccdf65)** — Compare recent quake records
+- **[Earthquake Catalog Search](https://chatgpt.com/plugins/plugin_asdk_app_6b0c0307074481919466d2322f7b01d0)** — Search past USGS earthquakes
+- **[Scientific Notation Converter](https://chatgpt.com/plugins/plugin_asdk_app_6b0654f6a91c819192601c7166159fba)** — Convert scientific notation
+- **[USGS Streamflow History](https://chatgpt.com/plugins/plugin_asdk_app_6b08849c91f48191b13d2cfb70359b22)** — Find daily river flow records
+- **[ISBN ISSN ORCID Validator](https://chatgpt.com/plugins/plugin_asdk_app_6b07913998c481918f036ce706c8a049)** — Check research ID digits
+- **[Measurement Statistics](https://chatgpt.com/plugins/plugin_asdk_app_6b05b609860c8191970724a0c8cfbb10)** — Summarize repeated readings
+- **[Percent Error Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b06b894cb6c8191aa82099432d0c238)** — Compare measured values
+- **[Tolerance Stack Bench](https://chatgpt.com/plugins/plugin_asdk_app_6af177f7478481919f1937ca4dfec452)** — Tolerance Stack Bench
+- **[Solution Dilution Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b07a4b7c2248191aa4d6c1c7c52efcf)** — Convert solution units
+- **[Study Effect Size Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b073e053aa08191885dc2c5306a667c)** — Compare two study groups
+- **[US River Gauge Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0c4961a54c8191998d72bb7a8a08a7)** — River levels and flow
+- **[Solar Wind Observations](https://chatgpt.com/plugins/plugin_asdk_app_6b103fe60fc4819184e496eaa7ec428a)** — NOAA solar wind measurements
+- **[Labric](https://chatgpt.com/plugins/plugin_asdk_app_6b00f8dbd0148191848f119f6352aa15)** — Explore your lab data
+- **[Anyone Can Dock GPT](https://chatgpt.com/plugins/plugin_asdk_app_6b0ce2b0e4948191a74a40461cbb3631)** — Molecular docking for everyone
+- **[Atmospheric CO2 Trends](https://chatgpt.com/plugins/plugin_asdk_app_6b0c787bf4888191b1611f8debcaa498)** — Monthly NOAA CO2 observations
+- **[US Volcano Notice Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b1031b557988191b75515d3015a2263)** — USGS observatory notices
+- **[European Bathing Water Trends](https://chatgpt.com/plugins/plugin_asdk_app_6b0df1b926cc8191be05cbc16e9fb2d6)** — Compare annual water quality
+- **[Greenhouse Gas Trends](https://chatgpt.com/plugins/plugin_asdk_app_6b0dacd1d3fc81919675f6c2beece5a9)** — Compare emissions by economy
+- **[England River Levels](https://chatgpt.com/plugins/plugin_asdk_app_6b0ca839f39c8191bfc6297f4ffde477)** — Find river gauge readings
+- **[Moon Illumination Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0c959e1c148191804ff4d5cc95ba69)** — Hourly Moon phase and distance
+- **[Snowpack History Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0d9ea14e208191bad6015c5cad60f3)** — Compare SNOTEL snow records
+- **[Daily Solar Irradiance Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11d5d33fdc8191ae19c300ca18bb4c)** — Find daily solar radiation
+- **[Research Funder Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0deb04b19481918c5acbfd3505cb79)** — Find research funder IDs
+- **[Exoplanet Catalog Search](https://chatgpt.com/plugins/plugin_asdk_app_6b0c54526078819183aecb72c0a64779)** — Find confirmed exoplanets
+- **[Tide Station Compare](https://chatgpt.com/plugins/plugin_asdk_app_6b08441923348191b52b117618afaf1f)** — Compare NOAA tide predictions
+- **[NSF Research Award Search](https://chatgpt.com/plugins/plugin_asdk_app_6b11cac489f08191a8ceff994b39c367)** — Find NSF research awards
+- **[Tide Prediction Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0bd510fb688191a5d0b0c552e7edd7)** — Find NOAA high and low tides
+- **[Sea Level Trend Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0ca39a1768819181eb67fd8172cdbc)** — Compare NOAA tide-gauge trends
+- **[Volcano Status Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0d78a2196c8191b7fe26f7c22cd2b5)** — Find USGS volcano statuses
+- **[US Historical Weather Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0c860eb494819188dcc7f80ac7c548)** — Compare NOAA daily weather
+- **[Confirmed Exoplanet Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b107c603a208191b9f76ee80c6afdd1)** — Compare confirmed exoplanets
+- **[Species Name Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0d9294a1348191bec074bc7701723f)** — Find accepted scientific names
+- **[DOI Update Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0db34b8a348191a4b4510be550d83a)** — Find publication notices
+- **[ISBN Validator](https://chatgpt.com/plugins/plugin_asdk_app_6b06691c0bf48191aa7b97c556d5b639)** — Check and convert ISBNs
+- **[Proportion CI Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6b065ff109488191b98c10699f04ace0)** — Wilson confidence intervals
+- **[Fireball Event Catalog](https://chatgpt.com/plugins/plugin_asdk_app_6b0f8e3350148191b3614bb93d8e7b75)** — Find historical fireballs
+- **[Buoy Wave and Wind Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b0c6ec9d44481918eba82492d29ab82)** — Find NOAA buoy observations
+- **[Proportion Confidence Interval](https://chatgpt.com/plugins/plugin_asdk_app_6b0780b944b0819196844d4023a8bc54)** — Wilson score interval
+- **[Earthquake Catalog Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b11588c1c988191b8f13d52eb9bdfa4)** — Search USGS earthquake records
+- **[Buoy Observation Lookup](https://chatgpt.com/plugins/plugin_asdk_app_6b105addbb54819193d73e74d1a683ab)** — Read NOAA buoy observations
+- **[Space Weather Kp Monitor](https://chatgpt.com/plugins/plugin_asdk_app_6b0c61ed211c8191a6a091ae6090c041)** — Track planetary Kp activity

@@ -1,0 +1,151 @@
+# Developer Tools plugins for ChatGPT (1001–1143)
+
+1,143 plugins in the **Developer Tools** section of ChatGPT's plugin directory, in the order the directory shows them. Descriptions are each listing's own one-liner. Snapshot: 8 December 2026.
+
+[← All categories](../README.md#browse-by-category) · Pages: [1](developer-tools.md) · **2**
+
+- **[Enoki](https://chatgpt.com/plugins/plugin_asdk_app_6accda3814cc8191a295f30fd83d2692)** — Security testing for AI agents
+- **[Lockbox](https://chatgpt.com/plugins/plugin_asdk_app_6ac51f6433748191a3c8d8d63d601a93)** — E2E-encrypted secret sharing
+- **[Pingpile](https://chatgpt.com/plugins/plugin_asdk_app_6ace30c75cc48191b1f495c0ea476000)** — Uptime and sitemap monitoring
+- **[WebAuthn Client Data](https://chatgpt.com/plugins/plugin_asdk_app_6af76b76e2208191bdc18ca7541d3107)** — WebAuthn Client Data
+- **[SemVer Comparator](https://chatgpt.com/plugins/plugin_asdk_app_6b07266bd31c81918dba3e84ea588bff)** — Compare release versions
+- **[Web App](https://chatgpt.com/plugins/plugin_asdk_app_6b140e05f7508191bc302400749f6a55)** — Plan and start your app
+- **[Monitorable](https://chatgpt.com/plugins/plugin_asdk_app_6af99dd6ccc881918353e4b3f3b81b9d)** — Server health monitoring
+- **[Mobile App](https://chatgpt.com/plugins/plugin_asdk_app_6b140d35b8988191a4ca0a3306ad6695)** — Plan and start your app
+- **[Bolna](https://chatgpt.com/plugins/plugin_asdk_app_6b087be1ebb08191bd22b6b9c09a02b5)** — Voice AI agents and call logs
+- **[Pmitz](https://chatgpt.com/plugins/plugin_asdk_app_6affe79f2df48191b00f51ec8ebced33)** — Entitlements and usage limits
+- **[Codiedev Reports](https://chatgpt.com/plugins/plugin_asdk_app_6abecba03570819191dd8ec4223890de)** — AI engineering metrics
+- **[Keboola](https://chatgpt.com/plugins/plugin_asdk_app_6aea5201a484819193913f20af2723e5)** — Work with your Keboola data
+- **[Trazio Observability/Telemetry](https://chatgpt.com/plugins/plugin_asdk_app_6afe7b355d9881918b7f60602f1077e4)** — Robots, logs, security, video
+- **[Polyline Route Codec](https://chatgpt.com/plugins/plugin_asdk_app_6af776ff67e88191884c3a600b9b5bae)** — Polyline Route Codec
+- **[XSDHub XML validation](https://chatgpt.com/plugins/plugin_asdk_app_6afc3b93a6248191b536f9ecf4856b2e)** — Check XML and e-invoices
+- **[Batch Language Detector](https://chatgpt.com/plugins/plugin_asdk_app_6b122c2fc42081918cc994b5eecde36b)** — Batch text and CSV reports
+- **[Developer Distribution](https://chatgpt.com/plugins/plugin_asdk_app_6afc450ad0948191906568d6b57d9db3)** — What developers read this week
+- **[InfraNest](https://chatgpt.com/plugins/plugin_asdk_app_6af5e043264c81919a7d737a04de07cf)** — Your infrastructure, on call
+- **[Vibe Coding Builders](https://chatgpt.com/plugins/plugin_asdk_app_6aff3b464dd0819195ec033b35eb4f10)** — Find AI builders and launches
+- **[App Builder](https://chatgpt.com/plugins/plugin_asdk_app_6b140d87de9081919700fad9cccf39da)** — Plan and start your app
+- **[NexiaTools Web Audit Suite](https://chatgpt.com/plugins/plugin_asdk_app_6b0f56a4cef88191beed3cedead15550)** — SEO, WCAG & B2B audit tools
+- **[Enclave](https://chatgpt.com/plugins/plugin_asdk_app_6afefa57bae08191a46499109a03e11b)** — Verified security findings
+- **[KiviDB](https://chatgpt.com/plugins/plugin_asdk_app_6afe605b27c481918262b2854ab709e4)** — Run your KiviDB databases
+- **[MailSlurp](https://chatgpt.com/plugins/plugin_asdk_app_6afbd0453ce081918cc7729979ccc15c)** — Email and SMS testing
+- **[Agent Trace Bench](https://chatgpt.com/plugins/plugin_asdk_app_6af42256faac8191bd52d515ef5f4d76)** — Inspect recorded agent spans
+- **[signafAIde](https://chatgpt.com/plugins/plugin_asdk_app_6afb58fba01081918b095206904f3508)** — Audit evidence for AI agents
+- **[Verifyum](https://chatgpt.com/plugins/plugin_asdk_app_6aef139dd7bc819191df221307187a31)** — Private file proofs on Solana
+- **[DS Manager](https://chatgpt.com/plugins/plugin_asdk_app_6ae85faa59b481918826f4883f2490c0)** — Edit shadcn/ui design systems
+- **[Setherion](https://chatgpt.com/plugins/plugin_asdk_app_6ae7652b2cbc81919dea9ad8c880f85f)** — Edit and publish your apps
+- **[SlopClips](https://chatgpt.com/plugins/plugin_asdk_app_6ae369a9579c8191a855017b53700670)** — Submit your slop games
+- **[MiniGrove](https://chatgpt.com/plugins/plugin_asdk_app_6ae12c91fb8c819194a5708dacfb5776)** — Manage your MiniGrove projects
+- **[Appstack](https://chatgpt.com/plugins/plugin_asdk_app_6ad09bae0c44819183df03ad0918b57d)** — Appstack SDK & analytics
+- **[MailVakt](https://chatgpt.com/plugins/plugin_asdk_app_6abfb89ffac08191974f9bef6d5a3cd3)** — Email deliverability checker
+- **[OrbitOrca](https://chatgpt.com/plugins/plugin_asdk_app_6ac5079097988191b170f062f00c4ec1)** — Host and manage your apps
+- **[Web Hoster](https://chatgpt.com/plugins/plugin_asdk_app_6af08b92faec8191990ab5044d33d304)** — Publish sites to your hosting
+- **[Knavigator](https://chatgpt.com/plugins/plugin_asdk_app_6ae96c2918b88191b851da9390bd944d)** — Understand your Knack apps
+- **[Adios.dev](https://chatgpt.com/plugins/plugin_asdk_app_6ac25bd7d6948191a0a1d678a2d0c5c9)** — Build and deploy apps
+- **[Ptally Help](https://chatgpt.com/plugins/plugin_asdk_app_6b0dda1d2b608191921e43da7c4b6157)** — Draft and check rating models
+- **[Donkit](https://chatgpt.com/plugins/plugin_asdk_app_6afc3eaddab88191bcc8bb62d5804a53)** — Build and publish AI agents
+- **[GDPR Privacy Monitor](https://chatgpt.com/plugins/plugin_asdk_app_6afdafb067348191819efa57d8024693)** — Check cookie consent on sites
+- **[Pingram](https://chatgpt.com/plugins/plugin_asdk_app_6ad29fd7019c8191bbd30ec529f5e337)** — Send emails and sms.
+- **[Retool](https://chatgpt.com/plugins/plugin_templated_apps_6aac86278f188191ae6375dedc8db255)** — Build and deploy Retool apps
+- **[Snipara](https://chatgpt.com/plugins/plugin_asdk_app_6ad1cc98caf0819180af4fed0b15cd86)** — Context, workflows and control
+- **[DNS Pilot](https://chatgpt.com/plugins/plugin_asdk_app_6ac079ad82f88191ade560b44f32ef12)** — Check DNS. Inspect samples.
+- **[Kottos AI](https://chatgpt.com/plugins/plugin_asdk_app_6af222349cf0819184057acc1a64e0c2)** — LLM provider prices and speed
+- **[SQL ER Diagram](https://chatgpt.com/plugins/plugin_asdk_app_6b0fece674f481919aec5d108480637f)** — Draw database tables and keys
+- **[Noveum.ai](https://chatgpt.com/plugins/plugin_asdk_app_6b0eac0d1a008191af69c2f9a20d33bf)** — AI reliability and evals
+- **[Cron Schedule Preview](https://chatgpt.com/plugins/plugin_asdk_app_6b070e799d388191b5e44181b0b13bf0)** — Preview upcoming cron runs
+- **[Testiny](https://chatgpt.com/plugins/plugin_asdk_app_6b0562271694819188a6cb1fb0c0f34f)** — Test cases, runs, and results
+- **[Talkif](https://chatgpt.com/plugins/plugin_asdk_app_6af705635a4081919f512bc0558feef2)** — Reach your agents and phone
+- **[Hamming Code Lab](https://chatgpt.com/plugins/plugin_asdk_app_6af7714387988191b38119dd89a7a0b0)** — Hamming Code Lab
+- **[Redocly](https://chatgpt.com/plugins/plugin_asdk_app_6ad620393af88191af4aafc6d67d3780)** — Write, lint and document APIs.
+- **[ColeWorld Readiness Workspace](https://chatgpt.com/plugins/plugin_asdk_app_6ad206f50ca8819182680779925518b5)** — Save readiness reviews
+- **[Locale Number Lab](https://chatgpt.com/plugins/plugin_asdk_app_6af1755aaedc81919ff948c8740eebee)** — Locale Number Lab
+- **[Code Stats](https://chatgpt.com/plugins/plugin_asdk_app_6b0fe9ff6b308191aee46907e6a39b71)** — Count lines by language
+- **[Prerender Buddy](https://chatgpt.com/plugins/plugin_asdk_app_6aaa3cbbcee481919de226883ef64627)** — Review website evidence
+- **[Service Port Registry](https://chatgpt.com/plugins/plugin_asdk_app_6b0dea1cdc508191bbfa8670079a1e03)** — Look up IANA port assignments
+- **[AboutTheApp](https://chatgpt.com/plugins/plugin_asdk_app_6afc6ec96960819196b926eaec7b5658)** — Apps, versions and customers
+- **[AI App Modelune](https://chatgpt.com/plugins/plugin_asdk_app_6afea6d881fc819192b32d47f2c1787c)** — Plan and build AI-powered apps
+- **[방위사업 법령 도우미](https://chatgpt.com/plugins/plugin_asdk_app_6a9806652a648191886835ee207cfa44)** — 방위사업 관련 공개 법령과 판례 검색
+- **[Make My App](https://chatgpt.com/plugins/plugin_asdk_app_6b140dda31848191b1f9a39f2f67f11a)** — Plan and start your app
+- **[DNSSEC Root Anchor Reference](https://chatgpt.com/plugins/plugin_asdk_app_6b0df51df50c8191827d41520b5a5a4a)** — Look up IANA root anchors
+- **[while.sh](https://chatgpt.com/plugins/plugin_asdk_app_6aff264192dc819192f7d686a9468c74)** — Share tools or put them online
+- **[globalize.now](https://chatgpt.com/plugins/plugin_asdk_app_6ac898f227fc8191be2ecf74baba6b14)** — Translate and localize apps
+- **[Uptrack](https://chatgpt.com/plugins/plugin_asdk_app_6ad222f926d88191a58ae6e3838af6b4)** — Uptime monitoring in ChatGPT
+- **[No Code App Builder Tablora](https://chatgpt.com/plugins/plugin_asdk_app_6afea722aaf08191ae6ae026b87d0cf2)** — Build business apps, no code
+- **[ediFabric EDI Toolkit Cloud](https://chatgpt.com/plugins/plugin_asdk_app_6b09b1a10a548191a19d32a2364ae68c)** — Validate and convert X12 EDI
+- **[Tseha](https://chatgpt.com/plugins/plugin_asdk_app_6b0b1e75bc2c819185afddb88b7bb9b0)** — Design system and standards
+- **[Glossa](https://chatgpt.com/plugins/plugin_asdk_app_6ad2768d567c8191a369d9f6e6c79d11)** — Work on your local project
+- **[VibeLaunch](https://chatgpt.com/plugins/plugin_asdk_app_6a9cd8469e70819183924a9764a79b6a)** — Your app. A working link.
+- **[VOOPA Render Check](https://chatgpt.com/plugins/plugin_asdk_app_6afb14f085cc8191b9ea28e48050e2d3)** — Review before you rerender
+- **[SentriSend](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae815ff1481919b7ac31c4a153f6f)** — Check email addresses
+- **[InstaPods](https://chatgpt.com/plugins/plugin_asdk_app_6ac0d2929ab481919f0f3c64bc4b0ecc)** — Deploy and manage your apps
+- **[Rivet](https://chatgpt.com/plugins/plugin_asdk_app_6b0df11bc64c8191b7d9bfc1f0c3e7ff)** — Build with Rivet
+- **[Wolfire Workspace](https://chatgpt.com/plugins/plugin_asdk_app_6aa8c89899a881918862cd7f7f164cc0)** — Game publishing evidence
+- **[OneUptime](https://chatgpt.com/plugins/plugin_asdk_app_6afc222b97b08191b1a09e57e3745841)** — Incidents, monitors and alerts
+- **[Suprsonic](https://chatgpt.com/plugins/plugin_asdk_app_6af9ff1e76e081918df47f6311e24f94)** — Websites, domains, companies
+- **[DarkInvader](https://chatgpt.com/plugins/plugin_asdk_app_6ace59e4f78481919e8dfd31004d95f6)** — External attack surface risks
+- **[Navarch](https://chatgpt.com/plugins/plugin_asdk_app_6abc58b628cc8191a1980830ce48b17b)** — Manage agent-driven projects
+- **[Vibesmonitor](https://chatgpt.com/plugins/plugin_asdk_app_6afe3a598d6c81919fb932f1fa49f0b7)** — All projects. One ops center.
+- **[Klisten AgentScore](https://chatgpt.com/plugins/plugin_asdk_app_6aec396cfbe48191b8fa4a6d1f911837)** — Synthetic activity review
+- **[OMNIGATE — x402 Directory](https://chatgpt.com/plugins/plugin_asdk_app_6af35ce997b481918aabbe7b60d4dbc1)** — Public x402 directory lookup
+- **[Cache Cost Ledger](https://chatgpt.com/plugins/plugin_asdk_app_6af4235aece88191a7d59375fbe7d8c6)** — Model supplied token costs
+- **[SyAuth](https://chatgpt.com/plugins/plugin_asdk_app_6b0ae4bd7f1081918a0bdc2537640279)** — Manage app authentication
+- **[Font Subsetter](https://chatgpt.com/plugins/plugin_asdk_app_6b101049074c819189c6eae20a2abbd4)** — Subset web fonts locally
+- **[SEC API — sec-api.dev](https://chatgpt.com/plugins/plugin_asdk_app_6ae0ef2436ac8191941dae8a4d732669)** — Source-linked SEC filing data
+- **[Overmind](https://chatgpt.com/plugins/plugin_asdk_app_6ac15b203b5c8191a4b2838e75533ea8)** — Train models on your data
+- **[Petri Token Desk](https://chatgpt.com/plugins/plugin_asdk_app_6af8e2a2bfd48191b5ecca0dc3f5f869)** — Petri Token Desk
+- **[fastCRW](https://chatgpt.com/plugins/plugin_asdk_app_6aea1c7c9d40819180a4fdf770048f96)** — Search and read web pages
+- **[App Maker](https://chatgpt.com/plugins/plugin_asdk_app_6b140e3114088191829039f7117d0aba)** — Plan and start your app
+- **[Codeo3](https://chatgpt.com/plugins/plugin_asdk_app_6af48bd2f77c81919f73e26026bc1dbd)** — Build and publish your apps
+- **[Vamos UI](https://chatgpt.com/plugins/plugin_asdk_app_6af51b9ad9b88191baea198efd0377c6)** — React components and blocks
+- **[Yarkr](https://chatgpt.com/plugins/plugin_asdk_app_6af439e2444881918952934a77e39c5f)** — Skills for your AI workflows
+- **[Oncallz](https://chatgpt.com/plugins/plugin_asdk_app_6acaa6cdfe24819185cab27a2c6f8d1b)** — On-call, incidents and reviews
+- **[DevSwat](https://chatgpt.com/plugins/plugin_asdk_app_6aedbb57afe081918b446f788aee9acb)** — Build. Ship. Launch with AI.
+- **[Firepan Sentinel](https://chatgpt.com/plugins/plugin_asdk_app_6ac37e9818a8819181c9f5848a5267a2)** — Published token assessments
+- **[FYEO Security Scanner](https://chatgpt.com/plugins/plugin_asdk_app_6ae8aa6a9bcc81918cf9bfef4b624127)** — Security scanner for code
+- **[selfboo.st](https://chatgpt.com/plugins/plugin_asdk_app_6ae865553cb4819186d348723e03fc77)** — Audit and test your MCP server
+- **[Fork](https://chatgpt.com/plugins/plugin_asdk_app_6abd5b9f16fc81918e91c8545e859b1a)** — Build in your Fork sandboxes
+- **[Lowdown](https://chatgpt.com/plugins/plugin_asdk_app_6afe002bd6448191b8d9075d9bacd9c3)** — Dated facts on MCP servers
+- **[maviapi](https://chatgpt.com/plugins/plugin_asdk_app_6b03e8d4472c8191a1e4f297c3986afc)** — Build and run web data APIs
+- **[Klyo Game Dev](https://chatgpt.com/plugins/plugin_asdk_app_6b1128f9021081919e8bf8719c9f3ba2)** — Build, host and publish games
+- **[CookieRisk Quickscan](https://chatgpt.com/plugins/plugin_asdk_app_6af1f77f00c8819188a11e00d4f3542c)** — Check cookies before consent
+- **[AdSimple Consent Manager](https://chatgpt.com/plugins/plugin_asdk_app_6ad0bfdc03a88191874d44f92dfd5bd2)** — Check and manage consent
+- **[OODS Foundry](https://chatgpt.com/plugins/plugin_asdk_app_6ae80ab3fcdc819183c001569cf9e8d5)** — Components, objects and charts
+- **[OpenPremise Assure](https://chatgpt.com/plugins/plugin_asdk_app_6b14cea3e1908191be7f5bfba9500dfc)** — Formal code checks (Lean 4)
+- **[234 Native](https://chatgpt.com/plugins/plugin_asdk_app_6b0ffa4274408191bc38ff21aba29c48)** — Native iOS design guidance
+- **[DotMoose Tools](https://chatgpt.com/plugins/plugin_asdk_app_6b149bc4ee808191894d217d4c288c9a)** — Run free internet diagnostics
+- **[M5 Domain Portfolio](https://chatgpt.com/plugins/plugin_asdk_app_6b11e07f0618819196509f4c1a2c3cb6)** — View your domains and DNS
+- **[Dashio](https://chatgpt.com/plugins/plugin_asdk_app_6afa5bf9357081918b00e4dfd972cf5b)** — Work in your Dashio Space
+- **[Tsoden AI Visibility Audit](https://chatgpt.com/plugins/plugin_asdk_app_6b0b6c75699c8191b4fcf0fbe85a4adc)** — Is your site AI-search ready?
+- **[ojAlgo](https://chatgpt.com/plugins/plugin_asdk_app_6afd960513588191bd103e6d03d23d12)** — Optimisation & linear algebra
+- **[CustomDomain™](https://chatgpt.com/plugins/plugin_asdk_app_6af3f983bbe08191b6d1e53f47b8c0c1)** — Add custom domains to your app
+- **[Porkbun](https://chatgpt.com/plugins/plugin_asdk_app_6ae24567328c81919dbd31f2baa89e9e)** — Manage domains, DNS & hosting
+- **[bitdrift](https://chatgpt.com/plugins/plugin_asdk_app_6adf901d64308191b5245a7918cbd959)** — Debug mobile production issues
+- **[SMTPfast](https://chatgpt.com/plugins/plugin_asdk_app_6ad29da86080819188ff3d8bb8d10155)** — Email API for developers
+- **[Sprout](https://chatgpt.com/plugins/plugin_asdk_app_6adb3bcfd21c81918506e3a418511df6)** — Build apps for everyday life
+- **[Today WP](https://chatgpt.com/plugins/plugin_asdk_app_6aed23cd40d88191a114321d9cc5c6ff)** — Current WordPress knowledge
+- **[RudderStack](https://chatgpt.com/plugins/plugin_asdk_app_6aebf323cd988191908f165b9d1aba1e)** — Connect AI agents to your CDP
+- **[DisplayXR inline 3D](https://chatgpt.com/plugins/plugin_asdk_app_6afea716345881919f6fe6568cfc4d8e)** — Build and check 3D web pages
+- **[HypAware](https://chatgpt.com/plugins/plugin_asdk_app_6aed261fa6dc81919ff5b271e16d71c7)** — Your team's AI coding history
+- **[Parny](https://chatgpt.com/plugins/plugin_asdk_app_6aedc94082608191be8301e57dd02cef)** — Alerts and infrastructure
+- **[HonkIO](https://chatgpt.com/plugins/plugin_asdk_app_6afcd7ad53dc8191b1cc8f0800fc5cb6)** — Canadian SMS and email
+- **[deed.page](https://chatgpt.com/plugins/plugin_asdk_app_6aff4caf33848191bacf3cc8ab5d660e)** — Permanent links for your sites
+- **[RAMROK Nutrition Database](https://chatgpt.com/plugins/plugin_asdk_app_6b01520f284c8191a7d604f4d1e1d417)** — Nutrition API for app builders
+- **[Mobile Joe](https://chatgpt.com/plugins/plugin_asdk_app_6ad61cf5ca288191b111c9750edcf53c)** — Manage your mobile app content
+- **[html.contact - Contact Forms](https://chatgpt.com/plugins/plugin_asdk_app_6a9951eb4eec819180b4c69e9fc78dba)** — Build and manage contact forms
+- **[Re8ch](https://chatgpt.com/plugins/plugin_asdk_app_6ab9692ab6108191bc630a4055d7d3d7)** — Manage your RE8CH services
+- **[Eurobase](https://chatgpt.com/plugins/plugin_asdk_app_6ac50076ab9c8191bfa47a48ec565b41)** — Deploy apps on Eurobase
+- **[Developer Tools Bytora](https://chatgpt.com/plugins/plugin_asdk_app_6b004e70ed7c819180e40b98b0f49053)** — Format JSON, encode and diff
+- **[Make an App](https://chatgpt.com/plugins/plugin_asdk_app_6afeee0f03408191a0e0651595dc97c4)** — Plan your app and launch it
+- **[Mobilerun](https://chatgpt.com/plugins/plugin_asdk_app_6af1abbe3dcc81919b76acb7300887db)** — Android devices for agents
+- **[countrymanager](https://chatgpt.com/plugins/plugin_asdk_app_6ac4fe5056b0819181c7fd98b41016e5)** — Mobile apps: reviews and text
+- **[Agentability](https://chatgpt.com/plugins/plugin_asdk_app_6b0b1dfc73e48191ba8bbe65836b719f)** — Can AI agents use a website?
+- **[xCloud](https://chatgpt.com/plugins/plugin_asdk_app_6addadf31d8881919a7b8c0a52e581ce)** — Read-only server insights
+- **[QuanticData](https://chatgpt.com/plugins/plugin_asdk_app_6ae8e186f1a08191991166aef5c6d0ee)** — Web search and data extraction
+- **[SiteCheck](https://chatgpt.com/plugins/plugin_asdk_app_6aeb8614feb8819182c400c7c33d4b7e)** — Find what to fix on a website
+- **[Cache Key Vary Audit](https://chatgpt.com/plugins/plugin_asdk_app_6af766befb8c819196d21d902ba5a1bf)** — Cache Key Vary Audit
+- **[Cheongmyeong](https://chatgpt.com/plugins/plugin_asdk_app_6a5b0d01bbdc8191956a4f9f89939a7c)** — Search sound assets
+- **[Bounty Board](https://chatgpt.com/plugins/plugin_asdk_app_6ad2a37b83b8819194ee4a781349f1e5)** — Publish games, run campaigns
+- **[Raygun](https://chatgpt.com/plugins/plugin_asdk_app_6a98b3e51a288191aed4c3bd303dd8d1)** — Debug apps with Raygun
+- **[Prontuno](https://chatgpt.com/plugins/plugin_asdk_app_6aad3d4f29a481918626a0898167864f)** — Manage transactional email
+- **[dbt](https://chatgpt.com/plugins/plugin_templated_apps_6a710de0c6b08191a298927933709e4e)** — Work with dbt projects
+
+Pages: [1](developer-tools.md) · **2**
